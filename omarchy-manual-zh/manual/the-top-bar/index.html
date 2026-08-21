@@ -1,0 +1,381 @@
+<!doctype html>
+
+<html lang="zh-CN">
+  <head>
+    <title>顶部状态栏 — The Omarchy Manual</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <meta name="description" content="The strip along the top of your screen is the Omarchy bar. It&#39;s not a bolted-on status bar but part of the Omarchy shell, the single long-running Quickshell...">
+
+    <meta property="og:site_name" content="Omarchy">
+    <meta property="og:title" content="The Top Bar">
+    <meta property="og:description" content="The strip along the top of your screen is the Omarchy bar. It&#39;s not a bolted-on status bar but part of the Omarchy shell, the single long-running Quickshell...">
+    <meta property="og:image" content="https://omarchy.org/assets/images/opengraph.png">
+    <meta property="og:url" content="https://omarchy.org/manual/the-top-bar/">
+    <meta property="og:type" content="article">
+
+    <link rel="icon" href="../../assets/images/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="../../assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/root.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/elements.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/footer.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/header.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/pre.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/manual.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/search.css">
+
+    <script src="../../assets/js/manual.js" type="module"></script>
+    <script defer data-domain="omarchy.org" src="https://plausible.io/js/script.js"></script>
+  </head>
+
+  <body>
+    <div class="pre">
+      <a href="https://omarchy.org/">
+<pre>
+                  ▄▄▄
+  ▄█████▄    ▄███████████▄    ▄███████   ▄███████   ▄███████   ▄█   █▄    ▄█   █▄
+ ███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+ ███   ███  ███   ███   ███  ███   ███  ███   ███  ███   █▀   ███   ███  ███   ███
+ ███   ███  ███   ███   ███ ▄███▄▄▄███ ▄███▄▄▄██▀  ███       ▄███▄▄▄███▄ ███▄▄▄███
+ ███   ███  ███   ███   ███ ▀███▀▀▀███ ▀███▀▀▀▀    ███      ▀▀███▀▀▀███  ▀▀▀▀▀▀███
+ ███   ███  ███   ███   ███  ███   ███ ██████████  ███   █▄   ███   ███  ▄██   ███
+ ███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+  ▀█████▀    ▀█   ███   █▀   ███   █▀   ███   ███  ███████▀   ███   █▀    ▀█████▀
+                                        ███   █▀
+</pre>
+      </a>
+    </div>
+
+    <header class="header">
+      <h1>The Manual</h1>
+    </header>
+
+    <main class="main">
+  <div class="manual manual--chapter">
+    <div class="manual__sidebar">
+      <search class="search" hidden>
+        <div class="search__field">
+          <input class="search__input" id="search" type="search" role="combobox"
+                 placeholder="Search" aria-label="Search the manual"
+                 aria-controls="search-results" aria-expanded="false" aria-autocomplete="list"
+                 autocomplete="off" autocapitalize="off" spellcheck="false">
+          <kbd class="search__shortcut">/</kbd>
+        </div>
+
+        <div class="search__results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </search>
+      <nav class="manual__toc" aria-label="Chapters">
+        <ol>
+          <li><a href="../">欢迎使用 Omarchy！</a></li>
+          <li><a href="../getting-started/">入门指南</a></li>
+          <li><a href="../coming-from-mac-or-windows/">从 Mac 或 Windows 迁移而来</a></li>
+          <li><a href="../navigation/">导航操作</a></li>
+          <li><a href="../the-top-bar/" aria-current="page">顶部状态栏</a></li>
+          <li><a href="../themes/">主题</a></li>
+          <li><a href="../hotkeys/">快捷键</a></li>
+          <li><a href="../unified-clipboard-history/">统一剪贴板与历史</a></li>
+          <li><a href="../reminders/">提醒事项</a></li>
+          <li><a href="../notices/">通知</a></li>
+          <li><a href="../text-extraction-dictation/">文字提取与语音听写</a></li>
+          <li><a href="../screenshots-recording/">截图与录屏</a></li>
+          <li><a href="../toggles-idle-screensaver/">开关、闲置与屏保</a></li>
+          <li><a href="../omarchy-cli/">Omarchy 命令行工具</a></li>
+          <li><a href="../terminal/">终端</a></li>
+          <li><a href="../neovim/">Neovim</a></li>
+          <li><a href="../ai/">人工智能</a></li>
+          <li><a href="../development-tools/">开发工具</a></li>
+          <li><a href="../shell-tools/">Shell 工具</a></li>
+          <li><a href="../shell-functions/">Shell 函数</a></li>
+          <li><a href="../tuis/">终端界面程序</a></li>
+          <li><a href="../guis/">图形界面程序</a></li>
+          <li><a href="../browsers/">浏览器</a></li>
+          <li><a href="../commercial-apps-services/">商业应用与服务</a></li>
+          <li><a href="../web-apps/">网页应用</a></li>
+          <li><a href="../gaming/">游戏</a></li>
+          <li><a href="../filling-out-pdfs/">填写 PDF 表单</a></li>
+          <li><a href="../windows-vm/">Windows 虚拟机</a></li>
+          <li><a href="../other-packages/">其他软件包</a></li>
+          <li><a href="../updates/">更新</a></li>
+          <li><a href="../dotfiles/">点文件</a></li>
+          <li><a href="../shell-plugins/">Shell 插件</a></li>
+          <li><a href="../monitors/">显示器</a></li>
+          <li><a href="../keyboard-mouse-trackpad/">键盘、鼠标与触控板</a></li>
+          <li><a href="../networking/">网络</a></li>
+          <li><a href="../system-sleep/">系统休眠</a></li>
+          <li><a href="../hardware-authentication/">硬件身份验证</a></li>
+          <li><a href="../fonts/">字体</a></li>
+          <li><a href="../backgrounds/">壁纸背景</a></li>
+          <li><a href="../prompt/">命令行提示符</a></li>
+          <li><a href="../branding/">品牌定制</a></li>
+          <li><a href="../common-tweaks/">常见自定义调整</a></li>
+          <li><a href="../making-your-own-theme/">制作自己的主题</a></li>
+          <li><a href="../mac-support/">Mac 支持</a></li>
+          <li><a href="../troubleshooting/">故障排查</a></li>
+          <li><a href="../faq/">常见问题</a></li>
+          <li><a href="../system-snapshots/">系统快照</a></li>
+          <li><a href="../security/">安全</a></li>
+          <li><a href="../omarchy-on/">Omarchy 适用的设备</a></li>
+          <li><a href="../dual-boot-install/">双系统安装</a></li>
+          <li><a href="../unattended-installs/">无人值守安装</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <article class="manual__content">
+      <h1>顶部状态栏</h1>
+<p>屏幕顶部那条横条就是 Omarchy 状态栏。它并非事后加装的状态条，而是 Omarchy shell 的一部分——那个唯一的、长时间运行的 Quickshell 进程，同时也负责绘制菜单、通知、OSD 弹窗以及锁屏界面。这就是为什么它能与其余部分完美地统一主题，也是为什么点开一个面板是瞬间完成，而不是去启动一个新应用。</p>
+
+<p>它也是桌面上唯一始终在屏幕上的部分，所以值得了解一下那些小图标各自的作用。</p>
+
+<h2 id="whats-on-it-by-default">默认包含哪些内容 <a class="manual__heading-link" href="#whats-on-it-by-default" aria-label="Link to this section">#</a></h2>
+
+<p>状态栏分为三段。左侧是 Omarchy 徽标（菜单启动器）和工作区指示器。中间是状态指示器、时钟、键盘布局、天气，以及 Omarchy 更新徽标。右侧：系统托盘、智能体、蓝牙、网络、音频、显示和电源。</p>
+
+<p>其中有一些只在有内容要显示时才会出现。键盘布局只有当你配置了多个布局时才会显示。更新徽标只有存在待安装的 Omarchy 更新时才显示。而智能体图标会在 Omarchy 首次发现机器上有 AI 编程使用时出现（参见<a href="../ai/">人工智能</a>）。</p>
+
+<h2 id="clicking-around">四处点击 <a class="manual__heading-link" href="#clicking-around" aria-label="Link to this section">#</a></h2>
+
+<p>几乎每个小组件在左键、右键和中间点击时都会有反应，不少还支持滚动操作。这正是人们容易忽略的部分——右键和中间按钮里藏着许多好东西。</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>组件</th>
+      <th>左键</th>
+      <th>右键</th>
+      <th>中键 / 滚动</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>菜单</td>
+      <td>Omarchy 菜单</td>
+      <td>新建终端</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>工作区</td>
+      <td>聚焦该工作区</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>时钟</td>
+      <td>日历弹窗</td>
+      <td>切换标签格式</td>
+      <td>中键：时区选择器</td>
+    </tr>
+    <tr>
+      <td>天气</td>
+      <td>天气预报弹窗</td>
+      <td>以通知形式显示完整天气</td>
+      <td>中键：刷新</td>
+    </tr>
+    <tr>
+      <td>音频</td>
+      <td>音频面板</td>
+      <td>静音</td>
+      <td>中键：面板 · 滚动：音量</td>
+    </tr>
+    <tr>
+      <td>麦克风</td>
+      <td>静音麦克风</td>
+      <td>—</td>
+      <td>中键：音频面板 · 滚动：输入音量</td>
+    </tr>
+    <tr>
+      <td>网络</td>
+      <td>网络面板</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>蓝牙</td>
+      <td>蓝牙面板</td>
+      <td>切换无线电开关</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>显示</td>
+      <td>显示面板</td>
+      <td>—</td>
+      <td>滚动：亮度</td>
+    </tr>
+    <tr>
+      <td>电源</td>
+      <td>电源面板</td>
+      <td>切换电量百分比显示</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>媒体</td>
+      <td>播放 / 暂停</td>
+      <td>封面弹窗</td>
+      <td>中键：下一首 · 滚动：上一首 / 下一首</td>
+    </tr>
+    <tr>
+      <td>智能体</td>
+      <td>智能体面板</td>
+      <td>启动你的智能体</td>
+      <td>中键：下一个订阅</td>
+    </tr>
+    <tr>
+      <td>托盘</td>
+      <td>悬停以展开抽屉</td>
+      <td>在展开箭头上右键以管理</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Omarchy 更新</td>
+      <td>运行更新</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>表中并非所有组件都默认显示在状态栏上。媒体组件（带滚动曲目与艺人的 MPRIS 当前播放）和麦克风组件都已内置，但默认关闭——如果你想要，可按下文所述添加它们。</p>
+
+<h2 id="the-panels">面板 <a class="manual__heading-link" href="#the-panels" aria-label="Link to this section">#</a></h2>
+
+<p>点击状态栏图标会打开一个面板，它是一个真正的弹窗，带有滑块、列表和键盘导航，而不是一个提示框。每个面板也都有对应的快捷键，所以你永远不必去瞄准一个 16 像素的小图标：</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>快捷键</th>
+      <th>面板</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Super + Ctrl + A</code></td>
+      <td>音频</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + W</code></td>
+      <td>网络</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + B</code></td>
+      <td>蓝牙</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + D</code></td>
+      <td>显示</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + P</code></td>
+      <td>电源</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Alt + D</code></td>
+      <td>日历</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + 1-9</code></td>
+      <td>切换右侧区域中的第 n 个面板</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>面板不是只读的显示。它们才是你真正完成操作的地方：</p>
+
+<ul>
+  <li><strong>音频</strong>带有一个主音量滑块、一个输出设备选择器，以及按应用调节的音量混音器，这样你可以在不动其他应用的前提下单独调低某个浏览器标签页。</li>
+  <li><strong>网络</strong>会扫描 Wi-Fi、显示信号强度、进行连接，并让你选择 DNS 提供商。</li>
+  <li><strong>蓝牙</strong>会列出你的设备，并提供连接 / 断开以及电量显示。</li>
+  <li><strong>电源</strong>会显示电池统计、切换电源模式（它会分别记住用电和接电时的选择），并打印一些系统信息。</li>
+  <li><strong>显示</strong>带有一个亮度滑块、文字大小、显示器缩放预设，以及——当你拥有多块屏幕时——分屏控制。更深入的内容参见<a href="../monitors/">显示器</a>。</li>
+  <li><strong>时钟</strong>会打开一个带 ISO 周编号、可逐月翻看的月历网格。</li>
+</ul>
+
+<p>每个面板既支持鼠标也支持键盘：方向键移动，Return 激活，Tab 切换到相邻面板，Escape 关闭。</p>
+
+<p><code>Super + Ctrl + 1-9</code> 会按从右到左的顺序计数右侧区域中的面板，跳过托盘，因为它没有自己的面板。所以数字与你指向的图标是对应的。</p>
+
+<h3 id="tailscale-and-dropbox">Tailscale 与 Dropbox <a class="manual__heading-link" href="#tailscale-and-dropbox" aria-label="Link to this section">#</a></h3>
+
+<p>还有两个组件只会在你从 <strong>安装 → 服务</strong> 中安装对应服务后才出现在状态栏上，两者都值得了解，因为它们不只是显示状态。</p>
+
+<p><strong>Tailscale</strong> 面板可以连接和断开 tailnet、在账户之间切换，并选择出口节点（你自己的机器和 Mullvad 的地区都会出现在该列表中）。它还能浏览你的机器——选中一台后，按 <code>s</code> 会通过 Taildrop 向它发送文件，这是把文件传到手机或另一台笔记本最快的方式。<code>c</code> 复制机器的 IP，<code>n</code> 复制其名称，<code>d</code> 复制其完整 DNS 名称。每台机器所在行也有一个发送按钮，如果你更想点击的话。在终端中完成同样的事情则是 <code>omarchy tailscale send &lt;machine&gt; [file...]</code>。</p>
+
+<p><strong>Dropbox</strong> 面板负责登录、显示已用存储空间，并列出最近同步的文件。</p>
+
+<p>移除任一服务都会把对应的组件从状态栏上撤下。</p>
+
+<h2 id="indicators">指示器 <a class="manual__heading-link" href="#indicators" aria-label="Link to this section">#</a></h2>
+
+<p>中间那一簇小图标是指示器组件。它们是各种已开启模式的状态图标：勿扰、夜灯、排队的<a href="../reminders/">提醒</a>、正在进行的屏幕录制、保持唤醒，以及<a href="../text-extraction-dictation/">语音听写</a>。当模式处于激活状态时它们会亮起，否则就自动让位——把鼠标悬停在状态栏中间即可查看那些未激活的图标。点击某个指示器可切换该模式。</p>
+
+<p>如果你希望它们始终可见，可将该组件的 <code>alwaysShow</code> 设为 <code>true</code>。如果你只关心其中一部分，可以在 <code>items</code> 中列出你想要的：<code>["Dnd", "Reminder", "NightLight"]</code>。你可以拥有多个指示器组件，这样不同区域就能显示不同的子集。</p>
+
+<h2 id="rearranging-the-bar">重新排列状态栏 <a class="manual__heading-link" href="#rearranging-the-bar" aria-label="Link to this section">#</a></h2>
+
+<p>状态栏会自我配置。你不需要打开配置文件来移动东西。</p>
+
+<p>抓住状态栏中间附近的空白处，将其拖向另一个屏幕边缘，状态栏就会移动到那里——左、右、上、下都可以，而且每个组件都会自适应（竖排状态栏会回退为仅图标的紧凑形式）。点击并长按也会启动同样的拖拽。双击同一片空白处可切换透明度。还可以拖动任意组件来重新排序，或把它丢进另一段区域。</p>
+
+<p>如果你更想从菜单中选取，<strong>样式 → 菜单栏</strong>中同时提供了位置和透明度选项。</p>
+
+<p>同样的事情也有命令形式，这正是你在<a href="../dotfiles/">点文件</a>配置中所需要的：</p>
+
+<pre><code class="language-bash">omarchy bar position bottom
+omarchy bar transparent toggle
+omarchy bar move omarchy.clock --section center --index 0
+omarchy bar set omarchy.clock format "HH:mm"
+omarchy bar defaults          # 恢复为出厂布局
+</code></pre>
+
+<p>若要彻底添加或移除某个组件，请使用插件命令。<code>omarchy plugin list</code> 会打印 shell 已知的每个组件及其 id，然后：</p>
+
+<pre><code class="language-bash">omarchy plugin enable omarchy.media --section center
+omarchy plugin disable omarchy.weather
+</code></pre>
+
+<h2 id="hiding-the-bar">隐藏状态栏 <a class="manual__heading-link" href="#hiding-the-bar" aria-label="Link to this section">#</a></h2>
+
+<p><code>Super + Shift + Space</code> 会切换状态栏的显示与隐藏，但不会杀掉 shell——面板和快捷键依旧可用，你只是把那些像素要了回来。它也可以在菜单的 <strong>触发器 → 切换 → 菜单栏</strong> 中找到。</p>
+
+<h2 id="the-config-file">配置文件 <a class="manual__heading-link" href="#the-config-file" aria-label="Link to this section">#</a></h2>
+
+<p>所有这些内容都存储在 <code>~/.config/omarchy/shell.json</code> 中，位于 <code>bar</code> 键下。以下是一个精简版：</p>
+
+<pre><code class="language-json">{
+  "version": 1,
+  "bar": {
+    "position": "top",
+    "transparent": false,
+    "centerAnchor": "omarchy.clock",
+    "layout": {
+      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
+      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
+      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+    }
+  }
+}
+</code></pre>
+
+<p>每个组件都是三个布局数组之一中的一个条目，其设置就内联在那个条目上——没有单独的设置文件，也没有 <code>config</code> 子对象。时钟的 <code>format</code>、<code>formatAlt</code>（右键切换到的格式）和 <code>verticalFormat</code> 都直接写在 <code>{ "id": "omarchy.clock" }</code> 上。</p>
+
+<p><code>centerAnchor</code> 指定了被固定在屏幕正中、其余组件环绕其两侧的那一个中间组件。正是这一点让时钟始终位于正中央，即便天气和更新徽标时隐时现。把它设为空字符串，中间列表就会作为一个整体居中。</p>
+
+<p>有一条值得牢记的规则：<strong>一旦你拥有了自己的 <code>shell.json</code>，它就是权威来源</strong>。在你自定义任何东西之前，shell 读取的是 Omarchy 的默认文件。从你拖动某个组件、运行 <code>omarchy bar</code> 或自己编辑该文件的那一刻起，你就拥有了自己的配置——这里没有深层合并，所以未来 Omarchy 版本中新增的默认组件不会自动出现在你的状态栏上。<code>omarchy bar defaults</code> 会在你想要一张干净的白纸时随时恢复出厂布局。</p>
+
+<p>同一个文件还在顶层（<code>bar</code> 键之外）保存了你的闲置计时：<code>idle.screensaver</code> 和 <code>idle.lock</code>，两者都以"自你闲置以来的秒数"计。所以默认情况下屏保在 150 秒后启动，锁屏在 300 秒后启动。</p>
+
+      <nav class="manual__pagination">
+        <a class="manual__pagination-previous" href="../navigation/" rel="prev">← 导航操作</a>
+        <a class="manual__pagination-contents" href="../toc/">目录</a>
+        <a class="manual__pagination-next" href="../themes/" rel="next">主题 →</a>
+      </nav>
+    </article>
+  </div>
+    </main>
+
+  </body>
+</html>

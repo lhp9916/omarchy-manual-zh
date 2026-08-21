@@ -1,0 +1,1401 @@
+<!doctype html>
+
+<html lang="zh-CN">
+  <head>
+    <title>快捷键 — The Omarchy Manual</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <meta name="description" content="你可以使用 Super + K 查看所有主要的键盘绑定（Tmux 绑定使用 Super + Alt + K，Herdr 绑定使用 Super + Ctrl + K）。">
+
+    <meta property="og:site_name" content="Omarchy">
+    <meta property="og:title" content="快捷键">
+    <meta property="og:description" content="你可以使用 Super + K 查看所有主要的键盘绑定（Tmux 绑定使用 Super + Alt + K，Herdr 绑定使用 Super + Ctrl + K）。">
+    <meta property="og:image" content="https://omarchy.org/assets/images/opengraph.png">
+    <meta property="og:url" content="https://omarchy.org/manual/hotkeys/">
+    <meta property="og:type" content="article">
+
+    <link rel="icon" href="../../assets/images/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="../../assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/root.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/elements.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/footer.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/header.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/pre.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/manual.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/search.css">
+
+    <script src="../../assets/js/manual.js" type="module"></script>
+    <script defer data-domain="omarchy.org" src="https://plausible.io/js/script.js"></script>
+  </head>
+
+  <body>
+    <div class="pre">
+      <a href="https://omarchy.org/">
+<pre>
+                 ▄▄▄
+ ▄█████▄    ▄███████████▄    ▄███████   ▄███████   ▄███████   ▄█   █▄    ▄█   █▄
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   █▀   ███   ███  ███   ███
+███   ███  ███   ███   ███ ▄███▄▄▄███ ▄███▄▄▄██▀  ███       ▄███▄▄▄███▄ ███▄▄▄███
+███   ███  ███   ███   ███ ▀███▀▀▀███ ▀███▀▀▀▀    ███      ▀▀███▀▀▀███  ▀▀▀▀▀▀███
+███   ███  ███   ███   ███  ███   ███ ██████████  ███   █▄   ███   ███  ▄██   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+ ▀█████▀    ▀█   ███   █▀   ███   █▀   ███   ███  ███████▀   ███   █▀    ▀█████▀
+                                       ███   █▀
+</pre>
+      </a>
+    </div>
+
+    <header class="header">
+      <h1>The Manual</h1>
+    </header>
+
+    <main class="main">
+  <div class="manual manual--chapter">
+    <div class="manual__sidebar">
+      <search class="search" hidden>
+        <div class="search__field">
+          <input class="search__input" id="search" type="search" role="combobox"
+                 placeholder="搜索" aria-label="Search the manual"
+                 aria-controls="search-results" aria-expanded="false" aria-autocomplete="list"
+                 autocomplete="off" autocapitalize="off" spellcheck="false">
+          <kbd class="search__shortcut">/</kbd>
+        </div>
+
+        <div class="search__results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </search>
+      <nav class="manual__toc" aria-label="Chapters">
+        <ol>
+          <li><a href="../">欢迎使用 Omarchy！</a></li>
+          <li><a href="../getting-started/">入门指南</a></li>
+          <li><a href="../coming-from-mac-or-windows/">从 Mac 或 Windows 迁移而来</a></li>
+          <li><a href="../navigation/">导航操作</a></li>
+          <li><a href="../the-top-bar/">顶部状态栏</a></li>
+          <li><a href="../themes/">主题</a></li>
+          <li><a href="../hotkeys/" aria-current="page">快捷键</a></li>
+          <li><a href="../unified-clipboard-history/">统一剪贴板与历史</a></li>
+          <li><a href="../reminders/">提醒事项</a></li>
+          <li><a href="../notices/">通知</a></li>
+          <li><a href="../text-extraction-dictation/">文字提取与语音听写</a></li>
+          <li><a href="../screenshots-recording/">截图与录屏</a></li>
+          <li><a href="../toggles-idle-screensaver/">开关、闲置与屏保</a></li>
+          <li><a href="../omarchy-cli/">Omarchy 命令行工具</a></li>
+          <li><a href="../terminal/">终端</a></li>
+          <li><a href="../neovim/">Neovim</a></li>
+          <li><a href="../ai/">人工智能</a></li>
+          <li><a href="../development-tools/">开发工具</a></li>
+          <li><a href="../shell-tools/">Shell 工具</a></li>
+          <li><a href="../shell-functions/">Shell 函数</a></li>
+          <li><a href="../tuis/">终端界面程序</a></li>
+          <li><a href="../guis/">图形界面程序</a></li>
+          <li><a href="../browsers/">浏览器</a></li>
+          <li><a href="../commercial-apps-services/">商业应用与服务</a></li>
+          <li><a href="../web-apps/">网页应用</a></li>
+          <li><a href="../gaming/">游戏</a></li>
+          <li><a href="../filling-out-pdfs/">填写 PDF 表单</a></li>
+          <li><a href="../windows-vm/">Windows 虚拟机</a></li>
+          <li><a href="../other-packages/">其他软件包</a></li>
+          <li><a href="../updates/">更新</a></li>
+          <li><a href="../dotfiles/">点文件</a></li>
+          <li><a href="../shell-plugins/">Shell 插件</a></li>
+          <li><a href="../monitors/">显示器</a></li>
+          <li><a href="../keyboard-mouse-trackpad/">键盘、鼠标与触控板</a></li>
+          <li><a href="../networking/">网络</a></li>
+          <li><a href="../system-sleep/">系统休眠</a></li>
+          <li><a href="../hardware-authentication/">硬件身份验证</a></li>
+          <li><a href="../fonts/">字体</a></li>
+          <li><a href="../backgrounds/">壁纸背景</a></li>
+          <li><a href="../prompt/">命令行提示符</a></li>
+          <li><a href="../branding/">品牌定制</a></li>
+          <li><a href="../common-tweaks/">常见自定义调整</a></li>
+          <li><a href="../making-your-own-theme/">制作自己的主题</a></li>
+          <li><a href="../mac-support/">Mac 支持</a></li>
+          <li><a href="../troubleshooting/">故障排查</a></li>
+          <li><a href="../faq/">常见问题</a></li>
+          <li><a href="../system-snapshots/">系统快照</a></li>
+          <li><a href="../security/">安全</a></li>
+          <li><a href="../omarchy-on/">Omarchy 适用的设备</a></li>
+          <li><a href="../dual-boot-install/">双系统安装</a></li>
+          <li><a href="../unattended-installs/">无人值守安装</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <article class="manual__content">
+      <h1>快捷键</h1>
+<p>你可以使用 <code>Super + K</code> 查看所有主要的键盘绑定（Tmux 绑定使用 <code>Super + Alt + K</code>，Herdr 绑定使用 <code>Super + Ctrl + K</code>）。</p>
+
+<h2 id="navigating">导航操作 <a class="manual__heading-link" href="#navigating" aria-label="Link to this section">#</a></h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Super + Space</code></td>
+      <td>Omarchy 菜单（应用及其他所有内容）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Alt + Space</code></td>
+      <td>应用菜单</td>
+    </tr>
+    <tr>
+      <td><code>Super + Escape</code></td>
+      <td>系统菜单（挂起、重启等）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + L</code></td>
+      <td>锁定计算机</td>
+    </tr>
+    <tr>
+      <td><code>Super + W</code></td>
+      <td>关闭窗口</td>
+    </tr>
+    <tr>
+      <td><code>Ctrl + Alt + Del</code></td>
+      <td>关闭所有窗口</td>
+    </tr>
+    <tr>
+      <td><code>Super + T</code></td>
+      <td>在平铺/浮动之间切换窗口</td>
+    </tr>
+    <tr>
+      <td><code>Super + J</code></td>
+      <td>切换窗口位置（水平/垂直）</td>
+    </tr>
+    <tr>
+      <td><code>Super + O</code></td>
+      <td>切换将窗口弹出为置顶且浮动</td>
+    </tr>
+    <tr>
+      <td><code>Super + L</code></td>
+      <td>在 dwindle 与 scrolling 布局间切换</td>
+    </tr>
+    <tr>
+      <td><code>Super + P</code></td>
+      <td>切换伪窗口样式（自然拉伸 v）</td>
+    </tr>
+    <tr>
+      <td><code>Super + F</code></td>
+      <td>全屏</td>
+    </tr>
+    <tr>
+      <td><code>Super + Alt + F</code></td>
+      <td>全宽</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + F</code></td>
+      <td>窗口内全屏</td>
+    </tr>
+    <tr>
+      <td><code>Super + 1/2/3/4</code></td>
+      <td>跳转到指定工作区</td>
+    </tr>
+    <tr>
+      <td><code>Super + Tab</code></td>
+      <td>跳转到下一个工作区</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Tab</code></td>
+      <td>跳转到上一个工作区</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Tab</code></td>
+      <td>跳转到之前的工作区</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + 1/2/3/4</code></td>
+      <td>将窗口移动到工作区</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Alt + 1/2/3/4</code></td>
+      <td>将窗口移动到工作区（不跟随）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Alt + Arrows</code></td>
+      <td>将工作区移动到指定方向的显示器</td>
+    </tr>
+    <tr>
+      <td><code>Super + Arrow</code></td>
+      <td>将焦点移动到箭头方向的窗口</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Arrow</code></td>
+      <td>将窗口与箭头方向的另一个窗口交换</td>
+    </tr>
+    <tr>
+      <td><code>Super + Minus</code></td>
+      <td>向左扩展窗口</td>
+    </tr>
+    <tr>
+      <td><code>Super + Equal</code></td>
+      <td>向左收缩窗口</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Minus</code></td>
+      <td>向上收缩窗口</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Equal</code></td>
+      <td>向下扩展窗口</td>
+    </tr>
+    <tr>
+      <td><code>Super + Alt + Minus/Equal</code></td>
+      <td>相同调整，但步长更小</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Minus/Equal</code></td>
+      <td>相同调整，但步长更大</td>
+    </tr>
+    <tr>
+      <td><code>Super + Alt + Home</code></td>
+      <td>保存窗口宽度</td>
+    </tr>
+    <tr>
+      <td><code>Super + Home</code></td>
+      <td>恢复已保存的窗口宽度</td>
+    </tr>
+    <tr>
+      <td><code>Super + Left Mouse</code></td>
+      <td>拖动窗口</td>
+    </tr>
+    <tr>
+      <td><code>Super + Right Mouse</code></td>
+      <td>调整窗口大小</td>
+    </tr>
+    <tr>
+      <td><code>Super + Scroll Wheel</code></td>
+      <td>滚动切换工作区</td>
+    </tr>
+    <tr>
+      <td><code>Super + G</code></td>
+      <td>切换窗口分组</td>
+    </tr>
+    <tr>
+      <td><code>Super + Alt + G</code></td>
+      <td>将窗口移出分组</td>
+    </tr>
+    <tr>
+      <td><code>Super + Alt + Tab</code></td>
+      <td>在分组内的窗口间循环</td>
+    </tr>
+    <tr>
+      <td><code>Super + Alt + Shift + Tab</code></td>
+      <td>在分组内的窗口间反向循环</td>
+    </tr>
+    <tr>
+      <td><code>Super + Alt + 1/2/3/4/5</code></td>
+      <td>跳转到分组中的指定窗口</td>
+    </tr>
+    <tr>
+      <td><code>Super + Alt + Arrow</code></td>
+      <td>将窗口移入箭头方向的分组</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Left/Right</code></td>
+      <td>在平铺组内的窗口间移动</td>
+    </tr>
+    <tr>
+      <td><code>Super + S</code></td>
+      <td>显示暂存工作区浮层</td>
+    </tr>
+    <tr>
+      <td><code>Super + Alt + S</code></td>
+      <td>将窗口移动到暂存工作区</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Z</code></td>
+      <td>屏幕放大（重复以放大更多）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Alt + Z</code></td>
+      <td>完全缩小屏幕</td>
+    </tr>
+    <tr>
+      <td><code>Super + /</code></td>
+      <td>正向逐步切换显示器缩放选项</td>
+    </tr>
+    <tr>
+      <td><code>Super + Alt + /</code></td>
+      <td>反向逐步切换显示器缩放选项</td>
+    </tr>
+    <tr>
+      <td><code>Alt + Tab</code></td>
+      <td>在当前工作区的窗口间正向循环</td>
+    </tr>
+    <tr>
+      <td><code>Alt + Shift + Tab</code></td>
+      <td>在当前工作区的窗口间反向循环</td>
+    </tr>
+    <tr>
+      <td><code>Ctrl + Alt + Tab</code></td>
+      <td>在显示器间正向循环焦点</td>
+    </tr>
+    <tr>
+      <td><code>Ctrl + Alt + Shift + Tab</code></td>
+      <td>在显示器间反向循环焦点</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="system-controls">系统控制 <a class="manual__heading-link" href="#system-controls" aria-label="Link to this section">#</a></h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Super + Ctrl + A</code></td>
+      <td>音频面板</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + B</code></td>
+      <td>蓝牙面板</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + W</code></td>
+      <td>Wifi/网络面板</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + D</code></td>
+      <td>显示面板</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + P</code></td>
+      <td>电源面板</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Alt + D</code></td>
+      <td>日历面板</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + 1-9</code></td>
+      <td>按位置切换栏面板</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + S</code></td>
+      <td>共享菜单（通过 LocalSend）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + T</code></td>
+      <td>活动（btop）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + C</code></td>
+      <td>捕获控制（截图/录屏/取色器）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + O</code></td>
+      <td>切换菜单</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + H</code></td>
+      <td>硬件菜单</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Q</code></td>
+      <td>计算器</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + E</code></td>
+      <td>表情符号选择器</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + .</code></td>
+      <td>转码媒体</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Ctrl + A</code></td>
+      <td>选择一个 AI agent</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="adjustments">调整 <a class="manual__heading-link" href="#adjustments" aria-label="Link to this section">#</a></h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Shift + Brightness Up</code></td>
+      <td>最大屏幕亮度</td>
+    </tr>
+    <tr>
+      <td><code>Shift + Brightness Down</code></td>
+      <td>最小屏幕亮度</td>
+    </tr>
+    <tr>
+      <td><code>Alt + Brightness Up/Down</code></td>
+      <td>精确 1% 亮度调整</td>
+    </tr>
+    <tr>
+      <td><code>Alt + Volume Up/Down</code></td>
+      <td>精确 1% 音量调整</td>
+    </tr>
+    <tr>
+      <td><code>Keyboard Brightness Up/Down</code></td>
+      <td>键盘背光变亮/变暗</td>
+    </tr>
+    <tr>
+      <td><code>Keyboard Backlight</code></td>
+      <td>循环切换键盘背光级别</td>
+    </tr>
+    <tr>
+      <td><code>Alt + Play</code></td>
+      <td>下一曲</td>
+    </tr>
+    <tr>
+      <td><code>Alt + Shift + Play</code></td>
+      <td>上一曲</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="launching-apps">启动应用 <a class="manual__heading-link" href="#launching-apps" aria-label="Link to this section">#</a></h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Super + Return</code></td>
+      <td>终端</td>
+    </tr>
+    <tr>
+      <td><code>Super + Alt + Return</code></td>
+      <td>Tmux 终端</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Return</code></td>
+      <td>Herdr（agent 管理器）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Return</code></td>
+      <td>浏览器</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Alt + B</code></td>
+      <td>浏览器（隐私/无痕模式）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + F</code></td>
+      <td>文件管理器</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Alt + F</code></td>
+      <td>终端当前工作目录中的文件管理器</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + M</code></td>
+      <td>音乐（Spotify）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Alt + M</code></td>
+      <td>音乐（cliamp）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + /</code></td>
+      <td>密码管理器（1password）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + N</code></td>
+      <td>编辑器（Neovim）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + C</code></td>
+      <td>日历（<a href="https://hey.com/">HEY</a>）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + E</code></td>
+      <td>电子邮件（<a href="https://hey.com/">HEY</a>）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Alt + E</code></td>
+      <td>新建电子邮件（<a href="https://hey.com/">HEY</a>）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + A</code></td>
+      <td>AI（ChatGPT）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Alt + A</code></td>
+      <td>AI（Grok）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + G</code></td>
+      <td>Messenger（Signal）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + P</code></td>
+      <td>Google Photos</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + S</code></td>
+      <td>Google Maps</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Alt + G</code></td>
+      <td>Messenger（WhatsApp）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Ctrl + G</code></td>
+      <td>Messenger（Google）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + D</code></td>
+      <td>Docker（LazyDocker）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + O</code></td>
+      <td>Obsidian</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + W</code></td>
+      <td>写作（Omawrite）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + X</code></td>
+      <td>X</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Alt + X</code></td>
+      <td>X Compose</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Y</code></td>
+      <td>YouTube</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>在 <code>~/.config/hypr/bindings.lua</code> 中更改/添加绑定。</p>
+
+<h2 id="universal-clipboard">通用剪贴板 <a class="manual__heading-link" href="#universal-clipboard" aria-label="Link to this section">#</a></h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Super + C</code></td>
+      <td>复制</td>
+    </tr>
+    <tr>
+      <td><code>Super + X</code></td>
+      <td>剪切（终端中不可用）</td>
+    </tr>
+    <tr>
+      <td><code>Super + V</code></td>
+      <td>粘贴</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + V</code></td>
+      <td>剪贴板管理器</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>通常在 Linux 上，你需要使用 <code>Ctrl + Shift + C/V</code> 在终端中复制粘贴，在其它地方使用 <code>Ctrl + C/V</code>。这些 Omarchy 统一剪贴板快捷键在任何地方都可用。</p>
+
+<h2 id="capture">捕获 <a class="manual__heading-link" href="#capture" aria-label="Link to this section">#</a></h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Super + Ctrl + C</code></td>
+      <td>捕获菜单（适用于没有 PrintScr 键的键盘）</td>
+    </tr>
+    <tr>
+      <td><code>Print Screen</code></td>
+      <td>截图</td>
+    </tr>
+    <tr>
+      <td><code>Alt + Print Screen</code></td>
+      <td>录屏</td>
+    </tr>
+    <tr>
+      <td><code>Super + Print Screen</code></td>
+      <td>取色器</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Print Screen</code></td>
+      <td>提取文字到剪贴板</td>
+    </tr>
+    <tr>
+      <td><code>Super + Alt + [</code></td>
+      <td>录制时缩小摄像头浮层</td>
+    </tr>
+    <tr>
+      <td><code>Super + Alt + ]</code></td>
+      <td>录制时放大摄像头浮层</td>
+    </tr>
+    <tr>
+      <td><code>Alt + Shift + L</code></td>
+      <td>从 webapp 或 Chromium 复制当前 URL</td>
+    </tr>
+    <tr>
+      <td><code>Alt + Shift + D</code></td>
+      <td>将当前页面的视频下载到 <code>~/Videos</code></td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + X</code></td>
+      <td>开始/停止语音听写（需要 <em>Install &gt; AI &gt; Dictation</em>）</td>
+    </tr>
+    <tr>
+      <td><code>F9</code></td>
+      <td>按键即说语音听写（需要 <em>Install &gt; AI &gt; Dictation</em>）</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>录屏时，快捷键会先询问你想要哪种音频，然后开始录制。再次按下以停止。详见 <a href="../screenshots-recording/">截图与录屏</a>。</p>
+
+<p>所有捕获选项也可在 Omarchy 菜单（<code>Super + Space</code>）的 <em>Trigger &gt; Capture</em> 下访问。</p>
+
+<h2 id="notifications">通知 <a class="manual__heading-link" href="#notifications" aria-label="Link to this section">#</a></h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Super + ,</code></td>
+      <td>忽略最新通知</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + ,</code></td>
+      <td>忽略所有通知</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + ,</code></td>
+      <td>切换静音通知</td>
+    </tr>
+    <tr>
+      <td><code>Super + Alt + ,</code></td>
+      <td>调用最新通知</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Alt + ,</code></td>
+      <td>打开通知历史</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="style">样式 <a class="manual__heading-link" href="#style" aria-label="Link to this section">#</a></h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Super + Ctrl + Shift + Space</code></td>
+      <td>选择新主题</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Space</code></td>
+      <td>选择主题背景</td>
+    </tr>
+    <tr>
+      <td><code>Super + Backspace</code></td>
+      <td>切换窗口透明</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Backspace</code></td>
+      <td>切换单窗口正方形比例</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>额外的背景图片位于 <code>~/.config/omarchy/backgrounds/&lt;主题名称&gt;</code>。也可通过 Omarchy 菜单中的 <em>Install &gt; Style &gt; Background</em> 访问。</p>
+
+<p>所有样式选项也可在 Omarchy 菜单（<code>Super + Space</code>）的 <em>Style</em> 下访问。</p>
+
+<h2 id="toggles">开关 <a class="manual__heading-link" href="#toggles" aria-label="Link to this section">#</a></h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Super + Ctrl + I</code></td>
+      <td>切换空闲时锁定</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + N</code></td>
+      <td>切换夜灯显示色温</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Delete</code></td>
+      <td>切换笔记本显示器开/关</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Alt + Delete</code></td>
+      <td>切换笔记本显示器镜像</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Space</code></td>
+      <td>切换顶部状态栏</td>
+    </tr>
+    <tr>
+      <td><code>Shift + Mute</code></td>
+      <td>切换到下一个音频输出</td>
+    </tr>
+    <tr>
+      <td><code>Shift + Play</code></td>
+      <td>切换到下一个媒体源</td>
+    </tr>
+    <tr>
+      <td><code>Super + Shift + Backspace</code></td>
+      <td>切换窗口间隙</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="reminders">提醒事项 <a class="manual__heading-link" href="#reminders" aria-label="Link to this section">#</a></h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Super + Ctrl + R</code></td>
+      <td>设置提醒</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Alt + R</code></td>
+      <td>查看所有提醒</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Shift + R</code></td>
+      <td>清除所有提醒</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="notices">通知 <a class="manual__heading-link" href="#notices" aria-label="Link to this section">#</a></h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Super + Ctrl + Alt + T</code></td>
+      <td>以通知形式显示时间</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Alt + B</code></td>
+      <td>以通知形式显示电量</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Alt + W</code></td>
+      <td>切换以通知形式显示天气</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="tmux">Tmux <a class="manual__heading-link" href="#tmux" aria-label="Link to this section">#</a></h2>
+
+<p>前缀键是 <code>Ctrl + Space</code>（<code>Ctrl + B</code> 也有效）。你可以在 <code>~/.config/tmux/tmux.conf</code> 中更改这些绑定。</p>
+
+<h3 id="panes">窗格 <a class="manual__heading-link" href="#panes" aria-label="Link to this section">#</a></h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Prefix + v</code></td>
+      <td>在旁侧拆分窗格（垂直）</td>
+    </tr>
+    <tr>
+      <td><code>Prefix + h</code></td>
+      <td>在下侧拆分窗格（水平）</td>
+    </tr>
+    <tr>
+      <td><code>Prefix + x</code></td>
+      <td>关闭窗格</td>
+    </tr>
+    <tr>
+      <td><code>Prefix + z</code></td>
+      <td>切换窗格缩放（全屏）</td>
+    </tr>
+    <tr>
+      <td><code>Alt + Enter</code></td>
+      <td>在下侧拆分窗格（无需前缀）</td>
+    </tr>
+    <tr>
+      <td><code>Alt + Shift + Enter</code></td>
+      <td>在旁侧拆分窗格（无需前缀）</td>
+    </tr>
+    <tr>
+      <td><code>Alt + Escape</code></td>
+      <td>关闭窗格（无需前缀）</td>
+    </tr>
+    <tr>
+      <td><code>Ctrl + Alt + Arrows</code></td>
+      <td>在窗格间移动</td>
+    </tr>
+    <tr>
+      <td><code>Ctrl + Alt + Shift + Arrows</code></td>
+      <td>调整窗格大小</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="windows">窗口 <a class="manual__heading-link" href="#windows" aria-label="Link to this section">#</a></h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Prefix + c</code></td>
+      <td>新建窗口</td>
+    </tr>
+    <tr>
+      <td><code>Prefix + k</code></td>
+      <td>关闭窗口</td>
+    </tr>
+    <tr>
+      <td><code>Prefix + r</code></td>
+      <td>重命名窗口</td>
+    </tr>
+    <tr>
+      <td><code>Alt + 1-9</code></td>
+      <td>跳转到指定窗口</td>
+    </tr>
+    <tr>
+      <td><code>Alt + Arrow Left/Right</code></td>
+      <td>在窗口间移动</td>
+    </tr>
+    <tr>
+      <td><code>Alt + Shift + Arrow Left/Right</code></td>
+      <td>将窗口向左/右移动</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="sessions">会话 <a class="manual__heading-link" href="#sessions" aria-label="Link to this section">#</a></h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Prefix + C</code></td>
+      <td>新建会话</td>
+    </tr>
+    <tr>
+      <td><code>Prefix + K</code></td>
+      <td>关闭会话</td>
+    </tr>
+    <tr>
+      <td><code>Prefix + R</code></td>
+      <td>重命名会话</td>
+    </tr>
+    <tr>
+      <td><code>Prefix + N</code></td>
+      <td>下一个会话</td>
+    </tr>
+    <tr>
+      <td><code>Prefix + P</code></td>
+      <td>上一个会话</td>
+    </tr>
+    <tr>
+      <td><code>Alt + Arrow Up/Down</code></td>
+      <td>在会话间移动</td>
+    </tr>
+    <tr>
+      <td><code>Prefix + s</code></td>
+      <td>列出会话</td>
+    </tr>
+    <tr>
+      <td><code>Prefix + d</code></td>
+      <td>从会话分离</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="copy-mode-vi-style">复制模式（vi 风格） <a class="manual__heading-link" href="#copy-mode-vi-style" aria-label="Link to this section">#</a></h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Prefix + [</code></td>
+      <td>进入复制模式</td>
+    </tr>
+    <tr>
+      <td><code>v</code></td>
+      <td>开始选择（在复制模式中）</td>
+    </tr>
+    <tr>
+      <td><code>y</code></td>
+      <td>复制选择（在复制模式中）</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="general">常规 <a class="manual__heading-link" href="#general" aria-label="Link to this section">#</a></h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Prefix + q</code></td>
+      <td>重新加载配置</td>
+    </tr>
+    <tr>
+      <td><code>Prefix + ?</code></td>
+      <td>显示 Tmux 按键绑定</td>
+    </tr>
+    <tr>
+      <td><code>Prefix + :</code></td>
+      <td>命令提示符</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="tmux-layout-functions">Tmux 布局函数 <a class="manual__heading-link" href="#tmux-layout-functions" aria-label="Link to this section">#</a></h3>
+
+<p>这些函数必须在 Tmux 会话内部运行。</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Command</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>tdl &lt;ai&gt; [&lt;second_ai&gt;]</code></td>
+      <td>创建包含编辑器、AI 和终端的开发布局</td>
+    </tr>
+    <tr>
+      <td><code>tdlm &lt;ai&gt; [&lt;second_ai&gt;]</code></td>
+      <td>为每个子目录创建开发布局</td>
+    </tr>
+    <tr>
+      <td><code>tsl &lt;count&gt; &lt;command&gt;</code></td>
+      <td>创建多窗格 swarm 布局</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="ghostty-terminal">Ghostty 终端 <a class="manual__heading-link" href="#ghostty-terminal" aria-label="Link to this section">#</a></h2>
+
+<p>Ghostty 终端通过 Omarchy 菜单中的 <em>Install &gt; Terminal</em> 安装。</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Ctrl + Shift + E</code></td>
+      <td>在下侧新建拆分</td>
+    </tr>
+    <tr>
+      <td><code>Ctrl + Shift + O</code></td>
+      <td>在旁侧新建拆分</td>
+    </tr>
+    <tr>
+      <td><code>Ctrl + Alt + Arrows</code></td>
+      <td>在拆分间移动</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Shift + Arrows</code></td>
+      <td>按 10 行调整拆分大小</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Shift + Alt + Arrows</code></td>
+      <td>按 100 行调整拆分大小</td>
+    </tr>
+    <tr>
+      <td><code>Ctrl + Shift + T</code></td>
+      <td>新建标签页</td>
+    </tr>
+    <tr>
+      <td><code>Ctrl + Shift + Arrows</code></td>
+      <td>在标签页间移动</td>
+    </tr>
+    <tr>
+      <td><code>Alt + Numbers</code></td>
+      <td>跳转到指定标签页</td>
+    </tr>
+    <tr>
+      <td><code>Shift + Pg Up/Down</code></td>
+      <td>滚动历史</td>
+    </tr>
+    <tr>
+      <td><code>Ctrl + Left mouse</code></td>
+      <td>在浏览器中打开链接</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="file-manager">文件管理器 <a class="manual__heading-link" href="#file-manager" aria-label="Link to this section">#</a></h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Ctrl + L</code></td>
+      <td>跳转到路径</td>
+    </tr>
+    <tr>
+      <td><code>Space</code></td>
+      <td>预览文件（箭头键导航）</td>
+    </tr>
+    <tr>
+      <td><code>Backspace</code></td>
+      <td>返回上一级文件夹</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="neovim-w-lazyvim">Neovim（使用 lazyvim） <a class="manual__heading-link" href="#neovim-w-lazyvim" aria-label="Link to this section">#</a></h2>
+
+<h3 id="navigation">导航操作 <a class="manual__heading-link" href="#navigation" aria-label="Link to this section">#</a></h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Space</code></td>
+      <td>显示命令选项</td>
+    </tr>
+    <tr>
+      <td><code>Space Space</code></td>
+      <td>通过模糊搜索打开文件</td>
+    </tr>
+    <tr>
+      <td><code>Space E</code></td>
+      <td>切换侧边栏</td>
+    </tr>
+    <tr>
+      <td><code>Space G G</code></td>
+      <td>显示 git 控件</td>
+    </tr>
+    <tr>
+      <td><code>Space S G</code></td>
+      <td>搜索文件内容</td>
+    </tr>
+    <tr>
+      <td><code>Ctrl + W W</code></td>
+      <td>在侧边栏与编辑器间跳转</td>
+    </tr>
+    <tr>
+      <td><code>Ctrl + Left/right arrow</code></td>
+      <td>更改侧边栏大小</td>
+    </tr>
+    <tr>
+      <td><code>Shift + H</code></td>
+      <td>跳转到左侧文件标签页</td>
+    </tr>
+    <tr>
+      <td><code>Shift + L</code></td>
+      <td>跳转到右侧文件标签页</td>
+    </tr>
+    <tr>
+      <td><code>Space B D</code></td>
+      <td>关闭文件标签页</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="while-in-sidebar">在侧边栏中时 <a class="manual__heading-link" href="#while-in-sidebar" aria-label="Link to this section">#</a></h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Function</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>A</code></td>
+      <td>在父目录中新建文件</td>
+    </tr>
+    <tr>
+      <td><code>Shift + A</code></td>
+      <td>在父目录中新建子目录</td>
+    </tr>
+    <tr>
+      <td><code>D</code></td>
+      <td>删除高亮文件/目录</td>
+    </tr>
+    <tr>
+      <td><code>M</code></td>
+      <td>移动高亮文件/目录</td>
+    </tr>
+    <tr>
+      <td><code>R</code></td>
+      <td>重命名高亮文件/目录</td>
+    </tr>
+    <tr>
+      <td><code>?</code></td>
+      <td>显示所有命令的帮助</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><a href="https://www.lazyvim.org/keymaps">查看 LazyVim 配置的所有 Neovim 快捷键</a>。</p>
+
+<h2 id="quick-emojis">快速表情符号 <a class="manual__heading-link" href="#quick-emojis" aria-label="Link to this section">#</a></h2>
+
+<p>你可以使用 <code>Super + Ctrl + E</code> 显示一个完整的表情符号选择器，它会将所选内容放到剪贴板上；或者你可以使用这些快速访问选项。</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>EM</th>
+      <th>Clue</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>CapsLock M S</code></td>
+      <td>😄</td>
+      <td>微笑</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M C</code></td>
+      <td>😂</td>
+      <td>哭泣</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M L</code></td>
+      <td>😍</td>
+      <td>爱心</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M V</code></td>
+      <td>✌️</td>
+      <td>胜利</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M H</code></td>
+      <td>❤️</td>
+      <td>心</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M Y</code></td>
+      <td>👍</td>
+      <td>是</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M N</code></td>
+      <td>👎</td>
+      <td>否</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M F</code></td>
+      <td>🖕</td>
+      <td>靠</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M W</code></td>
+      <td>🤞</td>
+      <td>许愿</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M R</code></td>
+      <td>🤘</td>
+      <td>摇滚</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M K</code></td>
+      <td>😘</td>
+      <td>亲亲</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M E</code></td>
+      <td>🙄</td>
+      <td>翻白眼</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M I</code></td>
+      <td>😉</td>
+      <td>眨眼</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M P</code></td>
+      <td>🙏</td>
+      <td>祈祷</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M D</code></td>
+      <td>🤤</td>
+      <td>流口水</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M M</code></td>
+      <td>💰</td>
+      <td>金钱</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M X</code></td>
+      <td>🎉</td>
+      <td>庆祝</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M 1</code></td>
+      <td>💯</td>
+      <td>100%</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M T</code></td>
+      <td>🥂</td>
+      <td>干杯</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M O</code></td>
+      <td>👌</td>
+      <td>好的</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M G</code></td>
+      <td>👋</td>
+      <td>打招呼</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M A</code></td>
+      <td>💪</td>
+      <td>肌肉</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock M B</code></td>
+      <td>🤯</td>
+      <td>爆炸</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="quick-completions">快速补全 <a class="manual__heading-link" href="#quick-completions" aria-label="Link to this section">#</a></h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hotkey</th>
+      <th>Completion</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>CapsLock Space Space</code></td>
+      <td>—（破折号 mdash）</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock Space N</code></td>
+      <td>你的姓名（在安装时输入）</td>
+    </tr>
+    <tr>
+      <td><code>CapsLock Space E</code></td>
+      <td>你的电子邮件（在安装时输入）</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>你可以通过编辑 <code>~/.XCompose</code> 添加更多自己的内容，然后在终端中运行 <code>omarchy-restart-xcompose</code> 使更改生效。</p>
+
+      <nav class="manual__pagination">
+        <a class="manual__pagination-previous" href="../themes/" rel="prev">← 主题</a>
+        <a class="manual__pagination-contents" href="../toc/">目录</a>
+        <a class="manual__pagination-next" href="../unified-clipboard-history/" rel="next">统一剪贴板与历史 →</a>
+      </nav>
+    </article>
+  </div>
+    </main>
+
+  </body>
+</html>

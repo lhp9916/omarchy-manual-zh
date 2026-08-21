@@ -1,0 +1,209 @@
+<!doctype html>
+
+<html lang="zh-CN">
+  <head>
+    <title>导航操作 — The Omarchy Manual</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <meta name="description" content="Everything in Omarchy happens via the keyboard — EVERYTHING! When the system first starts, you literally can&#39;t do a thing with the mouse alone. But you can...">
+
+    <meta property="og:site_name" content="Omarchy">
+    <meta property="og:title" content="Navigation">
+    <meta property="og:description" content="Everything in Omarchy happens via the keyboard — EVERYTHING! When the system first starts, you literally can&#39;t do a thing with the mouse alone. But you can...">
+    <meta property="og:image" content="https://omarchy.org/assets/images/opengraph.png">
+    <meta property="og:url" content="https://omarchy.org/manual/navigation/">
+    <meta property="og:type" content="article">
+
+    <link rel="icon" href="../../assets/images/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="../../assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/root.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/elements.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/footer.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/header.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/pre.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/manual.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/search.css">
+
+    <script src="../../assets/js/manual.js" type="module"></script>
+    <script defer data-domain="omarchy.org" src="https://plausible.io/js/script.js"></script>
+  </head>
+
+  <body>
+    <div class="pre">
+      <a href="https://omarchy.org/">
+<pre>
+                  ▄▄▄
+  ▄█████▄    ▄███████████▄    ▄███████   ▄███████   ▄███████   ▄█   █▄    ▄█   █▄
+ ███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+ ███   ███  ███   ███   ███  ███   ███  ███   ███  ███   █▀   ███   ███  ███   ███
+ ███   ███  ███   ███   ███ ▄███▄▄▄███ ▄███▄▄▄██▀  ███       ▄███▄▄▄███▄ ███▄▄▄███
+ ███   ███  ███   ███   ███ ▀███▀▀▀███ ▀███▀▀▀▀    ███      ▀▀███▀▀▀███  ▀▀▀▀▀▀███
+ ███   ███  ███   ███   ███  ███   ███ ██████████  ███   █▄   ███   ███  ▄██   ███
+ ███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+  ▀█████▀    ▀█   ███   █▀   ███   █▀   ███   ███  ███████▀   ███   █▀    ▀█████▀
+                                        ███   █▀
+</pre>
+      </a>
+    </div>
+
+    <header class="header">
+      <h1>The Manual</h1>
+    </header>
+
+    <main class="main">
+  <div class="manual manual--chapter">
+    <div class="manual__sidebar">
+      <search class="search" hidden>
+        <div class="search__field">
+          <input class="search__input" id="search" type="search" role="combobox"
+                 placeholder="Search" aria-label="Search the manual"
+                 aria-controls="search-results" aria-expanded="false" aria-autocomplete="list"
+                 autocomplete="off" autocapitalize="off" spellcheck="false">
+          <kbd class="search__shortcut">/</kbd>
+        </div>
+
+        <div class="search__results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </search>
+      <nav class="manual__toc" aria-label="Chapters">
+        <ol>
+          <li><a href="../">欢迎使用 Omarchy！</a></li>
+          <li><a href="../getting-started/">入门指南</a></li>
+          <li><a href="../coming-from-mac-or-windows/">从 Mac 或 Windows 迁移而来</a></li>
+          <li><a href="../navigation/" aria-current="page">导航操作</a></li>
+          <li><a href="../the-top-bar/">顶部状态栏</a></li>
+          <li><a href="../themes/">主题</a></li>
+          <li><a href="../hotkeys/">快捷键</a></li>
+          <li><a href="../unified-clipboard-history/">统一剪贴板与历史</a></li>
+          <li><a href="../reminders/">提醒事项</a></li>
+          <li><a href="../notices/">通知</a></li>
+          <li><a href="../text-extraction-dictation/">文字提取与语音听写</a></li>
+          <li><a href="../screenshots-recording/">截图与录屏</a></li>
+          <li><a href="../toggles-idle-screensaver/">开关、闲置与屏保</a></li>
+          <li><a href="../omarchy-cli/">Omarchy 命令行工具</a></li>
+          <li><a href="../terminal/">终端</a></li>
+          <li><a href="../neovim/">Neovim</a></li>
+          <li><a href="../ai/">人工智能</a></li>
+          <li><a href="../development-tools/">开发工具</a></li>
+          <li><a href="../shell-tools/">Shell 工具</a></li>
+          <li><a href="../shell-functions/">Shell 函数</a></li>
+          <li><a href="../tuis/">终端界面程序</a></li>
+          <li><a href="../guis/">图形界面程序</a></li>
+          <li><a href="../browsers/">浏览器</a></li>
+          <li><a href="../commercial-apps-services/">商业应用与服务</a></li>
+          <li><a href="../web-apps/">网页应用</a></li>
+          <li><a href="../gaming/">游戏</a></li>
+          <li><a href="../filling-out-pdfs/">填写 PDF 表单</a></li>
+          <li><a href="../windows-vm/">Windows 虚拟机</a></li>
+          <li><a href="../other-packages/">其他软件包</a></li>
+          <li><a href="../updates/">更新</a></li>
+          <li><a href="../dotfiles/">点文件</a></li>
+          <li><a href="../shell-plugins/">Shell 插件</a></li>
+          <li><a href="../monitors/">显示器</a></li>
+          <li><a href="../keyboard-mouse-trackpad/">键盘、鼠标与触控板</a></li>
+          <li><a href="../networking/">网络</a></li>
+          <li><a href="../system-sleep/">系统休眠</a></li>
+          <li><a href="../hardware-authentication/">硬件身份验证</a></li>
+          <li><a href="../fonts/">字体</a></li>
+          <li><a href="../backgrounds/">壁纸背景</a></li>
+          <li><a href="../prompt/">命令行提示符</a></li>
+          <li><a href="../branding/">品牌定制</a></li>
+          <li><a href="../common-tweaks/">常见自定义调整</a></li>
+          <li><a href="../making-your-own-theme/">制作自己的主题</a></li>
+          <li><a href="../mac-support/">Mac 支持</a></li>
+          <li><a href="../troubleshooting/">故障排查</a></li>
+          <li><a href="../faq/">常见问题</a></li>
+          <li><a href="../system-snapshots/">系统快照</a></li>
+          <li><a href="../security/">安全</a></li>
+          <li><a href="../omarchy-on/">Omarchy 适用的设备</a></li>
+          <li><a href="../dual-boot-install/">双系统安装</a></li>
+          <li><a href="../unattended-installs/">无人值守安装</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <article class="manual__content">
+      <h1>导航操作</h1>
+<p>Omarchy 中一切操作都通过键盘完成 —— <em>一切！</em> 系统刚启动时，你单凭鼠标几乎什么都做不了。但你可以按下 <code>Super + Space</code> 调出 Omarchy 菜单，从那里你几乎能完成所有事情。</p>
+
+<p>但 Omarchy 菜单在大多数时候甚至都不是被设计成操作系统的主力方式。我们可以比那更快！所有最重要的应用都直接绑定到各自的快捷键上。你用 <code>Super + Return</code> 启动终端，用 <code>Super + Shift + Return</code> 启动浏览器。试着先后打开它们，你就能看到 Hyprland 平铺布局的魔力：</p>
+
+<p><img src="../images/navigation-browser-terminal.webp" alt="navigation-browser-terminal" /></p>
+
+<p>然后按下 <code>Super + J</code>，让它们上下堆叠，而不是左右并排：</p>
+
+<p><img src="../images/navigation-stacked.webp" alt="navigation-stacked" /></p>
+
+<p>再次按下 <code>Super + J</code>，让它们回到左右并排的位置。然后在浏览器上尝试 <code>Super + Shift + Arrow Right</code> 来交换窗口。</p>
+
+<p>现在试试 <code>Super + Ctrl + T</code> 启动活动监视器。它会以浮动窗口的形式出现。你可以用 <code>Super + T</code> 将其平铺（再按一次又变回浮动）。现在按下 <code>Super + Shift + F</code> 打开文件管理器。你会得到一个整齐的四分屏布局：</p>
+
+<p><img src="../images/navigation-fourway-tiling.webp" alt="navigation-fourway-tiling" /></p>
+
+<p>你用 <code>Super + Arrow</code> 在想要激活的窗口之间导航。这会切换焦点，并把光标移动到新应用的中心。</p>
+
+<p>如果你按下 <code>Super + Shift + 2</code>，会把当前聚焦的应用移动到第二个工作区。<code>Super + Shift + 1</code> 把它移回来。（而 <code>Super + Shift + Alt + 2</code> 会把当前聚焦的应用移动到第二个工作区，但不切换过去）。</p>
+
+<p>如果你按住 <code>Super</code> 并用鼠标点击某个窗口，你就可以重新摆放它的位置。如果你按住 <code>Super</code> 并用鼠标右键，就可以自由调整窗口大小。</p>
+
+<p>你用 <code>Super + W</code> 关闭窗口（用 <code>Ctrl + Alt + Delete</code> 关闭所有窗口）。</p>
+
+<p>你也可以用 <code>Super + F</code> 进入全屏，或者仅全宽（保留顶部状态栏）用 <code>Super + Alt + F</code>，或者在窗口内全屏用 <code>Super + Ctrl + F</code>（适合看 YouTube！）。</p>
+
+<h3 id="dwindle-vs-scrolling-layout">Dwindle 与 scrolling 布局 <a class="manual__heading-link" href="#dwindle-vs-scrolling-layout" aria-label="Link to this section">#</a></h3>
+
+<p>Omarchy 的默认布局叫做 dwindle。它会把你在一个工作区中打开的所有窗口都保持可见，哪怕需要把它们缩小。</p>
+
+<p><img src="../images/navigation-dwindle-layout.webp" alt="navigation-dwindle-layout" /></p>
+
+<p>但你也可以把某个工作区切换为 scrolling 布局，窗口在其中左右排成一列，一直延伸到屏幕可见边界之外。你可以通过 <code>Super + L</code> 把单个工作区切换成这种布局。</p>
+
+<p><img src="../images/navigation-scrolling-layout.webp" alt="navigation-scrolling-layout" /></p>
+
+<p>这个选择是按工作区生效的，并且会保留。所以你可以让工作区 1 保持 dwindle 用于浏览，工作区 2 保持 scrolling 用于写代码，重启后它们仍会保持这种方式。（同样的功能也可以在 Omarchy 菜单的 <em>触发器 &gt; 切换 &gt; 工作区布局</em> 中找到）。</p>
+
+<p>如果你希望把 scrolling 布局作为默认，可以在 <code>~/.config/hypr/looknfeel.lua</code> 中设置：</p>
+
+<pre><code class="language-lua">hl.config({
+  general = {
+    layout = "scrolling",
+  },
+})
+</code></pre>
+
+<h3 id="grouping-windows">窗口分组 <a class="manual__heading-link" href="#grouping-windows" aria-label="Link to this section">#</a></h3>
+
+<p>你可以用 <code>Super + G</code> 将窗口分组。一旦进入某个分组，你在它处于激活状态时启动的每个窗口都属于这个分组。你可以用 <code>Super + Ctrl + Arrow Left/Right</code> 或 <code>Super + Alt + 1/2/3/4</code> 在分组的窗口之间移动，直接按顺序跳到对应窗口。</p>
+
+<p>你可以用 <code>Super + Alt + G</code> 把一个窗口移出分组，或者再按一次 <code>Super + G</code> 解散整个分组。最后，你可以用 <code>Super + Alt + Arrows</code> 把分组外的窗口移入分组。</p>
+
+<h3 id="popping-windows">弹出窗口 <a class="manual__heading-link" href="#popping-windows" aria-label="Link to this section">#</a></h3>
+
+<p>你可以用 <code>Super + O</code> 把一个窗口从它所属的工作区中"弹出"。这会把窗口固定为一个浮动窗口，无论你切换到哪个工作区，它都跟着你。非常适合视频播放器等场景。</p>
+
+<p><img src="../images/navigation-popped-window.webp" alt="navigation-popped-window" /></p>
+
+<h3 id="scratchpad-workspace">便签工作区 <a class="manual__heading-link" href="#scratchpad-workspace" aria-label="Link to this section">#</a></h3>
+
+<p>最后，还有一个特殊的便签工作区，它会叠加在你当前所在的工作区之上。你用 <code>Super + S</code> 访问其中的内容，用 <code>Super + Alt + S</code> 把窗口放到其中。</p>
+
+<p>它很适合用来放置控件，或是你希望在不离开当前工作区的情况下快速交互的终端。如果你想把一个窗口移出便签工作区，只需用类似 <code>Super + Shift + 1</code> 的方式直接把它移到另一个工作区即可。</p>
+
+<h3 id="it-takes-some-getting-used-to">需要一点适应时间！ <a class="manual__heading-link" href="#it-takes-some-getting-used-to" aria-label="Link to this section">#</a></h3>
+
+<p>用这种方式操作桌面需要一点时间来适应，但一旦你习惯了，就很难再回到传统的鼠标驱动桌面体验了！</p>
+
+      <nav class="manual__pagination">
+        <a class="manual__pagination-previous" href="../coming-from-mac-or-windows/" rel="prev">← 从 Mac 或 Windows 迁移而来</a>
+        <a class="manual__pagination-contents" href="../toc/">目录</a>
+        <a class="manual__pagination-next" href="../the-top-bar/" rel="next">顶部状态栏 →</a>
+      </nav>
+    </article>
+  </div>
+    </main>
+
+  </body>
+</html>

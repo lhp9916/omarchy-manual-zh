@@ -1,0 +1,266 @@
+<!doctype html>
+
+<html lang="zh-CN">
+  <head>
+    <title>主题 — The Omarchy Manual</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <meta name="description" content="Omarchy comes with twenty-two beautiful themes. You can select between them via Style &gt; Theme in the Omarchy Menu (Super + Space) or hop directly to the...">
+
+    <meta property="og:site_name" content="Omarchy">
+    <meta property="og:title" content="Themes">
+    <meta property="og:description" content="Omarchy comes with twenty-two beautiful themes. You can select between them via Style &gt; Theme in the Omarchy Menu (Super + Space) or hop directly to the...">
+    <meta property="og:image" content="https://omarchy.org/assets/images/opengraph.png">
+    <meta property="og:url" content="https://omarchy.org/manual/themes/">
+    <meta property="og:type" content="article">
+
+    <link rel="icon" href="../../assets/images/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="../../assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/root.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/elements.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/footer.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/header.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/pre.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/manual.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/search.css">
+
+    <script src="../../assets/js/manual.js" type="module"></script>
+    <script defer data-domain="omarchy.org" src="https://plausible.io/js/script.js"></script>
+  </head>
+
+  <body>
+    <div class="pre">
+      <a href="https://omarchy.org/">
+<pre>
+                  ▄▄▄
+  ▄█████▄    ▄███████████▄    ▄███████   ▄███████   ▄███████   ▄█   █▄    ▄█   █▄
+ ███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+ ███   ███  ███   ███   ███  ███   ███  ███   ███  ███   █▀   ███   ███  ███   ███
+ ███   ███  ███   ███   ███ ▄███▄▄▄███ ▄███▄▄▄██▀  ███       ▄███▄▄▄███▄ ███▄▄▄███
+ ███   ███  ███   ███   ███ ▀███▀▀▀███ ▀███▀▀▀▀    ███      ▀▀███▀▀▀███  ▀▀▀▀▀▀███
+ ███   ███  ███   ███   ███  ███   ███ ██████████  ███   █▄   ███   ███  ▄██   ███
+ ███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+  ▀█████▀    ▀█   ███   █▀   ███   █▀   ███   ███  ███████▀   ███   █▀    ▀█████▀
+                                        ███   █▀
+</pre>
+      </a>
+    </div>
+
+    <header class="header">
+      <h1>The Manual</h1>
+    </header>
+
+    <main class="main">
+  <div class="manual manual--chapter">
+    <div class="manual__sidebar">
+      <search class="search" hidden>
+        <div class="search__field">
+          <input class="search__input" id="search" type="search" role="combobox"
+                 placeholder="Search" aria-label="Search the manual"
+                 aria-controls="search-results" aria-expanded="false" aria-autocomplete="list"
+                 autocomplete="off" autocapitalize="off" spellcheck="false">
+          <kbd class="search__shortcut">/</kbd>
+        </div>
+
+        <div class="search__results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </search>
+      <nav class="manual__toc" aria-label="Chapters">
+        <ol>
+          <li><a href="../">欢迎使用 Omarchy！</a></li>
+          <li><a href="../getting-started/">入门指南</a></li>
+          <li><a href="../coming-from-mac-or-windows/">从 Mac 或 Windows 迁移而来</a></li>
+          <li><a href="../navigation/">导航操作</a></li>
+          <li><a href="../the-top-bar/">顶部状态栏</a></li>
+          <li><a href="../themes/" aria-current="page">主题</a></li>
+          <li><a href="../hotkeys/">快捷键</a></li>
+          <li><a href="../unified-clipboard-history/">统一剪贴板与历史</a></li>
+          <li><a href="../reminders/">提醒事项</a></li>
+          <li><a href="../notices/">通知</a></li>
+          <li><a href="../text-extraction-dictation/">文字提取与语音听写</a></li>
+          <li><a href="../screenshots-recording/">截图与录屏</a></li>
+          <li><a href="../toggles-idle-screensaver/">开关、闲置与屏保</a></li>
+          <li><a href="../omarchy-cli/">Omarchy 命令行工具</a></li>
+          <li><a href="../terminal/">终端</a></li>
+          <li><a href="../neovim/">Neovim</a></li>
+          <li><a href="../ai/">人工智能</a></li>
+          <li><a href="../development-tools/">开发工具</a></li>
+          <li><a href="../shell-tools/">Shell 工具</a></li>
+          <li><a href="../shell-functions/">Shell 函数</a></li>
+          <li><a href="../tuis/">终端界面程序</a></li>
+          <li><a href="../guis/">图形界面程序</a></li>
+          <li><a href="../browsers/">浏览器</a></li>
+          <li><a href="../commercial-apps-services/">商业应用与服务</a></li>
+          <li><a href="../web-apps/">网页应用</a></li>
+          <li><a href="../gaming/">游戏</a></li>
+          <li><a href="../filling-out-pdfs/">填写 PDF 表单</a></li>
+          <li><a href="../windows-vm/">Windows 虚拟机</a></li>
+          <li><a href="../other-packages/">其他软件包</a></li>
+          <li><a href="../updates/">更新</a></li>
+          <li><a href="../dotfiles/">点文件</a></li>
+          <li><a href="../shell-plugins/">Shell 插件</a></li>
+          <li><a href="../monitors/">显示器</a></li>
+          <li><a href="../keyboard-mouse-trackpad/">键盘、鼠标与触控板</a></li>
+          <li><a href="../networking/">网络</a></li>
+          <li><a href="../system-sleep/">系统休眠</a></li>
+          <li><a href="../hardware-authentication/">硬件身份验证</a></li>
+          <li><a href="../fonts/">字体</a></li>
+          <li><a href="../backgrounds/">壁纸背景</a></li>
+          <li><a href="../prompt/">命令行提示符</a></li>
+          <li><a href="../branding/">品牌定制</a></li>
+          <li><a href="../common-tweaks/">常见自定义调整</a></li>
+          <li><a href="../making-your-own-theme/">制作自己的主题</a></li>
+          <li><a href="../mac-support/">Mac 支持</a></li>
+          <li><a href="../troubleshooting/">故障排查</a></li>
+          <li><a href="../faq/">常见问题</a></li>
+          <li><a href="../system-snapshots/">系统快照</a></li>
+          <li><a href="../security/">安全</a></li>
+          <li><a href="../omarchy-on/">Omarchy 适用的设备</a></li>
+          <li><a href="../dual-boot-install/">双系统安装</a></li>
+          <li><a href="../unattended-installs/">无人值守安装</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <article class="manual__content">
+      <h1>主题</h1>
+<p>Omarchy 自带二十二款精美主题。你可以在 Omarchy 菜单（<code>Super + Space</code>）中通过 <em>样式 &gt; 主题</em> 进行选择，也可以直接用 <code>Super + Ctrl + Shift + Space</code> 跳转到主题选择器。</p>
+
+<p>每个主题都会为桌面、终端、neovim、活动监视屏（btop）、Chromium，以及整个 Omarchy shell 设置样式：顶部状态栏、菜单、通知、OSD 和锁屏界面。（对于 Obsidian，你必须在应用内通过 <em>外观 &gt; 主题</em> 手动选择 Omarchy 主题）。</p>
+
+<p>主题拥有一组背景图片，你可以用 <code>Super + Ctrl + Space</code> 在其中挑选。</p>
+
+<p>你可以在<a href="https://omarchy.org/themes/">额外主题页面</a>找到更多主题，甚至可以<a href="../making-your-own-theme/">制作自己的主题</a>。</p>
+
+<p><img src="../images/tokyo-night-preview.webp" alt="tokyo-night" />
+<em>Tokyo Night</em></p>
+
+<p><img src="../images/catppuccin-preview.webp" alt="catppuccin" />
+<em>Catppuccin</em></p>
+
+<p><img src="../images/lumon-preview.webp" alt="lumon" />
+<em>Lumon</em></p>
+
+<p><img src="../images/ethereal-preview.webp" alt="ethereal" />
+<em>Ethereal</em></p>
+
+<p><img src="../images/everforest-preview.webp" alt="everforest" />
+<em>Everforest</em></p>
+
+<p><img src="../images/gruvbox-preview.webp" alt="gruvbox" />
+<em>Gruvbox</em></p>
+
+<p><img src="../images/miasma-preview.webp" alt="miasma" />
+<em>Miasma</em></p>
+
+<p><img src="../images/hackerman-preview.webp" alt="hackerman" />
+<em>Hackerman</em></p>
+
+<p><img src="../images/osaka-jade-preview.webp" alt="osaka-jade" />
+<em>Osaka Jade</em></p>
+
+<p><img src="../images/kanagawa-preview.webp" alt="kanagawa" />
+<em>Kanagawa</em></p>
+
+<p><img src="../images/nord-preview.webp" alt="nord" />
+<em>Nord</em></p>
+
+<p><img src="../images/matte-black-preview.webp" alt="matte-black" />
+<em>Matte Black</em></p>
+
+<p><img src="../images/vantablack-preview.webp" alt="vantablack" />
+<em>Vantablack</em></p>
+
+<p><img src="../images/ristretto-preview.webp" alt="ristretto" />
+<em>Ristretto</em></p>
+
+<p><img src="../images/retro-82-preview.webp" alt="retro-82" />
+<em>Retro 82</em></p>
+
+<p><img src="../images/flexoki-light-preview.webp" alt="flexoki-light" />
+<em>Flexoki Light</em></p>
+
+<p><img src="../images/rose-pine-preview.webp" alt="rose-pine" />
+<em>Rose Pine</em></p>
+
+<p><img src="../images/catppuccin-latte-preview.webp" alt="catppuccin-latte" />
+<em>Catppuccin Latte</em></p>
+
+<p><img src="../images/white-preview.webp" alt="white" />
+<em>White</em></p>
+
+<h3 id="unlocks">解锁界面 <a class="manual__heading-link" href="#unlocks" aria-label="Link to this section">#</a></h3>
+
+<p>主题还可以拥有自定义的解锁界面设计，用于开机解密过程。你可以在 <em>样式 &gt; 解锁</em> 下选择其中之一。它们看起来是这样的：</p>
+
+<p><img src="../images/catppuccin-preview-unlock.webp" alt="catppuccin" />
+<em>Catppuccin</em></p>
+
+<p><img src="../images/catppuccin-latte-preview-unlock.webp" alt="catppuccin-latte" />
+<em>Catppuccin Latte</em></p>
+
+<p><img src="../images/ethereal-preview-unlock.webp" alt="ethereal" />
+<em>Ethereal</em></p>
+
+<p><img src="../images/everforest-preview-unlock.webp" alt="everforest" />
+<em>Everforest</em></p>
+
+<p><img src="../images/flexoki-light-preview-unlock.webp" alt="flexoki-light" />
+<em>Flexoki Light</em></p>
+
+<p><img src="../images/gruvbox-preview-unlock.webp" alt="gruvbox" />
+<em>Gruvbox</em></p>
+
+<p><img src="../images/hackerman-preview-unlock.webp" alt="hackerman" />
+<em>Hackerman</em></p>
+
+<p><img src="../images/kanagawa-preview-unlock.webp" alt="kanagawa" />
+<em>Kanagawa</em></p>
+
+<p><img src="../images/lumon-preview-unlock.webp" alt="lumon" />
+<em>Lumon</em></p>
+
+<p><img src="../images/matte-black-preview-unlock.webp" alt="matte-black" />
+<em>Matte Black</em></p>
+
+<p><img src="../images/miasma-preview-unlock.webp" alt="miasma" />
+<em>Miasma</em></p>
+
+<p><img src="../images/nord-preview-unlock.webp" alt="nord" />
+<em>Nord</em></p>
+
+<p><img src="../images/osaka-jade-preview-unlock.webp" alt="osaka-jade" />
+<em>Osaka Jade</em></p>
+
+<p><img src="../images/retro-82-preview-unlock.webp" alt="retro-82" />
+<em>Retro 82</em></p>
+
+<p><img src="../images/ristretto-preview-unlock.webp" alt="ristretto" />
+<em>Ristretto</em></p>
+
+<p><img src="../images/rose-pine-preview-unlock.webp" alt="rose-pine" />
+<em>Rose Pine</em></p>
+
+<p><img src="../images/tokyo-night-preview-unlock.webp" alt="tokyo-night" />
+<em>Tokyo Night</em></p>
+
+<p><img src="../images/vantablack-preview-unlock.webp" alt="vantablack" />
+<em>Vantablack</em></p>
+
+<p><img src="../images/white-preview-unlock.webp" alt="white" />
+<em>White</em></p>
+
+      <nav class="manual__pagination">
+        <a class="manual__pagination-previous" href="../the-top-bar/" rel="prev">← 顶部状态栏</a>
+        <a class="manual__pagination-contents" href="../toc/">目录</a>
+        <a class="manual__pagination-next" href="../hotkeys/" rel="next">快捷键 →</a>
+      </nav>
+    </article>
+  </div>
+    </main>
+
+  </body>
+</html>

@@ -1,0 +1,277 @@
+<!doctype html>
+
+<html lang="zh-CN">
+  <head>
+    <title>截图与录屏 — The Omarchy Manual</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <meta name="description" content="Everything you can grab off the screen hangs off the Print Screen key. One key on its own takes a picture, and the modifiers take a recording, a colour, or...">
+
+    <meta property="og:site_name" content="Omarchy">
+    <meta property="og:title" content="Screenshots &amp; Recording">
+    <meta property="og:description" content="Everything you can grab off the screen hangs off the Print Screen key. One key on its own takes a picture, and the modifiers take a recording, a colour, or...">
+    <meta property="og:image" content="https://omarchy.org/assets/images/opengraph.png">
+    <meta property="og:url" content="https://omarchy.org/manual/screenshots-recording/">
+    <meta property="og:type" content="article">
+
+    <link rel="icon" href="../../assets/images/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="../../assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/root.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/elements.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/footer.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/header.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/pre.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/manual.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/search.css">
+
+    <script src="../../assets/js/manual.js" type="module"></script>
+    <script defer data-domain="omarchy.org" src="https://plausible.io/js/script.js"></script>
+  </head>
+
+  <body>
+    <div class="pre">
+      <a href="https://omarchy.org/">
+<pre>
+                 ▄▄▄
+ ▄█████▄    ▄███████████▄    ▄███████   ▄███████   ▄███████   ▄█   █▄    ▄█   █▄
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   █▀   ███   ███  ███   ███
+███   ███  ███   ███   ███ ▄███▄▄▄███ ▄███▄▄▄██▀  ███       ▄███▄▄▄███▄ ███▄▄▄███
+███   ███  ███   ███   ███ ▀███▀▀▀███ ▀███▀▀▀▀    ███      ▀▀███▀▀▀███  ▀▀▀▀▀▀███
+███   ███  ███   ███   ███  ███   ███ ██████████  ███   █▄   ███   ███  ▄██   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+ ▀█████▀    ▀█   ███   █▀   ███   █▀   ███   ███  ███████▀   ███   █▀    ▀█████▀
+                                        ███   █▀
+</pre>
+      </a>
+    </div>
+
+    <header class="header">
+      <h1>手册</h1>
+    </header>
+
+    <main class="main">
+  <div class="manual manual--chapter">
+    <div class="manual__sidebar">
+      <search class="search" hidden>
+        <div class="search__field">
+          <input class="search__input" id="search" type="search" role="combobox"
+                 placeholder="Search" aria-label="Search the manual"
+                 aria-controls="search-results" aria-expanded="false" aria-autocomplete="list"
+                 autocomplete="off" autocapitalize="off" spellcheck="false">
+          <kbd class="search__shortcut">/</kbd>
+        </div>
+
+        <div class="search__results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </search>
+      <nav class="manual__toc" aria-label="Chapters">
+        <ol>
+          <li><a href="../">欢迎使用 Omarchy！</a></li>
+          <li><a href="../getting-started/">入门指南</a></li>
+          <li><a href="../coming-from-mac-or-windows/">从 Mac 或 Windows 迁移而来</a></li>
+          <li><a href="../navigation/">导航操作</a></li>
+          <li><a href="../the-top-bar/">顶部状态栏</a></li>
+          <li><a href="../themes/">主题</a></li>
+          <li><a href="../hotkeys/">快捷键</a></li>
+          <li><a href="../unified-clipboard-history/">统一剪贴板与历史</a></li>
+          <li><a href="../reminders/">提醒事项</a></li>
+          <li><a href="../notices/">通知</a></li>
+          <li><a href="../text-extraction-dictation/">文字提取与语音听写</a></li>
+          <li><a href="../screenshots-recording/" aria-current="page">截图与录屏</a></li>
+          <li><a href="../toggles-idle-screensaver/">开关、闲置与屏保</a></li>
+          <li><a href="../omarchy-cli/">Omarchy 命令行工具</a></li>
+          <li><a href="../terminal/">终端</a></li>
+          <li><a href="../neovim/">Neovim</a></li>
+          <li><a href="../ai/">人工智能</a></li>
+          <li><a href="../development-tools/">开发工具</a></li>
+          <li><a href="../shell-tools/">Shell 工具</a></li>
+          <li><a href="../shell-functions/">Shell 函数</a></li>
+          <li><a href="../tuis/">终端界面程序</a></li>
+          <li><a href="../guis/">图形界面程序</a></li>
+          <li><a href="../browsers/">浏览器</a></li>
+          <li><a href="../commercial-apps-services/">商业应用与服务</a></li>
+          <li><a href="../web-apps/">网页应用</a></li>
+          <li><a href="../gaming/">游戏</a></li>
+          <li><a href="../filling-out-pdfs/">填写 PDF 表单</a></li>
+          <li><a href="../windows-vm/">Windows 虚拟机</a></li>
+          <li><a href="../other-packages/">其他软件包</a></li>
+          <li><a href="../updates/">更新</a></li>
+          <li><a href="../dotfiles/">点文件</a></li>
+          <li><a href="../shell-plugins/">Shell 插件</a></li>
+          <li><a href="../monitors/">显示器</a></li>
+          <li><a href="../keyboard-mouse-trackpad/">键盘、鼠标与触控板</a></li>
+          <li><a href="../networking/">网络</a></li>
+          <li><a href="../system-sleep/">系统休眠</a></li>
+          <li><a href="../hardware-authentication/">硬件身份验证</a></li>
+          <li><a href="../fonts/">字体</a></li>
+          <li><a href="../backgrounds/">壁纸背景</a></li>
+          <li><a href="../prompt/">命令行提示符</a></li>
+          <li><a href="../branding/">品牌定制</a></li>
+          <li><a href="../common-tweaks/">常见自定义调整</a></li>
+          <li><a href="../making-your-own-theme/">制作自己的主题</a></li>
+          <li><a href="../mac-support/">Mac 支持</a></li>
+          <li><a href="../troubleshooting/">故障排查</a></li>
+          <li><a href="../faq/">常见问题</a></li>
+          <li><a href="../system-snapshots/">系统快照</a></li>
+          <li><a href="../security/">安全</a></li>
+          <li><a href="../omarchy-on/">Omarchy 适用的设备</a></li>
+          <li><a href="../dual-boot-install/">双系统安装</a></li>
+          <li><a href="../unattended-installs/">无人值守安装</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <article class="manual__content">
+      <h1>截图与录屏</h1>
+<p>屏幕上你能抓取的一切功能，全都挂在 Print Screen 键上。单独按这个键就是截一张图，配合修饰键则可以用来录屏、取色，或者提取某个区域内的文字。如果你的键盘压根没有 Print Screen 键，按 <code>Super + Ctrl + C</code> 会以菜单形式打开同样的一套功能。</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>快捷键</th>
+      <th>功能</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Print Screen</code></td>
+      <td>截图</td>
+    </tr>
+    <tr>
+      <td><code>Alt + Print Screen</code></td>
+      <td>录屏（或停止正在进行的录制）</td>
+    </tr>
+    <tr>
+      <td><code>Super + Print Screen</code></td>
+      <td>取色器</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + Print Screen</code></td>
+      <td>提取所选区域中的文字</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + C</code></td>
+      <td>截图菜单</td>
+    </tr>
+    <tr>
+      <td><code>Super + Ctrl + .</code></td>
+      <td>转码图片或视频</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="screenshots">截图 <a class="manual__heading-link" href="#screenshots" aria-label="Link to this section">#</a></h2>
+
+<p>按下 <code>Print Screen</code>，屏幕会冻结，这样你在瞄准时就没什么会乱动了。拖出一个框就是自由区域截图；或者直接点一下，截图就会吸附到你点击位置所在的矩形——如果点在窗口上就是那个窗口，点在状态栏或空隙上就是整块显示器。改变主意了？再按一次 <code>Print Screen</code> 就能取消选择器。</p>
+
+<p>结果会同时落到两个地方：你图片目录里的一张 PNG，以及剪贴板，这样你就可以用 <code>Super + V</code> 直接粘贴到聊天窗口里。还会弹出一个带缩略图的通知。点击它（或按 <code>Super + Alt + ,</code> 调出最近一条通知），截图就会在 Tensaku 标注编辑器里打开，发送之前你可以在上面画箭头和方框。</p>
+
+<p>文件默认落在 <code>~/Pictures</code>，命名为 <code>screenshot-2026-08-13_14-22-05.png</code>。如果你想把它们单独放在一个文件夹里，可以设置 <code>OMARCHY_SCREENSHOT_DIR</code>——关于会话环境变量放在哪里，请参阅<a href="../faq/">常见问题</a>。如果该目录不存在，Omarchy 会帮你创建。你也可以用 <code>OMARCHY_SCREENSHOT_EDITOR</code> 换掉编辑器。</p>
+
+<p>在终端里，<code>omarchy screenshot</code> 也能完成同样的截图，而且你可以更明确：<code>omarchy capture screenshot region</code> 仅作自由区域截图，<code>windows</code> 吸附到窗口和显示器矩形，或者 <code>fullscreen</code> 跳过选择器直接截取当前聚焦的显示器。第二个参数用 <code>copy</code> 则只放到剪贴板，<code>save</code> 则只存到磁盘。</p>
+
+<h3 id="driving-the-picker-from-the-keyboard">用键盘驱动选择器 <a class="manual__heading-link" href="#driving-the-picker-from-the-keyboard" aria-label="Link to this section">#</a></h3>
+
+<p>当选择器出现时，你完全不必动用鼠标：</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>按键</th>
+      <th>功能</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Return</code></td>
+      <td>截取高亮的窗口</td>
+    </tr>
+    <tr>
+      <td><code>Ctrl + Return</code></td>
+      <td>截取整个屏幕</td>
+    </tr>
+    <tr>
+      <td><code>Tab</code> / <code>Ctrl + Tab</code></td>
+      <td>高亮下一个 / 上一个窗口</td>
+    </tr>
+    <tr>
+      <td>方向键</td>
+      <td>高亮该方向上的窗口</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>方向键和 Tab 会把光标移到它们选中的窗口上，于是高亮也随之移动，你可以看到即将截取的对象。这些按键绑定只在选择器出现在屏幕上的时候才生效，所以它们不会和你自己的配置冲突。</p>
+
+<h2 id="screen-recording">屏幕录制 <a class="manual__heading-link" href="#screen-recording" aria-label="Link to this section">#</a></h2>
+
+<p><code>Alt + Print Screen</code> 会打开 <em>Trigger &gt; Capture &gt; Screenrecord</em>（录屏），它会问你想要怎样的音轨：无音频、桌面音频、桌面加麦克风，或者桌面加麦克风加摄像头。最后一项只有在你确实插了摄像头时才会显示。选好之后，你会看到和截图一样的选框：拖出区域，或点击某个窗口、显示器。</p>
+
+<p>录制由 gpu-screen-recorder 完成，它在 GPU 上以 60fps 编码，必要时会回退到 CPU。结果是一段位于 <code>~/Videos</code> 的 MP4，命名为 <code>screenrecording-2026-08-13_14-22-05.mp4</code>。用 <code>OMARCHY_SCREENRECORD_DIR</code> 可以改变它——但要注意，与截图目录不同，这个目录必须已经存在，否则录制会拒绝开始。</p>
+
+<p>录制时，状态栏里会出现一个小指示器。点击它就能停止。你也可以用再按一次 <code>Alt + Print Screen</code> 来停止，或者通过 <em>Trigger &gt; Capture &gt; Screenrecord</em> 里的 <em>Stop Screenrecording</em>（停止录屏）来停止——这一项只在确实有录制正在进行时才会显示。</p>
+
+<p>停止后，在把文件交给你之前会做一些清理：裁掉第一帧，如果有音频，会通过 PipeWire 把开头的爆音静音，并归一化到 -14 LUFS。随后会弹出一个带录制缩略图的通知。点击它就能在 mpv 里播放该文件。</p>
+
+<h3 id="the-webcam-overlay">摄像头叠加层 <a class="manual__heading-link" href="#the-webcam-overlay" aria-label="Link to this section">#</a></h3>
+
+<p>当你带着摄像头录制时，摄像头会作为一张固定在角落、裁剪过的竖版窗口出现在你所录制画面的右下角。如果它挡住了你需要的东西，可以实时调整大小：</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>快捷键</th>
+      <th>功能</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>Super + Alt + [</code></td>
+      <td>缩小摄像头叠加层</td>
+    </tr>
+    <tr>
+      <td><code>Super + Alt + ]</code></td>
+      <td>放大摄像头叠加层</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>共有三种尺寸——小、中、大——快捷键就在它们之间切换。默认是中等。它们与录制画面成比例，所以无论你录制的是 1080p 显示器还是 6K 显示器，摄像头占画面的比例都一样。而且如果你录制的是某个区域而非整块显示器，叠加层会锚定到该区域的角落，而不是显示器的角落，从而始终留在画面内。</p>
+
+<p>你也可以直接用 <code>omarchy-capture-webcam-resize small</code> 调用它，或者用 <code>reset</code> 回到中等尺寸。</p>
+
+<h2 id="text-qr-codes-and-colours">文字、二维码与颜色 <a class="manual__heading-link" href="#text-qr-codes-and-colours" aria-label="Link to this section">#</a></h2>
+
+<p><code>Super + Ctrl + Print Screen</code> 会选中一个区域并把它 OCR 到剪贴板。这在<a href="../text-extraction-dictation/">文字提取与语音听写</a>里有详细介绍。</p>
+
+<p><em>Trigger &gt; Capture &gt; QR Code</em>（二维码）对二维码做同样的事。选中包含二维码的区域，解码后的值会进入剪贴板。它只寻找二维码——密集的屏幕内容很容易被误判成条形码。需要留意：解码后的值只进入剪贴板，别无去处。它不会被打印，不会出现在通知里，而且被标记为敏感，所以不会留在<a href="../unified-clipboard-history/">剪贴板历史</a>中。二维码常常携带秘密——比如某个 2FA 设置码背后的 <code>otpauth://</code> URI——你不会希望它出现在日志里。粘贴仍然照常可用。</p>
+
+<p><code>Super + Print Screen</code>（或 <em>Trigger &gt; Capture &gt; Color</em>）会把光标变成一支吸管。点击屏幕上任意东西，颜色就会进入剪贴板。再按一次该快捷键即可退出而不取色。</p>
+
+<h2 id="transcoding-before-you-share">分享前的转码 <a class="manual__heading-link" href="#transcoding-before-you-share" aria-label="Link to this section">#</a></h2>
+
+<p>一段 4K 屏幕录制，或者你手机里未经处理的 HEIC，往往大得没法直接发送。<code>Super + Ctrl + .</code>（或 <em>Trigger &gt; Transcode</em>）能解决这个问题。它会为你提供一个覆盖 <code>~/Pictures</code> 和 <code>~/Videos</code> 的模糊文件选择器，然后询问格式和尺寸。</p>
+
+<p>图片可转为 jpg 或 png，质量分高、中、低，宽度上限分别为 3160、2160 和 1080 像素。视频可转为 mp4 或动态 gif，分辨率分 4k、1080p 或 720p。转换后的文件会写在原文件旁边，文件名里带上分辨率——比如 <code>demo-1080p.mp4</code>——路径会以文件 URI 的形式复制到剪贴板，这样你可以直接粘贴到支持拖入文件的应用里。</p>
+
+<p>如果你已经知道想要什么，也可以从终端使用：<code>omarchy transcode ~/Videos/demo.mov mp4 1080p</code>。还有 <code>omarchy transcode ascii</code>，能把图片转成 ASCII 艺术——这个主要用于<a href="../branding/">品牌定制</a>。</p>
+
+<h2 id="sending-it-somewhere">发送到某处 <a class="manual__heading-link" href="#sending-it-somewhere" aria-label="Link to this section">#</a></h2>
+
+<p>拿到文件后，<code>Super + Ctrl + S</code> 会打开分享菜单，通过 LocalSend 把它发到你网络上的另一台设备。详见<a href="../guis/">图形界面程序</a>。</p>
+
+      <nav class="manual__pagination">
+        <a class="manual__pagination-previous" href="../text-extraction-dictation/" rel="prev">← 文字提取与语音听写</a>
+        <a class="manual__pagination-contents" href="../toc/">目录</a>
+        <a class="manual__pagination-next" href="../toggles-idle-screensaver/" rel="next">开关、闲置与屏保 →</a>
+      </nav>
+    </article>
+  </div>
+    </main>
+
+  </body>
+</html>

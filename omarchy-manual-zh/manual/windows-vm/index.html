@@ -1,0 +1,179 @@
+<!doctype html>
+
+<html lang="zh-CN">
+  <head>
+    <title>Windows 虚拟机 — The Omarchy Manual</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <meta name="description" content="Omarchy offers an easy way to run Windows through a Docker VM. You can install it using Install &gt; Windows from the Omarchy menu (Super + Space).">
+
+    <meta property="og:site_name" content="Omarchy">
+    <meta property="og:title" content="Windows VM">
+    <meta property="og:description" content="Omarchy offers an easy way to run Windows through a Docker VM. You can install it using Install &gt; Windows from the Omarchy menu (Super + Space).">
+    <meta property="og:image" content="https://omarchy.org/assets/images/opengraph.png">
+    <meta property="og:url" content="https://omarchy.org/manual/windows-vm/">
+    <meta property="og:type" content="article">
+
+    <link rel="icon" href="../../assets/images/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="../../assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/root.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/elements.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/footer.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/header.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/pre.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/manual.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/search.css">
+
+    <script src="../../assets/js/manual.js" type="module"></script>
+    <script defer data-domain="omarchy.org" src="https://plausible.io/js/script.js"></script>
+  </head>
+
+  <body>
+    <div class="pre">
+      <a href="https://omarchy.org/">
+<pre>
+                  ▄▄▄
+  ▄█████▄    ▄███████████▄    ▄███████   ▄███████   ▄███████   ▄█   █▄    ▄█   █▄
+ ███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+ ███   ███  ███   ███   ███  ███   ███  ███   ███  ███   █▀   ███   ███  ███   ███
+ ███   ███  ███   ███   ███ ▄███▄▄▄███ ▄███▄▄▄██▀  ███       ▄███▄▄▄███▄ ███▄▄▄███
+ ███   ███  ███   ███   ███ ▀███▀▀▀███ ▀███▀▀▀▀    ███      ▀▀███▀▀▀███  ▀▀▀▀▀▀███
+ ███   ███  ███   ███   ███  ███   ███ ██████████  ███   █▄   ███   ███  ▄██   ███
+ ███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+  ▀█████▀    ▀█   ███   █▀   ███   █▀   ███   ███  ███████▀   ███   █▀    ▀█████▀
+                                        ███   █▀
+</pre>
+      </a>
+    </div>
+
+    <header class="header">
+      <h1>The Manual</h1>
+    </header>
+
+    <main class="main">
+  <div class="manual manual--chapter">
+    <div class="manual__sidebar">
+      <search class="search" hidden>
+        <div class="search__field">
+          <input class="search__input" id="search" type="search" role="combobox"
+                 placeholder="Search" aria-label="Search the manual"
+                 aria-controls="search-results" aria-expanded="false" aria-autocomplete="list"
+                 autocomplete="off" autocapitalize="off" spellcheck="false">
+          <kbd class="search__shortcut">/</kbd>
+        </div>
+
+        <div class="search__results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </search>
+      <nav class="manual__toc" aria-label="Chapters">
+        <ol>
+          <li><a href="../">欢迎使用 Omarchy！</a></li>
+          <li><a href="../getting-started/">入门指南</a></li>
+          <li><a href="../coming-from-mac-or-windows/">从 Mac 或 Windows 迁移而来</a></li>
+          <li><a href="../navigation/">导航操作</a></li>
+          <li><a href="../the-top-bar/">顶部状态栏</a></li>
+          <li><a href="../themes/">主题</a></li>
+          <li><a href="../hotkeys/">快捷键</a></li>
+          <li><a href="../unified-clipboard-history/">统一剪贴板与历史</a></li>
+          <li><a href="../reminders/">提醒事项</a></li>
+          <li><a href="../notices/">通知</a></li>
+          <li><a href="../text-extraction-dictation/">文字提取与语音听写</a></li>
+          <li><a href="../screenshots-recording/">截图与录屏</a></li>
+          <li><a href="../toggles-idle-screensaver/">开关、闲置与屏保</a></li>
+          <li><a href="../omarchy-cli/">Omarchy 命令行工具</a></li>
+          <li><a href="../terminal/">终端</a></li>
+          <li><a href="../neovim/">Neovim</a></li>
+          <li><a href="../ai/">人工智能</a></li>
+          <li><a href="../development-tools/">开发工具</a></li>
+          <li><a href="../shell-tools/">Shell 工具</a></li>
+          <li><a href="../shell-functions/">Shell 函数</a></li>
+          <li><a href="../tuis/">终端界面程序</a></li>
+          <li><a href="../guis/">图形界面程序</a></li>
+          <li><a href="../browsers/">浏览器</a></li>
+          <li><a href="../commercial-apps-services/">商业应用与服务</a></li>
+          <li><a href="../web-apps/">网页应用</a></li>
+          <li><a href="../gaming/">游戏</a></li>
+          <li><a href="../filling-out-pdfs/">填写 PDF 表单</a></li>
+          <li><a href="../windows-vm/" aria-current="page">Windows 虚拟机</a></li>
+          <li><a href="../other-packages/">其他软件包</a></li>
+          <li><a href="../updates/">更新</a></li>
+          <li><a href="../dotfiles/">点文件</a></li>
+          <li><a href="../shell-plugins/">Shell 插件</a></li>
+          <li><a href="../monitors/">显示器</a></li>
+          <li><a href="../keyboard-mouse-trackpad/">键盘、鼠标与触控板</a></li>
+          <li><a href="../networking/">网络</a></li>
+          <li><a href="../system-sleep/">系统休眠</a></li>
+          <li><a href="../hardware-authentication/">硬件身份验证</a></li>
+          <li><a href="../fonts/">字体</a></li>
+          <li><a href="../backgrounds/">壁纸背景</a></li>
+          <li><a href="../prompt/">命令行提示符</a></li>
+          <li><a href="../branding/">品牌定制</a></li>
+          <li><a href="../common-tweaks/">常见自定义调整</a></li>
+          <li><a href="../making-your-own-theme/">制作自己的主题</a></li>
+          <li><a href="../mac-support/">Mac 支持</a></li>
+          <li><a href="../troubleshooting/">故障排查</a></li>
+          <li><a href="../faq/">常见问题</a></li>
+          <li><a href="../system-snapshots/">系统快照</a></li>
+          <li><a href="../security/">安全</a></li>
+          <li><a href="../omarchy-on/">Omarchy 适用的设备</a></li>
+          <li><a href="../dual-boot-install/">双系统安装</a></li>
+          <li><a href="../unattended-installs/">无人值守安装</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <article class="manual__content">
+      <h1>Windows 虚拟机</h1>
+<p>Omarchy 提供了一种简便方式，可通过 Docker 虚拟机运行 Windows。你可以通过 Omarchy 菜单（<code>Super + Space</code>）中的 <em>Install &gt; Windows</em> 来安装它。</p>
+
+<p>此功能需要你的机器支持 KVM 虚拟化，多数设备都支持——但有时该选项在 BIOS 中被关闭了，安装程序会在此情况下提示你。你还需要预留足够的磁盘空间：分配给 Windows 的空间，再加上镜像本身约 10GB。</p>
+
+<p>安装程序会询问分配多少内存、多少个 CPU 核心以及多少磁盘空间（64GB 或更多才是合理的下限），然后要求输入 Windows 用户名和密码。如果留空，则默认使用 <code>docker</code> / <code>admin</code>。下载需要一些时间——10 到 15 分钟属正常现象——你可以在浏览器中通过 <code>http://127.0.0.1:8006</code> 跟踪进度。</p>
+
+<p><img src="../images/windows-vm.webp" alt="windows-vm" /></p>
+
+<h2 id="using-it">使用方法 <a class="manual__heading-link" href="#using-it" aria-label="Link to this section">#</a></h2>
+
+<p>安装完成后，从应用启动器中启动 <em>Windows</em>。如果虚拟机尚未运行，它会启动虚拟机并通过 RDP 以全屏方式连接。冷启动时请等待 15 到 30 秒。</p>
+
+<p>RDP 会话会传输声音、麦克风以及共享剪贴板，因此在 Linux 与 Windows 之间复制文本可以无缝进行。分辨率会跟随你的窗口，Omarchy 还会传递你的显示缩放设置，因此在 HiDPI 屏幕上不会出现模糊。</p>
+
+<p>当你关闭 RDP 窗口时，虚拟机会自动关闭。如果你希望让它继续运行——比如你正在其中运行某些任务——可以改用 <code>omarchy windows vm launch --keep-alive</code> 启动。</p>
+
+<p>其余控制命令也都在同一条命令上：</p>
+
+<pre><code class="language-bash">omarchy windows vm status    # is it running?
+omarchy windows vm stop      # shut it down
+omarchy windows vm launch    # start and connect
+</code></pre>
+
+<h2 id="sharing-files">共享文件 <a class="manual__heading-link" href="#sharing-files" aria-label="Link to this section">#</a></h2>
+
+<p>你主目录中的 <code>~/Windows</code> 目录会自动与虚拟机共享。如果你希望 Windows 能访问某些文件，将它们放入该目录即可。虚拟机无法访问你文件系统的任何其他部分，因此你可以免受 Windows 一侧任何恶意程序的影响。它自身的虚拟磁盘位于 <code>~/.windows</code>。</p>
+
+<p>虚拟机的端口仅绑定到 localhost，因此你网络中的任何设备都无法访问这台 Windows 机器。</p>
+
+<h2 id="limits-and-licensing">限制与授权 <a class="manual__heading-link" href="#limits-and-licensing" aria-label="Link to this section">#</a></h2>
+
+<p>该方案不支持 GPU 直通，因此不适合游戏或视频编辑。但它是运行 Microsoft Office 或任何其他你确实必须使用的软件的好办法。</p>
+
+<p>所安装的是未激活的 Windows 11 Pro。若要使用受限功能，你需要自己的授权密钥。</p>
+
+<p>你可以稍后通过编辑 <code>~/.config/windows/docker-compose.yml</code> 更改资源分配，挂载 USB 设备也在这里操作。所有可选项请参见 <a href="https://github.com/dockur/windows">the Dockur Windows project</a>。</p>
+
+<p>要彻底卸载整个虚拟机，可使用 Omarchy 菜单中的 <em>Remove &gt; Windows</em>。这会删除虚拟机的磁盘及其所有数据，因此请务必先将 <code>~/Windows</code> 中你关心的文件移出。</p>
+
+      <nav class="manual__pagination">
+        <a class="manual__pagination-previous" href="../filling-out-pdfs/" rel="prev">← 填写 PDF 表单</a>
+        <a class="manual__pagination-contents" href="../toc/">目录</a>
+        <a class="manual__pagination-next" href="../other-packages/" rel="next">其他软件包 →</a>
+      </nav>
+    </article>
+  </div>
+    </main>
+
+  </body>
+</html>

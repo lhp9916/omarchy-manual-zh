@@ -1,0 +1,178 @@
+<!doctype html>
+
+<html lang="zh-CN">
+  <head>
+    <title>终端 — The Omarchy Manual</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <meta name="description" content="If you use Tmux, you may not mind, but if not, we fully support Alacritty, Ghostty, and Kitty as options as well. Pick your preference under Install &gt;...">
+
+    <meta property="og:site_name" content="Omarchy">
+    <meta property="og:title" content="Terminal">
+    <meta property="og:description" content="If you use Tmux, you may not mind, but if not, we fully support Alacritty, Ghostty, and Kitty as options as well. Pick your preference under Install &gt;...">
+    <meta property="og:image" content="https://omarchy.org/assets/images/opengraph.png">
+    <meta property="og:url" content="https://omarchy.org/manual/terminal/">
+    <meta property="og:type" content="article">
+
+    <link rel="icon" href="../../assets/images/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="../../assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/root.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/elements.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/footer.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/header.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/pre.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/manual.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/search.css">
+
+    <script src="../../assets/js/manual.js" type="module"></script>
+    <script defer data-domain="omarchy.org" src="https://plausible.io/js/script.js"></script>
+  </head>
+
+  <body>
+    <div class="pre">
+      <a href="https://omarchy.org/">
+<pre>
+                 ▄▄▄
+ ▄█████▄    ▄███████████▄    ▄███████   ▄███████   ▄███████   ▄█   █▄    ▄█   █▄
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   █▀   ███   ███  ███   ███
+███   ███  ███   ███   ███ ▄███▄▄▄███ ▄███▄▄▄██▀  ███       ▄███▄▄▄███▄ ███▄▄▄███
+███   ███  ███   ███   ███ ▀███▀▀▀███ ▀███▀▀▀▀    ███      ▀▀███▀▀▀███  ▀▀▀▀▀▀███
+███   ███  ███   ███   ███  ███   ███ ██████████  ███   █▄   ███   ███  ▄██   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+ ▀█████▀    ▀█   ███   █▀   ███   █▀   ███   ███  ███████▀   ███   █▀    ▀█████▀
+                                        ███   █▀
+</pre>
+      </a>
+    </div>
+
+    <header class="header">
+      <h1>手册</h1>
+    </header>
+
+    <main class="main">
+  <div class="manual manual--chapter">
+    <div class="manual__sidebar">
+      <search class="search" hidden>
+        <div class="search__field">
+          <input class="search__input" id="search" type="search" role="combobox"
+                 placeholder="Search" aria-label="Search the manual"
+                 aria-controls="search-results" aria-expanded="false" aria-autocomplete="list"
+                 autocomplete="off" autocapitalize="off" spellcheck="false">
+          <kbd class="search__shortcut">/</kbd>
+        </div>
+
+        <div class="search__results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </search>
+      <nav class="manual__toc" aria-label="Chapters">
+        <ol>
+          <li><a href="../">欢迎使用 Omarchy！</a></li>
+          <li><a href="../getting-started/">入门指南</a></li>
+          <li><a href="../coming-from-mac-or-windows/">从 Mac 或 Windows 迁移而来</a></li>
+          <li><a href="../navigation/">导航操作</a></li>
+          <li><a href="../the-top-bar/">顶部状态栏</a></li>
+          <li><a href="../themes/">主题</a></li>
+          <li><a href="../hotkeys/">快捷键</a></li>
+          <li><a href="../unified-clipboard-history/">统一剪贴板与历史</a></li>
+          <li><a href="../reminders/">提醒事项</a></li>
+          <li><a href="../notices/">通知</a></li>
+          <li><a href="../text-extraction-dictation/">文字提取与语音听写</a></li>
+          <li><a href="../screenshots-recording/">截图与录屏</a></li>
+          <li><a href="../toggles-idle-screensaver/">开关、闲置与屏保</a></li>
+          <li><a href="../omarchy-cli/">Omarchy 命令行工具</a></li>
+          <li><a href="../terminal/" aria-current="page">终端</a></li>
+          <li><a href="../neovim/">Neovim</a></li>
+          <li><a href="../ai/">人工智能</a></li>
+          <li><a href="../development-tools/">开发工具</a></li>
+          <li><a href="../shell-tools/">Shell 工具</a></li>
+          <li><a href="../shell-functions/">Shell 函数</a></li>
+          <li><a href="../tuis/">终端界面程序</a></li>
+          <li><a href="../guis/">图形界面程序</a></li>
+          <li><a href="../browsers/">浏览器</a></li>
+          <li><a href="../commercial-apps-services/">商业应用与服务</a></li>
+          <li><a href="../web-apps/">网页应用</a></li>
+          <li><a href="../gaming/">游戏</a></li>
+          <li><a href="../filling-out-pdfs/">填写 PDF 表单</a></li>
+          <li><a href="../windows-vm/">Windows 虚拟机</a></li>
+          <li><a href="../other-packages/">其他软件包</a></li>
+          <li><a href="../updates/">更新</a></li>
+          <li><a href="../dotfiles/">点文件</a></li>
+          <li><a href="../shell-plugins/">Shell 插件</a></li>
+          <li><a href="../monitors/">显示器</a></li>
+          <li><a href="../keyboard-mouse-trackpad/">键盘、鼠标与触控板</a></li>
+          <li><a href="../networking/">网络</a></li>
+          <li><a href="../system-sleep/">系统休眠</a></li>
+          <li><a href="../hardware-authentication/">硬件身份验证</a></li>
+          <li><a href="../fonts/">字体</a></li>
+          <li><a href="../backgrounds/">壁纸背景</a></li>
+          <li><a href="../prompt/">命令行提示符</a></li>
+          <li><a href="../branding/">品牌定制</a></li>
+          <li><a href="../common-tweaks/">常见自定义调整</a></li>
+          <li><a href="../making-your-own-theme/">制作自己的主题</a></li>
+          <li><a href="../mac-support/">Mac 支持</a></li>
+          <li><a href="../troubleshooting/">故障排查</a></li>
+          <li><a href="../faq/">常见问题</a></li>
+          <li><a href="../system-snapshots/">系统快照</a></li>
+          <li><a href="../security/">安全</a></li>
+          <li><a href="../omarchy-on/">Omarchy 适用的设备</a></li>
+          <li><a href="../dual-boot-install/">双系统安装</a></li>
+          <li><a href="../unattended-installs/">无人值守安装</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <article class="manual__content">
+      <h1>终端</h1>
+<p><a href="https://codeberg.org/dnkl/foot">Foot</a> 是 Omarchy 的默认终端。它快速、轻量，而且兼容连老电脑在内的各种设备。不过，它不支持原生的标签页或分屏。</p>
+
+<p>如果你用 Tmux，可能并不在意；但如果你不用，我们也完整支持 <em>Alacritty</em>、<em>Ghostty</em> 和 <em>Kitty</em> 作为备选。在 Omarchy 菜单的 <em>Install &gt; Terminal</em>（安装 &gt; 终端）下选择你的偏好。</p>
+
+<p>你用 <code>Super + Return</code> 启动一个新的终端。（这个绑定会自动指向你通过 <em>Install &gt; Terminal</em> 安装的那个终端，你也可以在 <em>Setup &gt; Defaults &gt; Terminal</em>（设置 &gt; 默认 &gt; 终端）下在已安装的终端之间切换。）</p>
+
+<h2 id="tmux">Tmux <a class="manual__heading-link" href="#tmux" aria-label="Link to this section">#</a></h2>
+
+<p>Tmux 提供了一套一致的、可编程的界面来处理窗格、窗口（也就是标签页）和可恢复的会话，无论你用的是什么终端。它甚至在远程主机上也能工作，所以当你 SSH 进一台服务器时，可以用同样的方法。</p>
+
+<p>你在一个全新终端里用 <code>Super + Alt + Return</code> 启动一个新的 Tmux 会话；而且由于 Tmux 是一个常驻进程，即便你关闭了那个终端，也能恢复会话。只要按 <code>Ctrl + Space</code>（称为前缀键），再按 <code>s</code>，就能看到你所有的活动会话。</p>
+
+<p>Omarchy 自带一套人体工学优化的 Tmux 配置，里面有很多按键绑定要学，所以不妨把<a href="../hotkeys/#tmux">这份速查表</a>放在手边。</p>
+
+<h2 id="tmux-layout-functions">Tmux 布局函数 <a class="manual__heading-link" href="#tmux-layout-functions" aria-label="Link to this section">#</a></h2>
+
+<p>由于 Tmux 是可编程的，我们可以用函数来创建布局。Omarchy 自带四个用于常见开发者布局的函数。</p>
+
+<p><code>tdl [agent]</code> 会启动一个三向分割、类似 IDE 的界面：左边是 <code>$EDITOR</code>，右边是你选定的 AI 代理（比如 <code>c</code> 代表 opencode，<code>cx</code> 代表 Claude，<code>codex</code> 代表 OpenAI），底部是一个终端。</p>
+
+<p>所以 <code>tdl c</code> 会启动下面这个（或者直接用 <code>ic</code>）：</p>
+
+<p><img src="../images/tmux-tdl.webp" alt="tmux-tdl" /></p>
+
+<p>你也可以用 <code>tdl c cx</code> 启动第二个代理（opencode + claude）（或者直接用 <code>icx</code>）：</p>
+
+<p><img src="../images/tmux-tdl2.webp" alt="tmux-tdl2" /></p>
+
+<p>还有 <code>tds</code>，它会启动一个四向方形布局：编辑器在左上，实时差异监视器在右上，终端在左下，opencode 在右下。</p>
+
+<p>你也可以用 <code>tdlm [agent]</code> 为当前目录下的每个子目录启动这套布局配置，然后用 <code>alt + 1/2/3/4/5/...</code> 来切换：</p>
+
+<p><img src="../images/tmux-tdlm.webp" alt="tmux-tdlm" /></p>
+
+<p>最后，你可以用 <code>tsl [panes] [command]</code> 启动一组代理群。比如 <code>tsl 4 c</code> 会给你一个四格网格的 opencode 代理：</p>
+
+<p><img src="../images/tmux-tsl.webp" alt="tmux-tsl" /></p>
+
+      <nav class="manual__pagination">
+        <a class="manual__pagination-previous" href="../omarchy-cli/" rel="prev">← Omarchy 命令行工具</a>
+        <a class="manual__pagination-contents" href="../toc/">目录</a>
+        <a class="manual__pagination-next" href="../neovim/" rel="next">Neovim →</a>
+      </nav>
+    </article>
+  </div>
+    </main>
+
+  </body>
+</html>

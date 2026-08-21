@@ -1,0 +1,235 @@
+<!doctype html>
+
+<html lang="zh-CN">
+  <head>
+    <title>无人值守安装 — The Omarchy Manual</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <meta name="description" content="The Omarchy ISO can install itself with nobody at the keyboard. If the installer finds a second drive labeled cidata carrying its configuration files, it...">
+
+    <meta property="og:site_name" content="Omarchy">
+    <meta property="og:title" content="Unattended Installs">
+    <meta property="og:description" content="The Omarchy ISO can install itself with nobody at the keyboard. If the installer finds a second drive labeled cidata carrying its configuration files, it...">
+    <meta property="og:image" content="https://omarchy.org/assets/images/opengraph.png">
+    <meta property="og:url" content="https://omarchy.org/manual/unattended-installs/">
+    <meta property="og:type" content="article">
+
+    <link rel="icon" href="../../assets/images/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="../../assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/root.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/elements.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/footer.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/header.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/pre.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/manual.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/search.css">
+
+    <script src="../../assets/js/manual.js" type="module"></script>
+    <script defer data-domain="omarchy.org" src="https://plausible.io/js/script.js"></script>
+  </head>
+
+  <body>
+    <div class="pre">
+      <a href="https://omarchy.org/">
+<pre>
+                 ▄▄▄
+ ▄█████▄    ▄███████████▄    ▄███████   ▄███████   ▄███████   ▄█   █▄    ▄█   █▄
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   █▀   ███   ███  ███   ███
+███   ███  ███   ███   ███ ▄███▄▄▄███ ▄███▄▄▄██▀  ███       ▄███▄▄▄███▄ ███▄▄▄███
+███   ███  ███   ███   ███ ▀███▀▀▀███ ▀███▀▀▀▀    ███      ▀▀███▀▀▀███  ▀▀▀▀▀▀███
+███   ███  ███   ███   ███  ███   ███ ██████████  ███   █▄   ███   ███  ▄██   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+ ▀█████▀    ▀█   ███   █▀   ███   █▀   ███   ███  ███████▀   ███   █▀    ▀█████▀
+                                       ███   █▀
+</pre>
+      </a>
+    </div>
+
+    <header class="header">
+      <h1>The Manual</h1>
+    </header>
+
+    <main class="main">
+  <div class="manual manual--chapter">
+    <div class="manual__sidebar">
+      <search class="search" hidden>
+        <div class="search__field">
+          <input class="search__input" id="search" type="search" role="combobox"
+                 placeholder="Search" aria-label="Search the manual"
+                 aria-controls="search-results" aria-expanded="false" aria-autocomplete="list"
+                 autocomplete="off" autocapitalize="off" spellcheck="false">
+          <kbd class="search__shortcut">/</kbd>
+        </div>
+
+        <div class="search__results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </search>
+      <nav class="manual__toc" aria-label="Chapters">
+        <ol>
+          <li><a href="../">欢迎使用 Omarchy！</a></li>
+          <li><a href="../getting-started/">入门指南</a></li>
+          <li><a href="../coming-from-mac-or-windows/">从 Mac 或 Windows 迁移而来</a></li>
+          <li><a href="../navigation/">导航操作</a></li>
+          <li><a href="../the-top-bar/">顶部状态栏</a></li>
+          <li><a href="../themes/">主题</a></li>
+          <li><a href="../hotkeys/">快捷键</a></li>
+          <li><a href="../unified-clipboard-history/">统一剪贴板与历史</a></li>
+          <li><a href="../reminders/">提醒事项</a></li>
+          <li><a href="../notices/">通知</a></li>
+          <li><a href="../text-extraction-dictation/">文字提取与语音听写</a></li>
+          <li><a href="../screenshots-recording/">截图与录屏</a></li>
+          <li><a href="../toggles-idle-screensaver/">开关、闲置与屏保</a></li>
+          <li><a href="../omarchy-cli/">Omarchy 命令行工具</a></li>
+          <li><a href="../terminal/">终端</a></li>
+          <li><a href="../neovim/">Neovim</a></li>
+          <li><a href="../ai/">人工智能</a></li>
+          <li><a href="../development-tools/">开发工具</a></li>
+          <li><a href="../shell-tools/">Shell 工具</a></li>
+          <li><a href="../shell-functions/">Shell 函数</a></li>
+          <li><a href="../tuis/">终端界面程序</a></li>
+          <li><a href="../guis/">图形界面程序</a></li>
+          <li><a href="../browsers/">浏览器</a></li>
+          <li><a href="../commercial-apps-services/">商业应用与服务</a></li>
+          <li><a href="../web-apps/">网页应用</a></li>
+          <li><a href="../gaming/">游戏</a></li>
+          <li><a href="../filling-out-pdfs/">填写 PDF 表单</a></li>
+          <li><a href="../windows-vm/">Windows 虚拟机</a></li>
+          <li><a href="../other-packages/">其他软件包</a></li>
+          <li><a href="../updates/">更新</a></li>
+          <li><a href="../dotfiles/">点文件</a></li>
+          <li><a href="../shell-plugins/">Shell 插件</a></li>
+          <li><a href="../monitors/">显示器</a></li>
+          <li><a href="../keyboard-mouse-trackpad/">键盘、鼠标与触控板</a></li>
+          <li><a href="../networking/">网络</a></li>
+          <li><a href="../system-sleep/">系统休眠</a></li>
+          <li><a href="../hardware-authentication/">硬件身份验证</a></li>
+          <li><a href="../fonts/">字体</a></li>
+          <li><a href="../backgrounds/">壁纸背景</a></li>
+          <li><a href="../prompt/">命令行提示符</a></li>
+          <li><a href="../branding/">品牌定制</a></li>
+          <li><a href="../common-tweaks/">常见自定义调整</a></li>
+          <li><a href="../making-your-own-theme/">制作自己的主题</a></li>
+          <li><a href="../mac-support/">Mac 支持</a></li>
+          <li><a href="../troubleshooting/">故障排查</a></li>
+          <li><a href="../faq/">常见问题</a></li>
+          <li><a href="../system-snapshots/">系统快照</a></li>
+          <li><a href="../security/">安全</a></li>
+          <li><a href="../omarchy-on/">Omarchy 适用的设备</a></li>
+          <li><a href="../dual-boot-install/">双系统安装</a></li>
+          <li><a href="../unattended-installs/" aria-current="page">无人值守安装</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <article class="manual__content">
+      <h1>无人值守安装</h1>
+<p>Omarchy ISO 可以在无人操作的情况下自行完成安装。如果安装程序发现一个标记为 <code>cidata</code>、带有其配置文件的第二个驱动器，它会将这些文件复制出来，完全跳过设置向导，并在无人干预的情况下重启进入已安装好的系统。无需特殊的 ISO 构建，也无需额外的启动菜单条目——未挂载此类驱动器时一切照旧，你仍会看到正常的向导。</p>
+
+<p>这让 Omarchy 非常适合作为一次性开发环境的基础镜像：在 Proxmox 中或用 Packer 创建一个虚拟机，启动它，走开，然后通过 SSH 登录。<code>cidata</code> 是 cloud-init 的 <code>NoCloud</code> 标签，因此所有常见的虚拟化工具都已经知道如何挂载这样一个驱动器。</p>
+
+<h2 id="the-configuration-files">配置文件 <a class="manual__heading-link" href="#the-configuration-files" aria-label="Link to this section">#</a></h2>
+
+<p>这些文件与安装程序自身向导所写入的内容完全一致，因此获取一组初始文件最简单的方法就是运行一次交互式安装（例如在虚拟机中），并将它写入 <code>/root</code> 的内容复制出来：</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>文件</th>
+      <th>是否必需</th>
+      <th>用途</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>user_configuration.json</code></td>
+      <td>是</td>
+      <td>磁盘、主机名、时区、键盘</td>
+    </tr>
+    <tr>
+      <td><code>user_credentials.json</code></td>
+      <td>是</td>
+      <td>用户名与密码哈希</td>
+    </tr>
+    <tr>
+      <td><code>user_full_name.txt</code></td>
+      <td>否</td>
+      <td>Git 全名</td>
+    </tr>
+    <tr>
+      <td><code>user_email_address.txt</code></td>
+      <td>否</td>
+      <td>Git 邮箱</td>
+    </tr>
+    <tr>
+      <td><code>user_encrypt_installation.txt</code></td>
+      <td>否</td>
+      <td>当配置包含 <code>disk_encryption</code> 块时为 <code>true</code></td>
+    </tr>
+    <tr>
+      <td><code>authorized_keys</code></td>
+      <td>否</td>
+      <td>SSH 公钥，每行一个</td>
+    </tr>
+    <tr>
+      <td><code>tailscale_authkey</code></td>
+      <td>否</td>
+      <td>首次启动时用于加入你的 tailnet 的 Tailscale 认证密钥</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>使用 <code>openssl passwd -6 "yourpassword"</code> 为 <code>user_credentials.json</code> 生成密码哈希。</p>
+
+<p>你也可以放入一个名为 <code>defer-provisioning</code> 的空文件来替代 <code>user_credentials.json</code>。这会运行与交互式触发的 <a href="../getting-started/">prepare-for-another-owner install</a> 相同的操作：机器在不含任何个人信息的情况下安装，首位启动它的人可以选择自己的键盘并创建用户。这是用于镜像设备的模式，此时驱动器上不应携带任何人的凭据。</p>
+
+<h2 id="ssh-access">SSH 访问 <a class="manual__heading-link" href="#ssh-access" aria-label="Link to this section">#</a></h2>
+
+<p>当存在 <code>authorized_keys</code> 时，安装程序会将该密钥设置为用户的 <code>~/.ssh/authorized_keys</code>，启用 <code>sshd</code>，并为它开放防火墙。（原版 Omarchy 安装附带 openssh，但服务处于禁用状态且端口关闭，因此无人值守的机器在其它情况下将无法被连接。）安装程序只会添加你的密钥——它不会放宽 SSH 守护进程的任何其他认证设置。</p>
+
+<p>当存在 <code>tailscale_authkey</code> 时，机器会在首次启动时代替性地加入你的 tailnet：Tailscale 从 ISO 自带的软件包中安装，防火墙允许 tailnet 接口，并且后台任务会在机器真正联网后立即运行加入操作，并不断重试直到成功。请使用可重复使用的、预先授权的密钥，以便一个驱动器镜像可以服务于多台机器。</p>
+
+<h2 id="building-the-cidata-drive">构建 cidata 驱动器 <a class="manual__heading-link" href="#building-the-cidata-drive" aria-label="Link to this section">#</a></h2>
+
+<p>任何带有正确标签的文件系统都可以。一个简单的 ISO 是最便捷的方式：</p>
+
+<pre><code class="language-bash">mkdir cidata
+cp user_configuration.json user_credentials.json authorized_keys cidata/
+genisoimage -output cidata.iso -volid cidata -joliet -rock cidata/
+</code></pre>
+
+<p>然后将其与 Omarchy ISO 一起挂载到虚拟机。下面是一个完整的 Proxmox 示例：</p>
+
+<pre><code class="language-bash">qm create 101 --name my-omarchy \
+  --bios ovmf --machine q35 --cpu host --cores 4 --memory 8192 \
+  --ostype l26 --scsihw virtio-scsi-single \
+  --efidisk0 local-lvm:0,efitype=4m,pre-enrolled-keys=0 \
+  --scsi0 local-lvm:40,discard=on,iothread=1 \
+  --net0 virtio,bridge=vmbr0 --vga virtio --serial0 socket \
+  --ide2 local:iso/omarchy.iso,media=cdrom \
+  --ide3 local:iso/cidata.iso,media=cdrom \
+  --boot order='scsi0;ide2'
+
+qm start 101
+</code></pre>
+
+<p>启动顺序故意将磁盘列在首位：空磁盘在首次启动时会回退到 ISO，而安装后的系统此后都从磁盘启动。</p>
+
+<h2 id="two-caveats">两点注意事项 <a class="manual__heading-link" href="#two-caveats" aria-label="Link to this section">#</a></h2>
+
+<p>加密的无人值守安装并非完全无人值守——首次启动时仍需要有人输入 LUKS 密码。而且 <code>user_configuration.json</code> 中的 <code>disk_encryption</code> 块会以明文形式携带该密码，因此应将由加密安装构建的 cidata 驱动器视为它所承载的机密来对待。</p>
+
+      <nav class="manual__pagination">
+        <a class="manual__pagination-previous" href="../dual-boot-install/" rel="prev">← 双系统安装</a>
+        <a class="manual__pagination-contents" href="../toc/">目录</a>
+        <span></span>
+      </nav>
+    </article>
+  </div>
+    </main>
+
+  </body>
+</html>

@@ -1,0 +1,172 @@
+<!doctype html>
+
+<html lang="zh-CN">
+  <head>
+    <title>开发工具 — The Omarchy Manual</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <meta name="description" content="Omarchy ships with Neovim by default, but if you&#39;d like something a bit more mainstream and familiar, you can run the Omarchy Menu (Super + Space) and see...">
+
+    <meta property="og:site_name" content="Omarchy">
+    <meta property="og:title" content="开发工具">
+    <meta property="og:description" content="Omarchy ships with Neovim by default, but if you&#39;d like something a bit more mainstream and familiar, you can run the Omarchy Menu (Super + Space) and see...">
+    <meta property="og:image" content="https://omarchy.org/assets/images/opengraph.png">
+    <meta property="og:url" content="https://omarchy.org/manual/development-tools/">
+    <meta property="og:type" content="article">
+
+    <link rel="icon" href="../../assets/images/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="../../assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/root.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/elements.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/footer.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/header.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/pre.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/manual.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/search.css">
+
+    <script src="../../assets/js/manual.js" type="module"></script>
+    <script defer data-domain="omarchy.org" src="https://plausible.io/js/script.js"></script>
+  </head>
+
+  <body>
+    <div class="pre">
+      <a href="https://omarchy.org/">
+<pre>
+                 ▄▄▄
+ ▄█████▄    ▄███████████▄    ▄███████   ▄███████   ▄███████   ▄█   █▄    ▄█   █▄
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   █▀   ███   ███  ███   ███
+███   ███  ███   ███   ███ ▄███▄▄▄███ ▄███▄▄▄██▀  ███       ▄███▄▄▄███▄ ███▄▄▄███
+███   ███  ███   ███   ███ ▀███▀▀▀███ ▀███▀▀▀▀    ███      ▀▀███▀▀▀███  ▀▀▀▀▀▀███
+███   ███  ███   ███   ███  ███   ███ ██████████  ███   █▄   ███   ███  ▄██   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+ ▀█████▀    ▀█   ███   █▀   ███   █▀   ███   ███  ███████▀   ███   █▀    ▀█████▀
+                                       ███   █▀
+</pre>
+      </a>
+    </div>
+
+    <header class="header">
+      <h1>The Manual</h1>
+    </header>
+
+    <main class="main">
+  <div class="manual manual--chapter">
+    <div class="manual__sidebar">
+      <search class="search" hidden>
+        <div class="search__field">
+          <input class="search__input" id="search" type="search" role="combobox"
+                 placeholder="Search" aria-label="Search the manual"
+                 aria-controls="search-results" aria-expanded="false" aria-autocomplete="list"
+                 autocomplete="off" autocapitalize="off" spellcheck="false">
+          <kbd class="search__shortcut">/</kbd>
+        </div>
+
+        <div class="search__results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </search>
+      <nav class="manual__toc" aria-label="Chapters">
+        <ol>
+          <li><a href="../">欢迎使用 Omarchy！</a></li>
+          <li><a href="../getting-started/">入门指南</a></li>
+          <li><a href="../coming-from-mac-or-windows/">从 Mac 或 Windows 迁移而来</a></li>
+          <li><a href="../navigation/">导航操作</a></li>
+          <li><a href="../the-top-bar/">顶部状态栏</a></li>
+          <li><a href="../themes/">主题</a></li>
+          <li><a href="../hotkeys/">快捷键</a></li>
+          <li><a href="../unified-clipboard-history/">统一剪贴板与历史</a></li>
+          <li><a href="../reminders/">提醒事项</a></li>
+          <li><a href="../notices/">通知</a></li>
+          <li><a href="../text-extraction-dictation/">文字提取与语音听写</a></li>
+          <li><a href="../screenshots-recording/">截图与录屏</a></li>
+          <li><a href="../toggles-idle-screensaver/">开关、闲置与屏保</a></li>
+          <li><a href="../omarchy-cli/">Omarchy 命令行工具</a></li>
+          <li><a href="../terminal/">终端</a></li>
+          <li><a href="../neovim/">Neovim</a></li>
+          <li><a href="../ai/">人工智能</a></li>
+          <li><a href="../development-tools/" aria-current="page">开发工具</a></li>
+          <li><a href="../shell-tools/">Shell 工具</a></li>
+          <li><a href="../shell-functions/">Shell 函数</a></li>
+          <li><a href="../tuis/">终端界面程序</a></li>
+          <li><a href="../guis/">图形界面程序</a></li>
+          <li><a href="../browsers/">浏览器</a></li>
+          <li><a href="../commercial-apps-services/">商业应用与服务</a></li>
+          <li><a href="../web-apps/">网页应用</a></li>
+          <li><a href="../gaming/">游戏</a></li>
+          <li><a href="../filling-out-pdfs/">填写 PDF 表单</a></li>
+          <li><a href="../windows-vm/">Windows 虚拟机</a></li>
+          <li><a href="../other-packages/">其他软件包</a></li>
+          <li><a href="../updates/">更新</a></li>
+          <li><a href="../dotfiles/">点文件</a></li>
+          <li><a href="../shell-plugins/">Shell 插件</a></li>
+          <li><a href="../monitors/">显示器</a></li>
+          <li><a href="../keyboard-mouse-trackpad/">键盘、鼠标与触控板</a></li>
+          <li><a href="../networking/">网络</a></li>
+          <li><a href="../system-sleep/">系统休眠</a></li>
+          <li><a href="../hardware-authentication/">硬件身份验证</a></li>
+          <li><a href="../fonts/">字体</a></li>
+          <li><a href="../backgrounds/">壁纸背景</a></li>
+          <li><a href="../prompt/">命令行提示符</a></li>
+          <li><a href="../branding/">品牌定制</a></li>
+          <li><a href="../common-tweaks/">常见自定义调整</a></li>
+          <li><a href="../making-your-own-theme/">制作自己的主题</a></li>
+          <li><a href="../mac-support/">Mac 支持</a></li>
+          <li><a href="../troubleshooting/">故障排查</a></li>
+          <li><a href="../faq/">常见问题</a></li>
+          <li><a href="../system-snapshots/">系统快照</a></li>
+          <li><a href="../security/">安全</a></li>
+          <li><a href="../omarchy-on/">Omarchy 适用的设备</a></li>
+          <li><a href="../dual-boot-install/">双系统安装</a></li>
+          <li><a href="../unattended-installs/">无人值守安装</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <article class="manual__content">
+      <h1>开发工具</h1>
+<h2 id="alternative-editors">替代编辑器 <a class="manual__heading-link" href="#alternative-editors" aria-label="Link to this section">#</a></h2>
+
+<p>Omarchy 默认附带 <a href="https://neovim.io/">Neovim</a>，但如果你更想要一些更主流、更熟悉的选择，可以运行 Omarchy 菜单（<code>Super + Space</code>），在 <em>Install &gt; Editor</em> 下查看可选项。那里列出了 VSCode、Cursor、Zed、Sublime Text、Helix、Vim 和 Emacs。如果没找到你想要的，可以看看 <em>Install &gt; Package</em>，确认它是否不在某个 Arch 软件包中（如果不在，再试试 <em>Install &gt; AUR</em> 查查 AUR）。</p>
+
+<p>针对 <code>VSCode</code>、<code>Cursor</code>、<code>VSCodium</code> 和 <code>Helix</code> 提供主题匹配。</p>
+
+<p>你可以在 <code>Setup &gt; Defaults &gt; Editor</code> 下设置系统范围的默认编辑器。</p>
+
+<h2 id="environment">开发环境 <a class="manual__heading-link" href="#environment" aria-label="Link to this section">#</a></h2>
+
+<p>Omarchy 支持通过 Omarchy 菜单（<code>Super + Space</code>）中的 <em>Install &gt; Development</em> 板块搭建一整套开发环境。你当然能找到 <em>Ruby on Rails</em>，还有 JavaScript 的三大主流运行时（Node.js、Bun、Deno），以及 Laravel、Symfony 等流行的 PHP 框架。哦，还有 Go、Rust、Python、Java、Elixir（含 Phoenix）、.NET、OCaml、Zig、Clojure 和 Scala 等等。可选范围非常广泛！</p>
+
+<p>这些开发环境中，大多数都由 <a href="https://mise.jdx.dev/">Mise</a> 管理。它是一款让你能在同一台机器上安装并运行多个编程语言版本的工具，类似于 Ruby 的 rbenv 或 rvm、Python 的 virtualenv，但它能用于一大批不同的环境。</p>
+
+<p>比如要安装 Ruby，可以运行 <code>mise use -g ruby</code>，它会同时安装 Ruby 并将其设为全局默认。或者，如果你的项目中含有 .ruby-version 文件，只需在该项目根目录运行 <code>mise i</code> 即可。</p>
+
+<h2 id="docker">Docker <a class="manual__heading-link" href="#docker" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://www.docker.com/">Docker</a> 几乎无需过多介绍。它能让你运行相互隔离的容器，而 Omarchy 会安装好顺畅运行它所需的一切，包括 Docker 本体、<a href="https://docs.docker.com/compose/">Docker Compose</a>，以及让你能以普通用户（而非 root）身份运行 Docker 所需的用户组变更。</p>
+
+<p>别忘了用 Lazydocker 命令在炫酷的 TUI 中管理你的容器——按下 <code>Super + Shift + D</code> 即可。</p>
+
+<p>你可以在 Omarchy 菜单的 <em>Install &gt; Development &gt; Docker DB</em> 中，用 Docker 搭建本地开发常用的数据库。</p>
+
+<h2 id="github-cli">GitHub CLI <a class="manual__heading-link" href="#github-cli" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://cli.github.com/">The GitHub CLI</a> 让你能够使用 GitHub 账号进行身份验证，并据此克隆私有仓库。它被配置为 mise 的惰性加载占位程序之一，因此你第一次运行 <code>gh</code> 时它会自行安装。要完成身份验证，运行 <code>gh auth login</code>。之后便可使用 <code>gh repo clone org/repo</code> 克隆私有仓库。</p>
+
+<p>你还可以用这个命令执行大量其他 GitHub 操作，直接运行 <code>gh</code> 即可查看所有可用的功能。</p>
+
+<p>还提供了一个用于 <code>ghui</code> 的惰性安装占位程序，方便你在 TUI 中管理拉取请求。此外，如果你也想在 TUI 中直接驱动 git，<a href="https://github.com/jesseduffield/lazygit">lazygit</a> 已经预装好了。</p>
+
+      <nav class="manual__pagination">
+        <a class="manual__pagination-previous" href="../ai/" rel="prev">← 人工智能</a>
+        <a class="manual__pagination-contents" href="../toc/">目录</a>
+        <a class="manual__pagination-next" href="../shell-tools/" rel="next">Shell 工具 →</a>
+      </nav>
+    </article>
+  </div>
+    </main>
+
+  </body>
+</html>

@@ -1,0 +1,172 @@
+<!doctype html>
+
+<html lang="zh-CN">
+  <head>
+    <title>安全 — The Omarchy Manual</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <meta name="description" content="Omarchy takes security extremely seriously. This is meant to be an operating system that you can use to do Real Work in the Real World. Where losing a...">
+
+    <meta property="og:site_name" content="Omarchy">
+    <meta property="og:title" content="Security">
+    <meta property="og:description" content="Omarchy takes security extremely seriously. This is meant to be an operating system that you can use to do Real Work in the Real World. Where losing a...">
+    <meta property="og:image" content="https://omarchy.org/assets/images/opengraph.png">
+    <meta property="og:url" content="https://omarchy.org/manual/security/">
+    <meta property="og:type" content="article">
+
+    <link rel="icon" href="../../assets/images/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="../../assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/root.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/elements.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/footer.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/header.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/pre.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/manual.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/search.css">
+
+    <script src="../../assets/js/manual.js" type="module"></script>
+    <script defer data-domain="omarchy.org" src="https://plausible.io/js/script.js"></script>
+  </head>
+
+  <body>
+    <div class="pre">
+      <a href="https://omarchy.org/">
+<pre>
+                 ▄▄▄
+ ▄█████▄    ▄███████████▄    ▄███████   ▄███████   ▄███████   ▄█   █▄    ▄█   █▄
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   █▀   ███   ███  ███   ███
+███   ███  ███   ███   ███ ▄███▄▄▄███ ▄███▄▄▄██▀  ███       ▄███▄▄▄███▄ ███▄▄▄███
+███   ███  ███   ███   ███ ▀███▀▀▀███ ▀███▀▀▀▀    ███      ▀▀███▀▀▀███  ▀▀▀▀▀▀███
+███   ███  ███   ███   ███  ███   ███ ██████████  ███   █▄   ███   ███  ▄██   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+ ▀█████▀    ▀█   ███   █▀   ███   █▀   ███   ███  ███████▀   ███   █▀    ▀█████▀
+                                       ███   █▀
+</pre>
+      </a>
+    </div>
+
+    <header class="header">
+      <h1>The Manual</h1>
+    </header>
+
+    <main class="main">
+  <div class="manual manual--chapter">
+    <div class="manual__sidebar">
+      <search class="search" hidden>
+        <div class="search__field">
+          <input class="search__input" id="search" type="search" role="combobox"
+                 placeholder="Search" aria-label="Search the manual"
+                 aria-controls="search-results" aria-expanded="false" aria-autocomplete="list"
+                 autocomplete="off" autocapitalize="off" spellcheck="false">
+          <kbd class="search__shortcut">/</kbd>
+        </div>
+
+        <div class="search__results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </search>
+      <nav class="manual__toc" aria-label="Chapters">
+        <ol>
+          <li><a href="../">欢迎使用 Omarchy！</a></li>
+          <li><a href="../getting-started/">入门指南</a></li>
+          <li><a href="../coming-from-mac-or-windows/">从 Mac 或 Windows 迁移而来</a></li>
+          <li><a href="../navigation/">导航操作</a></li>
+          <li><a href="../the-top-bar/">顶部状态栏</a></li>
+          <li><a href="../themes/">主题</a></li>
+          <li><a href="../hotkeys/">快捷键</a></li>
+          <li><a href="../unified-clipboard-history/">统一剪贴板与历史</a></li>
+          <li><a href="../reminders/">提醒事项</a></li>
+          <li><a href="../notices/">通知</a></li>
+          <li><a href="../text-extraction-dictation/">文字提取与语音听写</a></li>
+          <li><a href="../screenshots-recording/">截图与录屏</a></li>
+          <li><a href="../toggles-idle-screensaver/">开关、闲置与屏保</a></li>
+          <li><a href="../omarchy-cli/">Omarchy 命令行工具</a></li>
+          <li><a href="../terminal/">终端</a></li>
+          <li><a href="../neovim/">Neovim</a></li>
+          <li><a href="../ai/">人工智能</a></li>
+          <li><a href="../development-tools/">开发工具</a></li>
+          <li><a href="../shell-tools/">Shell 工具</a></li>
+          <li><a href="../shell-functions/">Shell 函数</a></li>
+          <li><a href="../tuis/">终端界面程序</a></li>
+          <li><a href="../guis/">图形界面程序</a></li>
+          <li><a href="../browsers/">浏览器</a></li>
+          <li><a href="../commercial-apps-services/">商业应用与服务</a></li>
+          <li><a href="../web-apps/">网页应用</a></li>
+          <li><a href="../gaming/">游戏</a></li>
+          <li><a href="../filling-out-pdfs/">填写 PDF 表单</a></li>
+          <li><a href="../windows-vm/">Windows 虚拟机</a></li>
+          <li><a href="../other-packages/">其他软件包</a></li>
+          <li><a href="../updates/">更新</a></li>
+          <li><a href="../dotfiles/">点文件</a></li>
+          <li><a href="../shell-plugins/">Shell 插件</a></li>
+          <li><a href="../monitors/">显示器</a></li>
+          <li><a href="../keyboard-mouse-trackpad/">键盘、鼠标与触控板</a></li>
+          <li><a href="../networking/">网络</a></li>
+          <li><a href="../system-sleep/">系统休眠</a></li>
+          <li><a href="../hardware-authentication/">硬件身份验证</a></li>
+          <li><a href="../fonts/">字体</a></li>
+          <li><a href="../backgrounds/">壁纸背景</a></li>
+          <li><a href="../prompt/">命令行提示符</a></li>
+          <li><a href="../branding/">品牌定制</a></li>
+          <li><a href="../common-tweaks/">常见自定义调整</a></li>
+          <li><a href="../making-your-own-theme/">制作自己的主题</a></li>
+          <li><a href="../mac-support/">Mac 支持</a></li>
+          <li><a href="../troubleshooting/">故障排查</a></li>
+          <li><a href="../faq/">常见问题</a></li>
+          <li><a href="../system-snapshots/">系统快照</a></li>
+          <li><a href="../security/" aria-current="page">安全</a></li>
+          <li><a href="../omarchy-on/">Omarchy 适用的设备</a></li>
+          <li><a href="../dual-boot-install/">双系统安装</a></li>
+          <li><a href="../unattended-installs/">无人值守安装</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <article class="manual__content">
+      <h1>安全</h1>
+<p>Omarchy 非常重视安全性。这是一个可以让你在<em>真实世界</em>中做<em>真正工作</em>的操作系统，即使笔记本电脑丢失也不会演变成安全灾难。以下是我们的做法：</p>
+
+<ol>
+  <li><em>全盘加密是强制性的</em>：这是保护数据物理安全最重要的一步。如果你的电脑丢失或被盗，数据会通过标准的 LUKS（Linux Unified Key Setup）进行完全加密。</li>
+  <li><em>防火墙默认开启</em>：默认情况下，除 <a href="https://localsend.org/">LocalSend</a> 使用的 53317 端口外，所有入站流量都会被拦截。即使 ssh 也是关闭的，直到你通过 <em>Setup &gt; Security &gt; SSHD</em> 开启它——该操作会作为设置的一部分打开 22 端口（并针对暴力破解进行限速）。我们甚至使用 <a href="https://github.com/chaifeng/ufw-docker">ufw-docker</a> 配置来锁定 Docker 访问，以防止你的容器意外暴露到公网。</li>
+  <li><em>Arch 始终提供最新更新</em>：Omarchy 所基于的底层发行版 Arch 是一个滚动发行版。这意味着任何软件包中发现并修复的安全漏洞，都能通过 <code>omarchy-update</code> 快速安装。这样你始终运行着最新、最安全的各个版本。</li>
+  <li><em>Omarchy 维护自己的软件包与镜像源</em>：默认情况下，Omarchy 仅依赖来自 Arch 自身 core/extra/multilib 仓库以及其自有的 Omarchy Package Repository 的软件包。你可以直接从 AUR 安装软件，但基础安装不会这样做——只有少数可选安装（例如第三方浏览器）会从 AUR 拉取。</li>
+  <li><em>Cloudflare 保护我们免受 DDoS 攻击</em>：Omarchy 的全部分发基础设施——ISO 镜像、Omarchy 软件包、Arch 镜像——都受到 Cloudflare 强大的 DDoS 防护盾保护，并托管在其 CDN 上。这提供了极佳的可用性。</li>
+</ol>
+
+<h2 id="changing-your-passwords">修改你的密码 <a class="manual__heading-link" href="#changing-your-passwords" aria-label="Link to this section">#</a></h2>
+
+<p>在加密安装中你有两个密码：一个是启动时用于解锁硬盘的，另一个是登录和 <code>sudo</code> 时使用的。两者都可以在 Omarchy 菜单的 <em>Update &gt; Password</em> 下修改——<em>Drive Encryption</em> 对应第一个，<em>User</em> 对应第二个。修改硬盘密码会先要求输入当前密码，请提前准备好。</p>
+
+<h2 id="passing-on-a-machine-youve-already-used">转交你已经使用过的机器 <a class="manual__heading-link" href="#passing-on-a-machine-youve-already-used" aria-label="Link to this section">#</a></h2>
+
+<p>如果你要把机器交给别人，无需重新安装。在 Omarchy 菜单中运行 <em>Setup &gt; Reset Computer</em>，输入 <code>reset</code> 确认，然后重启。这会清除所有用户账户以及 <code>/home</code> 中的一切内容，丢弃你自安装以来所做的所有软件包和系统更改，并清除机器的身份信息——网络连接、主机密钥等全部清除。重新启动后会出现首次开机时的设置向导，新主人可以输入自己的姓名、密码和加密密码。</p>
+
+<p>它的原理是恢复安装程序所创建的基线快照，因此仅在使用 Omarchy ISO 安装的机器上可用。而在未加密的硬盘上，重置是删除而非安全擦除，所以如果数据较为敏感，请改为全新安装。</p>
+
+<h2 id="passwordless-sudo">免密码 sudo <a class="manual__heading-link" href="#passwordless-sudo" aria-label="Link to this section">#</a></h2>
+
+<p>有时你希望 <code>sudo</code> 不再询问密码，最常见的情况是 AI 代理正在为你执行一段较长时间的系统工作。运行 <em>Setup &gt; Security &gt; Passwordless Sudo</em> 会将其关闭 15 分钟，然后自动恢复。在计时结束前再次运行可提前结束；如果 15 分钟不够，可以通过 <code>omarchy-sudo-passwordless 30</code> 传入你自己的分钟数。</p>
+
+<p>对此需要保持清醒的认识：在开启期间，以你的用户身份运行的任何程序都可以以 root 身份执行任何操作而无需询问。这正是它的设计意图，也是它的全部风险所在。</p>
+
+<h2 id="signing-keys">签名密钥 <a class="manual__heading-link" href="#signing-keys" aria-label="Link to this section">#</a></h2>
+
+<p>所有 ISO 签名和 Omarchy 仓库软件包的公钥为 <code>40DFB630FF42BCFFB047046CF0134EE680CAC571</code>（<a href="https://keys.openpgp.org/search?q=pkgs%40omarchy.org">在 openpgp.org 验证</a>）。<code>omarchy/omarchy-keyring</code> 软件包也包含了该密钥，并将用于无缝地推出任何潜在的更新。</p>
+
+<p>你可以通过在任意 ISO 发布版本的 URL 后加上 .sig 来获取其签名。例如 https://iso.omarchy.org/omarchy-x.x.x.iso.sig。</p>
+
+      <nav class="manual__pagination">
+        <a class="manual__pagination-previous" href="../system-snapshots/" rel="prev">← 系统快照</a>
+        <a class="manual__pagination-contents" href="../toc/">目录</a>
+        <a class="manual__pagination-next" href="../omarchy-on/" rel="next">Omarchy 适用的设备 →</a>
+      </nav>
+    </article>
+  </div>
+    </main>
+
+  </body>
+</html>

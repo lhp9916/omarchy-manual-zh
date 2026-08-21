@@ -1,0 +1,286 @@
+<!doctype html>
+
+<html lang="zh-CN">
+  <head>
+    <title>开关、闲置与屏保 — The Omarchy Manual</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <meta name="description" content="A lot of what you change day to day isn&#39;t really a setting. It&#39;s a mode you flip on for an hour and off again: night light while you&#39;re working late, do not...">
+
+    <meta property="og:site_name" content="Omarchy">
+    <meta property="og:title" content="Toggles, Idle &amp; the Screensaver">
+    <meta property="og:description" content="A lot of what you change day to day isn&#39;t really a setting. It&#39;s a mode you flip on for an hour and off again: night light while you&#39;re working late, do not...">
+    <meta property="og:image" content="https://omarchy.org/assets/images/opengraph.png">
+    <meta property="og:url" content="https://omarchy.org/manual/toggles-idle-screensaver/">
+    <meta property="og:type" content="article">
+
+    <link rel="icon" href="../../assets/images/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="../../assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/root.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/elements.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/footer.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/header.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/pre.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/manual.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/search.css">
+
+    <script src="../../assets/js/manual.js" type="module"></script>
+    <script defer data-domain="omarchy.org" src="https://plausible.io/js/script.js"></script>
+  </head>
+
+  <body>
+    <div class="pre">
+      <a href="https://omarchy.org/">
+<pre>
+                 ▄▄▄
+ ▄█████▄    ▄███████████▄    ▄███████   ▄███████   ▄███████   ▄█   █▄    ▄█   █▄
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   █▀   ███   ███  ███   ███
+███   ███  ███   ███   ███ ▄███▄▄▄███ ▄███▄▄▄██▀  ███       ▄███▄▄▄███▄ ███▄▄▄███
+███   ███  ███   ███   ███ ▀███▀▀▀███ ▀███▀▀▀▀    ███      ▀▀███▀▀▀███  ▀▀▀▀▀▀███
+███   ███  ███   ███   ███  ███   ███ ██████████  ███   █▄   ███   ███  ▄██   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+ ▀█████▀    ▀█   ███   █▀   ███   █▀   ███   ███  ███████▀   ███   █▀    ▀█████▀
+                                        ███   █▀
+</pre>
+      </a>
+    </div>
+
+    <header class="header">
+      <h1>手册</h1>
+    </header>
+
+    <main class="main">
+  <div class="manual manual--chapter">
+    <div class="manual__sidebar">
+      <search class="search" hidden>
+        <div class="search__field">
+          <input class="search__input" id="search" type="search" role="combobox"
+                 placeholder="Search" aria-label="Search the manual"
+                 aria-controls="search-results" aria-expanded="false" aria-autocomplete="list"
+                 autocomplete="off" autocapitalize="off" spellcheck="false">
+          <kbd class="search__shortcut">/</kbd>
+        </div>
+
+        <div class="search__results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </search>
+      <nav class="manual__toc" aria-label="Chapters">
+        <ol>
+          <li><a href="../">欢迎使用 Omarchy！</a></li>
+          <li><a href="../getting-started/">入门指南</a></li>
+          <li><a href="../coming-from-mac-or-windows/">从 Mac 或 Windows 迁移而来</a></li>
+          <li><a href="../navigation/">导航操作</a></li>
+          <li><a href="../the-top-bar/">顶部状态栏</a></li>
+          <li><a href="../themes/">主题</a></li>
+          <li><a href="../hotkeys/">快捷键</a></li>
+          <li><a href="../unified-clipboard-history/">统一剪贴板与历史</a></li>
+          <li><a href="../reminders/">提醒事项</a></li>
+          <li><a href="../notices/">通知</a></li>
+          <li><a href="../text-extraction-dictation/">文字提取与语音听写</a></li>
+          <li><a href="../screenshots-recording/">截图与录屏</a></li>
+          <li><a href="../toggles-idle-screensaver/" aria-current="page">开关、闲置与屏保</a></li>
+          <li><a href="../omarchy-cli/">Omarchy 命令行工具</a></li>
+          <li><a href="../terminal/">终端</a></li>
+          <li><a href="../neovim/">Neovim</a></li>
+          <li><a href="../ai/">人工智能</a></li>
+          <li><a href="../development-tools/">开发工具</a></li>
+          <li><a href="../shell-tools/">Shell 工具</a></li>
+          <li><a href="../shell-functions/">Shell 函数</a></li>
+          <li><a href="../tuis/">终端界面程序</a></li>
+          <li><a href="../guis/">图形界面程序</a></li>
+          <li><a href="../browsers/">浏览器</a></li>
+          <li><a href="../commercial-apps-services/">商业应用与服务</a></li>
+          <li><a href="../web-apps/">网页应用</a></li>
+          <li><a href="../gaming/">游戏</a></li>
+          <li><a href="../filling-out-pdfs/">填写 PDF 表单</a></li>
+          <li><a href="../windows-vm/">Windows 虚拟机</a></li>
+          <li><a href="../other-packages/">其他软件包</a></li>
+          <li><a href="../updates/">更新</a></li>
+          <li><a href="../dotfiles/">点文件</a></li>
+          <li><a href="../shell-plugins/">Shell 插件</a></li>
+          <li><a href="../monitors/">显示器</a></li>
+          <li><a href="../keyboard-mouse-trackpad/">键盘、鼠标与触控板</a></li>
+          <li><a href="../networking/">网络</a></li>
+          <li><a href="../system-sleep/">系统休眠</a></li>
+          <li><a href="../hardware-authentication/">硬件身份验证</a></li>
+          <li><a href="../fonts/">字体</a></li>
+          <li><a href="../backgrounds/">壁纸背景</a></li>
+          <li><a href="../prompt/">命令行提示符</a></li>
+          <li><a href="../branding/">品牌定制</a></li>
+          <li><a href="../common-tweaks/">常见自定义调整</a></li>
+          <li><a href="../making-your-own-theme/">制作自己的主题</a></li>
+          <li><a href="../mac-support/">Mac 支持</a></li>
+          <li><a href="../troubleshooting/">故障排查</a></li>
+          <li><a href="../faq/">常见问题</a></li>
+          <li><a href="../system-snapshots/">系统快照</a></li>
+          <li><a href="../security/">安全</a></li>
+          <li><a href="../omarchy-on/">Omarchy 适用的设备</a></li>
+          <li><a href="../dual-boot-install/">双系统安装</a></li>
+          <li><a href="../unattended-installs/">无人值守安装</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <article class="manual__content">
+      <h1>开关、闲置与屏保</h1>
+<p>你每天改动的大部分东西其实算不上设置，而是一种你开一个小时、再关掉的临时模式：工作到深夜时的夜间模式、演示时的请勿打扰、看东西时保持唤醒。Omarchy 把这些叫做“开关”（toggles），而且它们的工作方式完全一致——一个快捷键、一个菜单项、一条命令，全都拨动同一个开关。</p>
+
+<h3 id="the-toggle-menu">开关菜单 <a class="manual__heading-link" href="#the-toggle-menu" aria-label="Link to this section">#</a></h3>
+
+<p><code>Super + Ctrl + O</code> 会直接打开 <em>Trigger &gt; Toggle</em>（开关），你也可以从 Omarchy 菜单（<code>Super + Space</code>）走过去。列表里的每一样都是可以随手拨动的开关，你无需关心状态到底存在哪里。</p>
+
+<p>在终端里，同样的开关是 <code>omarchy toggle &lt;thing&gt;</code>。单独运行 <code>omarchy toggle</code> 就能看到整组开关。</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>开关</th>
+      <th>快捷键</th>
+      <th>命令</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>夜间模式</td>
+      <td><code>Super + Ctrl + N</code></td>
+      <td><code>omarchy toggle nightlight</code></td>
+    </tr>
+    <tr>
+      <td>静音通知</td>
+      <td><code>Super + Ctrl + ,</code></td>
+      <td><code>omarchy toggle notification silencing</code></td>
+    </tr>
+    <tr>
+      <td>保持唤醒（不闲置锁屏）</td>
+      <td><code>Super + Ctrl + I</code></td>
+      <td><code>omarchy toggle idle</code></td>
+    </tr>
+    <tr>
+      <td>崩溃捕获</td>
+      <td>—</td>
+      <td><code>omarchy toggle crash-capture</code></td>
+    </tr>
+    <tr>
+      <td>屏保</td>
+      <td>—</td>
+      <td><code>omarchy toggle screensaver</code></td>
+    </tr>
+    <tr>
+      <td>菜单栏</td>
+      <td><code>Super + Shift + Space</code></td>
+      <td><code>omarchy toggle bar</code></td>
+    </tr>
+    <tr>
+      <td>触控板</td>
+      <td><code>XF86TouchpadToggle</code></td>
+      <td><code>omarchy toggle touchpad</code></td>
+    </tr>
+    <tr>
+      <td>触摸屏</td>
+      <td>—</td>
+      <td><code>omarchy toggle touchscreen</code></td>
+    </tr>
+    <tr>
+      <td>挂起</td>
+      <td>—</td>
+      <td><code>omarchy toggle suspend</code></td>
+    </tr>
+    <tr>
+      <td>混合显卡</td>
+      <td>—</td>
+      <td><code>omarchy toggle hybrid gpu</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>触控板、触摸屏和混合显卡这几个开关位于 <em>Trigger &gt; Hardware</em>（硬件）（<code>Super + Ctrl + H</code>）之下，而非开关菜单里，因为它们只有当你确实拥有相应硬件时才会显示。触控板和触摸屏的开关在 Hyprland 重新加载后依然生效——被禁用的状态会被写回到一个 Hyprland 启动时读取的小 Lua 文件里。</p>
+
+<p>开关菜单里还放着几样不是 <code>omarchy toggle</code> 命令、但行为相同的东西：状态栏里的电池百分比、工作区布局（<code>Super + L</code>）、窗口间距（<code>Super + Shift + Backspace</code>），以及 1 窗口方形比例（<code>Super + Ctrl + Backspace</code>）。</p>
+
+<p>其中大部分只是 <code>~/.local/state/omarchy/toggles/</code> 下的一个标志文件。如果你想在脚本里判断某个开关，可以用 <code>omarchy-toggle-enabled</code> 来获取退出码，而不必自己去翻找：</p>
+
+<pre><code class="language-bash">omarchy-toggle-enabled screensaver-off &amp;&amp; echo "screensaver is off"
+</code></pre>
+
+<p>这些标志以“关闭状态”来命名——<code>screensaver-off</code>、<code>suspend-off</code>、<code>bar-off</code>——所以它们的存在意味着该功能被禁用。</p>
+
+<h3 id="indicators-in-the-bar">状态栏里的指示器 <a class="manual__heading-link" href="#indicators-in-the-bar" aria-label="Link to this section">#</a></h3>
+
+<p>当某个模式开启时，顶部状态栏中央、时钟旁边会出现一个小图标。那就是指示器组件，它会显示语音听写、屏幕录制、待办提醒、夜间模式、请勿打扰和保持唤醒。</p>
+
+<p>未激活的指示器是隐藏的。把鼠标悬停在它们附近，它们会以暗淡状态淡入，这样你无需记住快捷键就能点击开启。点击一个已激活的指示器则会把它关掉。如果你希望始终全部显示，可以在 <code>~/.config/omarchy/shell.json</code> 的 <code>omarchy.indicators</code> 项上把 <code>alwaysShow</code> 设为 <code>true</code>——关于状态栏组件的配置方式，请参阅<a href="../the-top-bar/">顶部状态栏</a>。</p>
+
+<h3 id="night-light">夜间模式 <a class="manual__heading-link" href="#night-light" aria-label="Link to this section">#</a></h3>
+
+<p><code>Super + Ctrl + N</code> 会把屏幕暖化到 4000K，再按一次则恢复到 6500K。它由 hyprsunset 驱动，如果尚未运行，开关会帮你启动它。</p>
+
+<p>默认情况下 hyprsunset 对你的屏幕完全不做处理。<code>~/.config/hypr/hyprsunset.conf</code> 自带一个恒等（identity）配置，正是为了让显示保持原样，直到你主动要求暖色。如果你想让它按时间自动切换，可以把那份配置换成一个时间配置：</p>
+
+<pre><code>profile {
+    time = 20:00
+    temperature = 4000
+}
+</code></pre>
+
+<p>然后在登录时启动 hyprsunset，方法是把 <code>o.launch_on_start("hyprsunset")</code> 加到 <code>~/.config/hypr/autostart.lua</code>。开关使用的 4000K/6500K 是固定的，所以如果你想要不同的色温，就得去改配置文件。</p>
+
+<h3 id="do-not-disturb">请勿打扰 <a class="manual__heading-link" href="#do-not-disturb" aria-label="Link to this section">#</a></h3>
+
+<p><code>Super + Ctrl + ,</code> 会静音通知。开启期间不会弹出任何提示气泡，状态栏上会显示一个带斜杠的铃铛图标，提醒你桌面为何如此安静。</p>
+
+<p>不过什么都不会丢失。一条被静音的通知会被直接写入你的通知历史，而这正是你回来后想知道错过了什么时需要的记录。用 <code>Super + Shift + Alt + ,</code> 打开它。关于通知的其余内容，请参阅<a href="../notices/">通知</a>。</p>
+
+<p>有两类消息仍然会送达：Omarchy 自己针对你刚做之事的确认提示（如“主题已更改”“截图已保存”），以及从命令行发出的关键警报。那些为了让自己的消息强行插到你面前、把一切都标记为关键的聊天应用，不在此列。</p>
+
+<h3 id="idle">闲置 <a class="manual__heading-link" href="#idle" aria-label="Link to this section">#</a></h3>
+
+<p>Omarchy 的 shell 掌管闲置行为，其时间配置是 <code>~/.config/omarchy/shell.json</code> 里的一个顶层 <code>idle</code> 块：</p>
+
+<pre><code class="language-json">{
+  "version": 1,
+  "idle": {
+    "screensaver": 150,
+    "lock": 300
+  }
+}
+</code></pre>
+
+<p>这两个数字都是从你进入闲置状态开始算起的秒数——彼此独立，而不是相互累加。所以按默认值，屏保会在两分半后启动，锁屏会在五分钟后接管，无论屏保是否运行过。保存文件后，shell 会立刻采用新的时间。</p>
+
+<p>如果你在锁屏期限之前取消了屏保，这会被算作活动，待定的锁屏会被取消。你不会因为瞥了一眼机器就被锁在门外。</p>
+
+<p>要彻底停止闲置锁屏，按 <code>Super + Ctrl + I</code>——或者 <code>omarchy toggle idle</code>——开启保持唤醒，状态栏上会出现一个咖啡杯图标。在长时间的演示，或你想盯着看的一场构建之前，就该按这个。再按一次就恢复正常。<code>omarchy toggle idle status</code> 会以 JSON 形式打印当前状态，方便你在脚本中获取。</p>
+
+<p>这说的是锁屏和屏保，与电源无关。挂起和休眠在<a href="../system-sleep/">系统休眠</a>里有各自的设置。</p>
+
+<h3 id="the-screensaver">屏保 <a class="manual__heading-link" href="#the-screensaver" aria-label="Link to this section">#</a></h3>
+
+<p>Omarchy 的屏保是跑着随机文字特效的 ASCII 艺术，每块显示器各跑一个实例。任意按键或鼠标移动都能退出它。</p>
+
+<p>你可以从 <em>System &gt; Screensaver</em>（系统 &gt; 屏保）（<code>Super + Esc</code>）按需启动它，即使你已经关掉了闲置屏保，它也会强行启动。默认没有给它绑定快捷键。</p>
+
+<p><code>omarchy toggle screensaver</code> 是用来关闭闲置屏保的，如果你更想从工作直接跳到锁屏的话。它需要的是一个它知道如何配置的终端——Alacritty、Foot、Ghostty 或 Kitty——如果你的默认终端是别的，它会告诉你。</p>
+
+<p>它绘制的图案是可以换的，在 <em>Style &gt; Screensaver</em>（样式 &gt; 屏保）下。上传一张 png 或 svg，Omarchy 会把它转成 ASCII。请参阅<a href="../branding/">品牌定制</a>。</p>
+
+<h3 id="the-lock-screen">锁屏 <a class="manual__heading-link" href="#the-lock-screen" aria-label="Link to this section">#</a></h3>
+
+<p><code>Super + Ctrl + L</code> 会锁定机器。这会运行 Omarchy shell 的锁屏，使显示器变黑，把你的键盘布局重置为第一个布局（这样你就不会用错文字输了密码），并且——如果你在运行的话——顺手锁上 1Password。</p>
+
+<p>锁屏接受密码，在你设置好之后也接受指纹。这一点，以及其他身份验证方式，都在<a href="../hardware-authentication/">硬件身份验证</a>里介绍。</p>
+
+      <nav class="manual__pagination">
+        <a class="manual__pagination-previous" href="../screenshots-recording/" rel="prev">← 截图与录屏</a>
+        <a class="manual__pagination-contents" href="../toc/">目录</a>
+        <a class="manual__pagination-next" href="../omarchy-cli/" rel="next">Omarchy 命令行工具 →</a>
+      </nav>
+    </article>
+  </div>
+    </main>
+
+  </body>
+</html>

@@ -1,0 +1,177 @@
+<!doctype html>
+
+<html lang="zh-CN">
+  <head>
+    <title>浏览器 — The Omarchy Manual</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <meta name="description" content="Omarchy ships with Chromium as the default browser. It&#39;s the plain open-source build, themed to match the rest of your system, and it&#39;s what Super + Shift +...">
+
+    <meta property="og:site_name" content="Omarchy">
+    <meta property="og:title" content="Browsers">
+    <meta property="og:description" content="Omarchy ships with Chromium as the default browser. It&#39;s the plain open-source build, themed to match the rest of your system, and it&#39;s what Super + Shift +...">
+    <meta property="og:image" content="https://omarchy.org/assets/images/opengraph.png">
+    <meta property="og:url" content="https://omarchy.org/manual/browsers/">
+    <meta property="og:type" content="article">
+
+    <link rel="icon" href="../../assets/images/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="../../assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/root.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/elements.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/footer.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/header.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/pre.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/manual.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/search.css">
+
+    <script src="../../assets/js/manual.js" type="module"></script>
+    <script defer data-domain="omarchy.org" src="https://plausible.io/js/script.js"></script>
+  </head>
+
+  <body>
+    <div class="pre">
+      <a href="https://omarchy.org/">
+<pre>
+                 ▄▄▄
+ ▄█████▄    ▄███████████▄    ▄███████   ▄███████   ▄███████   ▄█   █▄    ▄█   █▄
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   █▀   ███   ███  ███   ███
+███   ███  ███   ███   ███ ▄███▄▄▄███ ▄███▄▄▄██▀  ███       ▄███▄▄▄███▄ ███▄▄▄███
+███   ███  ███   ███   ███ ▀███▀▀▀███ ▀███▀▀▀▀    ███      ▀▀███▀▀▀███  ▀▀▀▀▀▀███
+███   ███  ███   ███   ███  ███   ███ ██████████  ███   █▄   ███   ███  ▄██   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+ ▀█████▀    ▀█   ███   █▀   ███   █▀   ███   ███  ███████▀   ███   █▀    ▀█████▀
+                                        ███   █▀
+</pre>
+      </a>
+    </div>
+
+    <header class="header">
+      <h1>The Manual</h1>
+    </header>
+
+    <main class="main">
+  <div class="manual manual--chapter">
+    <div class="manual__sidebar">
+      <search class="search" hidden>
+        <div class="search__field">
+          <input class="search__input" id="search" type="search" role="combobox"
+                 placeholder="Search" aria-label="Search the manual"
+                 aria-controls="search-results" aria-expanded="false" aria-autocomplete="list"
+                 autocomplete="off" autocapitalize="off" spellcheck="false">
+          <kbd class="search__shortcut">/</kbd>
+        </div>
+
+        <div class="search__results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </search>
+      <nav class="manual__toc" aria-label="Chapters">
+        <ol>
+          <li><a href="../">欢迎使用 Omarchy！</a></li>
+          <li><a href="../getting-started/">入门指南</a></li>
+          <li><a href="../coming-from-mac-or-windows/">从 Mac 或 Windows 迁移而来</a></li>
+          <li><a href="../navigation/">导航操作</a></li>
+          <li><a href="../the-top-bar/">顶部状态栏</a></li>
+          <li><a href="../themes/">主题</a></li>
+          <li><a href="../hotkeys/">快捷键</a></li>
+          <li><a href="../unified-clipboard-history/">统一剪贴板与历史</a></li>
+          <li><a href="../reminders/">提醒事项</a></li>
+          <li><a href="../notices/">通知</a></li>
+          <li><a href="../text-extraction-dictation/">文字提取与语音听写</a></li>
+          <li><a href="../screenshots-recording/">截图与录屏</a></li>
+          <li><a href="../toggles-idle-screensaver/">开关、闲置与屏保</a></li>
+          <li><a href="../omarchy-cli/">Omarchy 命令行工具</a></li>
+          <li><a href="../terminal/">终端</a></li>
+          <li><a href="../neovim/">Neovim</a></li>
+          <li><a href="../ai/">人工智能</a></li>
+          <li><a href="../development-tools/">开发工具</a></li>
+          <li><a href="../shell-tools/">Shell 工具</a></li>
+          <li><a href="../shell-functions/">Shell 函数</a></li>
+          <li><a href="../tuis/">终端界面程序</a></li>
+          <li><a href="../guis/">图形界面程序</a></li>
+          <li><a href="../browsers/" aria-current="page">浏览器</a></li>
+          <li><a href="../commercial-apps-services/">商业应用与服务</a></li>
+          <li><a href="../web-apps/">网页应用</a></li>
+          <li><a href="../gaming/">游戏</a></li>
+          <li><a href="../filling-out-pdfs/">填写 PDF 表单</a></li>
+          <li><a href="../windows-vm/">Windows 虚拟机</a></li>
+          <li><a href="../other-packages/">其他软件包</a></li>
+          <li><a href="../updates/">更新</a></li>
+          <li><a href="../dotfiles/">点文件</a></li>
+          <li><a href="../shell-plugins/">Shell 插件</a></li>
+          <li><a href="../monitors/">显示器</a></li>
+          <li><a href="../keyboard-mouse-trackpad/">键盘、鼠标与触控板</a></li>
+          <li><a href="../networking/">网络</a></li>
+          <li><a href="../system-sleep/">系统休眠</a></li>
+          <li><a href="../hardware-authentication/">硬件身份验证</a></li>
+          <li><a href="../fonts/">字体</a></li>
+          <li><a href="../backgrounds/">壁纸背景</a></li>
+          <li><a href="../prompt/">命令行提示符</a></li>
+          <li><a href="../branding/">品牌定制</a></li>
+          <li><a href="../common-tweaks/">常见自定义调整</a></li>
+          <li><a href="../making-your-own-theme/">制作自己的主题</a></li>
+          <li><a href="../mac-support/">Mac 支持</a></li>
+          <li><a href="../troubleshooting/">故障排查</a></li>
+          <li><a href="../faq/">常见问题</a></li>
+          <li><a href="../system-snapshots/">系统快照</a></li>
+          <li><a href="../security/">安全</a></li>
+          <li><a href="../omarchy-on/">Omarchy 适用的设备</a></li>
+          <li><a href="../dual-boot-install/">双系统安装</a></li>
+          <li><a href="../unattended-installs/">无人值守安装</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <article class="manual__content">
+      <h1>浏览器</h1>
+<p>Omarchy 默认搭载 <a href="https://www.chromium.org/">Chromium</a> 作为默认浏览器。它是纯粹的开放源代码构建版本，经过主题美化以匹配系统的其余部分，并且是 <code>Super + Shift + Return</code> 所打开的浏览器，也是每个 <a href="../web-apps/">网页应用</a> 运行其中的浏览器。</p>
+
+<p>如果你不喜欢 Chromium，也无需将就。在 Omarchy 菜单的 <em>Install &gt; Browser</em> 中，你可以找到 Chrome、Edge、Brave、Brave Origin、Firefox 以及 <a href="https://zen-browser.app/">Zen</a>。选择其中一个，Omarchy 就会安装它、设置其策略目录，并将你当前的主题应用到它上面。</p>
+
+<h2 id="making-one-the-default">将其设为默认浏览器 <a class="manual__heading-link" href="#making-one-the-default" aria-label="Link to this section">#</a></h2>
+
+<p>安装浏览器并不会自动提升它的地位。一旦它安装到了机器上，请前往 <em>Setup &gt; Defaults &gt; Browser</em> 并选择它——该菜单只列出你实际已安装的浏览器，并用对勾标记当前的默认浏览器。</p>
+
+<p>在终端中则使用：</p>
+
+<pre><code class="language-bash">omarchy default browser firefox
+</code></pre>
+
+<p>不带参数运行它会告诉你当前的默认浏览器。这设置了 XDG 处理程序，因此不仅 Omarchy 的快捷键会随之生效——任何打开链接的程序，从聊天应用到终端命令，都会转向你所选择的浏览器。</p>
+
+<h2 id="copy-url-and-download-video">复制 URL 与下载视频 <a class="manual__heading-link" href="#copy-url-and-download-video" aria-label="Link to this section">#</a></h2>
+
+<p>Chromium 系列浏览器（Chromium 本身、Chrome、Edge 和 Brave）附带两个 Omarchy 扩展，它们能够跨越浏览器边界，触及系统的其余部分。</p>
+
+<p><strong>Copy URL</strong> 通过 <code>Alt + Shift + L</code> 将当前标签页的地址复制到剪贴板。这比点击地址栏再复制要快得多，而且由于它通过系统剪贴板而非浏览器自身的剪贴板，你会收到一条 Omarchy 通知予以确认，并且该 URL 立即可在 <a href="../unified-clipboard-history/">剪贴板历史</a> 以及所有其他应用中使用。如果你更喜欢点击，也有一个工具栏按钮可用。</p>
+
+<p><strong>Download Video</strong> 通过 <code>Alt + Shift + D</code> 抓取当前所在页面正在播放的视频。它将 URL 交给 <a href="https://github.com/yt-dlp/yt-dlp">yt-dlp</a> 处理，因此它的适用对象远不止 YouTube，下载的文件会落在 <code>~/Videos</code>。进度显示在与音量和亮度相同的屏幕显示中，原地更新，而不会堆叠一堆通知。如果你希望文件存到别处，请设置 <code>OMARCHY_YTDLP_DIR</code>——关于环境变量应放在何处，请参阅 <a href="../faq/">常见问题</a>。</p>
+
+<p>这两个扩展都通过一个小型的原生消息传递宿主与 Omarchy 通信，它会随浏览器一起为你安装。正是这个组件让网页上的视频能够进入你的主目录、让 URL 能够进入你的剪贴板管理器——这是普通扩展单独无法做到的。</p>
+
+<p>这些扩展仅限 Chromium 系列。Firefox 和 Zen 不会获得它们。</p>
+
+<h2 id="firefox-and-zen">Firefox 与 Zen <a class="manual__heading-link" href="#firefox-and-zen" aria-label="Link to this section">#</a></h2>
+
+<p>Firefox 和 Zen 属于另一个家族，因此它们会得到不同的对待：Omarchy 会为它们安装一个策略文件以获得合理的默认设置，并将它们切换到原生 Wayland 模式，这对于分数缩放和平滑的触控板滚动而言是你需要的选择。</p>
+
+<p>它们不会获得上述的 Chromium 扩展，也不会由 Omarchy 进行主题美化，因此这些体验部分需要你自己配置。</p>
+
+<h2 id="removing-one-again">再次移除 <a class="manual__heading-link" href="#removing-one-again" aria-label="Link to this section">#</a></h2>
+
+<p>你在此处安装的任何浏览器都可以在 <em>Remove &gt; Browser</em> 中卸载。Chromium 不在该列表中——它是基础系统的一部分。</p>
+
+      <nav class="manual__pagination">
+        <a class="manual__pagination-previous" href="../guis/" rel="prev">← 图形界面程序</a>
+        <a class="manual__pagination-contents" href="../toc/">目录</a>
+        <a class="manual__pagination-next" href="../commercial-apps-services/" rel="next">商业应用与服务 →</a>
+      </nav>
+    </article>
+  </div>
+    </main>
+
+  </body>
+</html>

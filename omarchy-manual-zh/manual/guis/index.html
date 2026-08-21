@@ -1,0 +1,237 @@
+<!doctype html>
+
+<html lang="zh-CN">
+  <head>
+    <title>图形界面程序 — The Omarchy Manual</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <meta name="description" content="Files (Nautilus) is the graphical file manager. Super + Shift + F opens it, and Super + Shift + Alt + F opens it in the directory your terminal is sitting...">
+
+    <meta property="og:site_name" content="Omarchy">
+    <meta property="og:title" content="GUIs">
+    <meta property="og:description" content="Files (Nautilus) is the graphical file manager. Super + Shift + F opens it, and Super + Shift + Alt + F opens it in the directory your terminal is sitting...">
+    <meta property="og:image" content="https://omarchy.org/assets/images/opengraph.png">
+    <meta property="og:url" content="https://omarchy.org/manual/guis/">
+    <meta property="og:type" content="article">
+
+    <link rel="icon" href="../../assets/images/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="../../assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/root.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/elements.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/footer.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/header.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/pre.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/manual.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/search.css">
+
+    <script src="../../assets/js/manual.js" type="module"></script>
+    <script defer data-domain="omarchy.org" src="https://plausible.io/js/script.js"></script>
+  </head>
+
+  <body>
+    <div class="pre">
+      <a href="https://omarchy.org/">
+<pre>
+                 ▄▄▄
+ ▄█████▄    ▄███████████▄    ▄███████   ▄███████   ▄███████   ▄█   █▄    ▄█   █▄
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   █▀   ███   ███  ███   ███
+███   ███  ███   ███   ███ ▄███▄▄▄███ ▄███▄▄▄██▀  ███       ▄███▄▄▄███▄ ███▄▄▄███
+███   ███  ███   ███   ███ ▀███▀▀▀███ ▀███▀▀▀▀    ███      ▀▀███▀▀▀███  ▀▀▀▀▀▀███
+███   ███  ███   ███   ███  ███   ███ ██████████  ███   █▄   ███   ███  ▄██   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+ ▀█████▀    ▀█   ███   █▀   ███   █▀   ███   ███  ███████▀   ███   █▀    ▀█████▀
+                                        ███   █▀
+</pre>
+      </a>
+    </div>
+
+    <header class="header">
+      <h1>The Manual</h1>
+    </header>
+
+    <main class="main">
+  <div class="manual manual--chapter">
+    <div class="manual__sidebar">
+      <search class="search" hidden>
+        <div class="search__field">
+          <input class="search__input" id="search" type="search" role="combobox"
+                 placeholder="Search" aria-label="Search the manual"
+                 aria-controls="search-results" aria-expanded="false" aria-autocomplete="list"
+                 autocomplete="off" autocapitalize="off" spellcheck="false">
+          <kbd class="search__shortcut">/</kbd>
+        </div>
+
+        <div class="search__results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </search>
+      <nav class="manual__toc" aria-label="Chapters">
+        <ol>
+          <li><a href="../">欢迎使用 Omarchy！</a></li>
+          <li><a href="../getting-started/">入门指南</a></li>
+          <li><a href="../coming-from-mac-or-windows/">从 Mac 或 Windows 迁移而来</a></li>
+          <li><a href="../navigation/">导航操作</a></li>
+          <li><a href="../the-top-bar/">顶部状态栏</a></li>
+          <li><a href="../themes/">主题</a></li>
+          <li><a href="../hotkeys/">快捷键</a></li>
+          <li><a href="../unified-clipboard-history/">统一剪贴板与历史</a></li>
+          <li><a href="../reminders/">提醒事项</a></li>
+          <li><a href="../notices/">通知</a></li>
+          <li><a href="../text-extraction-dictation/">文字提取与语音听写</a></li>
+          <li><a href="../screenshots-recording/">截图与录屏</a></li>
+          <li><a href="../toggles-idle-screensaver/">开关、闲置与屏保</a></li>
+          <li><a href="../omarchy-cli/">Omarchy 命令行工具</a></li>
+          <li><a href="../terminal/">终端</a></li>
+          <li><a href="../neovim/">Neovim</a></li>
+          <li><a href="../ai/">人工智能</a></li>
+          <li><a href="../development-tools/">开发工具</a></li>
+          <li><a href="../shell-tools/">Shell 工具</a></li>
+          <li><a href="../shell-functions/">Shell 函数</a></li>
+          <li><a href="../tuis/">终端界面程序</a></li>
+          <li><a href="../guis/" aria-current="page">图形界面程序</a></li>
+          <li><a href="../browsers/">浏览器</a></li>
+          <li><a href="../commercial-apps-services/">商业应用与服务</a></li>
+          <li><a href="../web-apps/">网页应用</a></li>
+          <li><a href="../gaming/">游戏</a></li>
+          <li><a href="../filling-out-pdfs/">填写 PDF 表单</a></li>
+          <li><a href="../windows-vm/">Windows 虚拟机</a></li>
+          <li><a href="../other-packages/">其他软件包</a></li>
+          <li><a href="../updates/">更新</a></li>
+          <li><a href="../dotfiles/">点文件</a></li>
+          <li><a href="../shell-plugins/">Shell 插件</a></li>
+          <li><a href="../monitors/">显示器</a></li>
+          <li><a href="../keyboard-mouse-trackpad/">键盘、鼠标与触控板</a></li>
+          <li><a href="../networking/">网络</a></li>
+          <li><a href="../system-sleep/">系统休眠</a></li>
+          <li><a href="../hardware-authentication/">硬件身份验证</a></li>
+          <li><a href="../fonts/">字体</a></li>
+          <li><a href="../backgrounds/">壁纸背景</a></li>
+          <li><a href="../prompt/">命令行提示符</a></li>
+          <li><a href="../branding/">品牌定制</a></li>
+          <li><a href="../common-tweaks/">常见自定义调整</a></li>
+          <li><a href="../making-your-own-theme/">制作自己的主题</a></li>
+          <li><a href="../mac-support/">Mac 支持</a></li>
+          <li><a href="../troubleshooting/">故障排查</a></li>
+          <li><a href="../faq/">常见问题</a></li>
+          <li><a href="../system-snapshots/">系统快照</a></li>
+          <li><a href="../security/">安全</a></li>
+          <li><a href="../omarchy-on/">Omarchy 适用的设备</a></li>
+          <li><a href="../dual-boot-install/">双系统安装</a></li>
+          <li><a href="../unattended-installs/">无人值守安装</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <article class="manual__content">
+      <h1>图形界面程序</h1>
+<h2 id="files">Files <a class="manual__heading-link" href="#files" aria-label="Link to this section">#</a></h2>
+
+<p>Files（Nautilus）是图形化的文件管理器。<code>Super + Shift + F</code> 打开它，而 <code>Super + Shift + Alt + F</code> 会在你的终端当前所在目录中打开它，省去大量点击操作。<code>Ctrl + L</code> 让你可以直接输入路径，而在任意文件上按下 <code>Space</code> 即可快速预览，无需打开任何程序。</p>
+
+<p>插入 U 盘或 SD 卡后会自动挂载，因此它们会直接显示在侧边栏中。对于更复杂的需求——格式化驱动器、检查 SMART 健康状态、创建分区——请从应用启动器（<code>Super + Space</code>）启动 <em>Disks</em>。</p>
+
+<p>双击打开会遵循合理的默认设置：图片在 imv 中打开，视频在 mpv 中打开，PDF 在 Document Viewer 中打开，纯文本则在 Neovim 中打开。</p>
+
+<h2 id="obsidian">Obsidian <a class="manual__heading-link" href="#obsidian" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://obsidian.md/">Obsidian</a> 是一款免费且高度可扩展的笔记应用，它使用简单的 Markdown 文件进行存储。</p>
+
+<p>Obsidian 面向所有用途均免费，包括个人、商业和非营利使用。</p>
+
+<p>Obsidian 还提供 <a href="https://obsidian.md/sync">用于同步的商业化附加组件</a>，可与 iOS 和 Android 上的移动应用同步。(https://obsidian.md/pricing)。</p>
+
+<p>你可以通过 <code>Super + Shift + O</code> 启动 Obsidian。若要使用主题同步功能，必须在设置中选择 <code>Omarchy</code> 主题。</p>
+
+<h2 id="omawrite">Omawrite <a class="manual__heading-link" href="#omawrite" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://github.com/omacom-io/omawrite">Omawrite</a> 是 Omarchy 自家的极简 Markdown 写作应用。没有保险库，没有插件，只有你和文字。</p>
+
+<p>你可以通过 <code>Super + Shift + W</code> 启动 Omawrite。</p>
+
+<h2 id="pinta">Pinta <a class="manual__heading-link" href="#pinta" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://www.pinta-project.com/">Pinta</a> 是一款基础的图片编辑工具，非常适合裁剪、调整大小以及其他基本操作。但不要指望它能替代 Photoshop。不过它仍然带有魔棒和图层功能！</p>
+
+<p>你可以通过应用启动器（<code>Super + Space</code>）启动 Pinta。</p>
+
+<h2 id="aether">Aether <a class="manual__heading-link" href="#aether" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://github.com/bjarneo/aether">Aether</a> 是一款主题定制应用，可以从背景图片中提取颜色，并将其转化为一套完整、协调的主题。这是 <a href="../making-your-own-theme/">制作自己的主题</a> 最简单的方法。</p>
+
+<p>你可以通过应用启动器（<code>Super + Space</code>）启动 Aether。</p>
+
+<h2 id="localsend">LocalSend <a class="manual__heading-link" href="#localsend" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://localsend.org/">LocalSend</a> 可以让你将文件发送给同一网络中运行该应用的其他设备，类似于苹果的 AirDrop。不过它是跨平台的，因此你可以在 Windows、macOS、Android、iOS 乃至 Linux 之间互传文件。</p>
+
+<p>你可以通过 <code>Super + Ctrl + S</code> 打开共享菜单，或在 Omarchy 菜单的 <em>Trigger &gt; Share</em> 中打开。它提供四个选项：</p>
+
+<ul>
+  <li><strong>Clipboard</strong>：将你所复制的内容作为文本文件发送。非常适合把链接或代码片段发送到手机，而不必给自己发邮件。</li>
+  <li><strong>File</strong>：打开文件选择器，可一次性选择多个文件。</li>
+  <li><strong>Folder</strong>：发送整个目录。</li>
+  <li><strong>Receive</strong>：打开 LocalSend 本体，以便其他设备向你发送文件。</li>
+</ul>
+
+<p>同样的功能也可以在终端中使用：<code>omarchy share clipboard</code>、<code>omarchy share file [path]</code> 以及 <code>omarchy share folder [path]</code>。省略路径则会弹出选择器。</p>
+
+<p>你也可以直接从文件管理器发送：在 Nautilus 中右键点击任意选中内容，然后选择 <em>Send via LocalSend</em>。</p>
+
+<p>Omarchy 的防火墙默认是关闭的，仅对 LocalSend 的端口开放，因此全新安装后即可开箱即用。详见 <a href="../security/">安全</a>。</p>
+
+<h2 id="libreoffice">LibreOffice <a class="manual__heading-link" href="#libreoffice" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://www.libreoffice.org/">LibreOffice</a> 是一套完整的办公套件，包含文字处理、电子表格、演示文稿、绘图应用等更多功能。它兼容 Microsoft Office 的文件，因此这是打开那些 Word 文档的绝佳方式。</p>
+
+<p>你可以通过应用启动器（<code>Super + Space</code>）启动 LibreOffice。</p>
+
+<h2 id="omacalc">Omacalc <a class="manual__heading-link" href="#omacalc" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://github.com/omacom-io/omacalc">Omacalc</a> 是 Omarchy 自家的极简计算器，会以浮动窗口的形式打开。</p>
+
+<p>你可以通过 <code>Super + Ctrl + Q</code> 启动 Omacalc（如果你的键盘带有计算器键，也可以使用它）。</p>
+
+<h2 id="signal">Signal <a class="manual__heading-link" href="#signal" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://signal.org/">Signal</a> 是端到端加密通讯的先驱，也是不愿使用某家大型科技巨头的用户的绝佳通讯选择。</p>
+
+<p>你可以通过 <code>Super + Shift + G</code> 启动 Signal。它并非基础安装的一部分，因此首次按下该快捷键时，Omarchy 会主动为你安装它（在 Omarchy 菜单的 <em>Install &gt; Service</em> 中也可以找到）。</p>
+
+<h2 id="mpv">mpv <a class="manual__heading-link" href="#mpv" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://mpv.io/">mpv</a> 是一款简单、快速的媒体播放器，几乎可以播放来自任何来源的任何内容。非常适合观看视频。</p>
+
+<p>你可以通过应用启动器（<code>Super + Space</code>）启动 mpv，或直接双击文件管理器中的视频文件。</p>
+
+<h2 id="obs-studio">OBS Studio <a class="manual__heading-link" href="#obs-studio" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://obsproject.com/">OBS Studio</a> 让你可以录制或从多个输入源进行直播。你可以将屏幕录制、网络摄像头和麦克风输入混合在一起。Omarchy 的录屏视频正是用它录制的。</p>
+
+<p>你可以通过应用启动器（<code>Super + Space</code>）启动 OBS Studio。</p>
+
+<h2 id="kdenlive">Kdenlive <a class="manual__heading-link" href="#kdenlive" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://kdenlive.org/">Kdenlive</a> 是一款出色的视频编辑器。非常适合在分享来自 OBS Studio 的视频之前对其进行加工。</p>
+
+<p>你可以通过应用启动器（<code>Super + Space</code>）启动 Kdenlive。</p>
+
+<h2 id="omacut">Omacut <a class="manual__heading-link" href="#omacut" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://github.com/omacom-io/omacut">Omacut</a> 是 Omarchy 自家的极简视频剪辑工具。当你只需要裁掉片段的开头和结尾时，它比启动一个完整的视频编辑器更方便。</p>
+
+<p>你可以通过应用启动器（<code>Super + Space</code>）启动 Omacut。</p>
+
+      <nav class="manual__pagination">
+        <a class="manual__pagination-previous" href="../tuis/" rel="prev">← 终端界面程序</a>
+        <a class="manual__pagination-contents" href="../toc/">目录</a>
+        <a class="manual__pagination-next" href="../browsers/" rel="next">浏览器 →</a>
+      </nav>
+    </article>
+  </div>
+    </main>
+
+  </body>
+</html>

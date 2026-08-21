@@ -1,0 +1,260 @@
+<!doctype html>
+
+<html lang="zh-CN">
+  <head>
+    <title>Shell 插件 — The Omarchy Manual</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <meta name="description" content="The Omarchy desktop runs as a single long-lived Quickshell process called omarchy-shell, and almost everything you see on screen is a plugin inside it. The...">
+
+    <meta property="og:site_name" content="Omarchy">
+    <meta property="og:title" content="Shell Plugins">
+    <meta property="og:description" content="The Omarchy desktop runs as a single long-lived Quickshell process called omarchy-shell, and almost everything you see on screen is a plugin inside it. The...">
+    <meta property="og:image" content="https://omarchy.org/assets/images/opengraph.png">
+    <meta property="og:url" content="https://omarchy.org/manual/shell-plugins/">
+    <meta property="og:type" content="article">
+
+    <link rel="icon" href="../../assets/images/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="../../assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/root.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/elements.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/footer.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/header.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/pre.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/manual.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/search.css">
+
+    <script src="../../assets/js/manual.js" type="module"></script>
+    <script defer data-domain="omarchy.org" src="https://plausible.io/js/script.js"></script>
+  </head>
+
+  <body>
+    <div class="pre">
+      <a href="https://omarchy.org/">
+<pre>
+                  ▄▄▄
+  ▄█████▄    ▄███████████▄    ▄███████   ▄███████   ▄███████   ▄█   █▄    ▄█   █▄
+ ███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+ ███   ███  ███   ███   ███  ███   ███  ███   ███  ███   █▀   ███   ███  ███   ███
+ ███   ███  ███   ███   ███ ▄███▄▄▄███ ▄███▄▄▄██▀  ███       ▄███▄▄▄███▄ ███▄▄▄███
+ ███   ███  ███   ███   ███ ▀███▀▀▀███ ▀███▀▀▀▀    ███      ▀▀███▀▀▀███  ▀▀▀▀▀▀███
+ ███   ███  ███   ███   ███  ███   ███ ██████████  ███   █▄   ███   ███  ▄██   ███
+ ███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+  ▀█████▀    ▀█   ███   █▀   ███   █▀   ███   ███  ███████▀   ███   █▀    ▀█████▀
+                                        ███   █▀
+</pre>
+      </a>
+    </div>
+
+    <header class="header">
+      <h1>The Manual</h1>
+    </header>
+
+    <main class="main">
+  <div class="manual manual--chapter">
+    <div class="manual__sidebar">
+      <search class="search" hidden>
+        <div class="search__field">
+          <input class="search__input" id="search" type="search" role="combobox"
+                 placeholder="Search" aria-label="Search the manual"
+                 aria-controls="search-results" aria-expanded="false" aria-autocomplete="list"
+                 autocomplete="off" autocapitalize="off" spellcheck="false">
+          <kbd class="search__shortcut">/</kbd>
+        </div>
+
+        <div class="search__results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </search>
+      <nav class="manual__toc" aria-label="Chapters">
+        <ol>
+          <li><a href="../">欢迎使用 Omarchy！</a></li>
+          <li><a href="../getting-started/">入门指南</a></li>
+          <li><a href="../coming-from-mac-or-windows/">从 Mac 或 Windows 迁移而来</a></li>
+          <li><a href="../navigation/">导航操作</a></li>
+          <li><a href="../the-top-bar/">顶部状态栏</a></li>
+          <li><a href="../themes/">主题</a></li>
+          <li><a href="../hotkeys/">快捷键</a></li>
+          <li><a href="../unified-clipboard-history/">统一剪贴板与历史</a></li>
+          <li><a href="../reminders/">提醒事项</a></li>
+          <li><a href="../notices/">通知</a></li>
+          <li><a href="../text-extraction-dictation/">文字提取与语音听写</a></li>
+          <li><a href="../screenshots-recording/">截图与录屏</a></li>
+          <li><a href="../toggles-idle-screensaver/">开关、闲置与屏保</a></li>
+          <li><a href="../omarchy-cli/">Omarchy 命令行工具</a></li>
+          <li><a href="../terminal/">终端</a></li>
+          <li><a href="../neovim/">Neovim</a></li>
+          <li><a href="../ai/">AI</a></li>
+          <li><a href="../development-tools/">开发工具</a></li>
+          <li><a href="../shell-tools/">Shell 工具</a></li>
+          <li><a href="../shell-functions/">Shell 函数</a></li>
+          <li><a href="../tuis/">终端界面程序</a></li>
+          <li><a href="../guis/">图形界面程序</a></li>
+          <li><a href="../browsers/">浏览器</a></li>
+          <li><a href="../commercial-apps-services/">商业应用与服务</a></li>
+          <li><a href="../web-apps/">网页应用</a></li>
+          <li><a href="../gaming/">游戏</a></li>
+          <li><a href="../filling-out-pdfs/">填写 PDF 表单</a></li>
+          <li><a href="../windows-vm/">Windows 虚拟机</a></li>
+          <li><a href="../other-packages/">其他软件包</a></li>
+          <li><a href="../updates/">更新</a></li>
+          <li><a href="../dotfiles/">点文件</a></li>
+          <li><a href="../shell-plugins/" aria-current="page">Shell 插件</a></li>
+          <li><a href="../monitors/">显示器</a></li>
+          <li><a href="../keyboard-mouse-trackpad/">键盘、鼠标与触控板</a></li>
+          <li><a href="../networking/">网络</a></li>
+          <li><a href="../system-sleep/">系统休眠</a></li>
+          <li><a href="../hardware-authentication/">硬件身份验证</a></li>
+          <li><a href="../fonts/">字体</a></li>
+          <li><a href="../backgrounds/">壁纸背景</a></li>
+          <li><a href="../prompt/">命令行提示符</a></li>
+          <li><a href="../branding/">品牌定制</a></li>
+          <li><a href="../common-tweaks/">常见自定义调整</a></li>
+          <li><a href="../making-your-own-theme/">制作自己的主题</a></li>
+          <li><a href="../mac-support/">Mac 支持</a></li>
+          <li><a href="../troubleshooting/">故障排查</a></li>
+          <li><a href="../faq/">常见问题</a></li>
+          <li><a href="../system-snapshots/">系统快照</a></li>
+          <li><a href="../security/">安全</a></li>
+          <li><a href="../omarchy-on/">Omarchy 适用的设备</a></li>
+          <li><a href="../dual-boot-install/">双系统安装</a></li>
+          <li><a href="../unattended-installs/">无人值守安装</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <article class="manual__content">
+      <h1>Shell 插件</h1>
+<p>Omarchy 桌面以一个名为 <code>omarchy-shell</code> 的长期运行的 Quickshell 进程方式运行，你屏幕上看到的一切几乎都是它内部的一个插件。状态栏是一个插件，从它下拉的面板、像表情选择器和剪贴板管理器这样的全屏浮层、Omarchy 菜单本身、锁屏、polkit 对话框，以及那些在后台监视电池电量、夜里为你屏幕暖色的无界面服务，也都是插件。</p>
+
+<p>这不只是一个实现细节。它意味着你可以关掉桌面的某些部分、替换它们，或者在不改动 Omarchy 源码一行的情况下编写自己的插件。</p>
+
+<p>Omarchy 自带的第一方插件位于 <code>$OMARCHY_PATH/shell/plugins/</code>。你自己添加的任何东西——你自己的实验，或者在 GitHub 上找到的插件——则位于 <code>~/.config/omarchy/plugins/</code>。两者在启动时的发现方式完全相同，唯一的区别是它们在磁盘上的位置。</p>
+
+<h2 id="seeing-what-you-have">查看你已有的插件 <a class="manual__heading-link" href="#seeing-what-you-have" aria-label="Link to this section">#</a></h2>
+
+<pre><code>omarchy plugin list
+</code></pre>
+
+<p>该命令会打印每一个被发现的插件，包括它的 id、是否启用、是第一方还是第三方、它的种类（kinds），以及它的显示名称。如果你要把输出喂给别的程序，可以加上 <code>--json</code>。</p>
+
+<p>插件 id 是带命名空间的。内置的都以 <code>omarchy.</code> 开头——例如 <code>omarchy.clock</code>、<code>omarchy.network</code>、<code>omarchy.notifications</code>——该命名空间是保留的，所以第三方插件永远无法占用它。</p>
+
+<h2 id="turning-them-on-and-off">启用与禁用 <a class="manual__heading-link" href="#turning-them-on-and-off" aria-label="Link to this section">#</a></h2>
+
+<pre><code>omarchy plugin enable omarchy.tailscale
+omarchy plugin disable omarchy.weather
+</code></pre>
+
+<p>或者使用菜单：<em>Setup &gt; Plugins</em> 下有启用、禁用、添加、克隆和移除，每一项都带一个选择器，只提供对该操作有意义的插件。</p>
+
+<p>启用状态保存在 <code>~/.config/omarchy/shell.json</code> 中，不同类型的插件规则略有不同。第三方插件的启用条件是：它的 id 出现在该文件的某处——作为一个状态栏布局条目、作为 <code>plugins[]</code> 中的一个条目，或作为 <code>bar.id</code>。而非状态栏小组件的第一方插件则相反：它们默认开启，只有在被列入 <code>disabledPlugins[]</code> 时才会关闭。</p>
+
+<p>一个完整的状态栏插件根本没有关闭状态。始终恰好只有一个状态栏，所以你通过启用另一个来替换它。状态栏小组件的放置位置在 <a href="../the-top-bar/">顶部状态栏</a> 中介绍。</p>
+
+<h2 id="adding-a-plugin-from-git">从 git 添加插件 <a class="manual__heading-link" href="#adding-a-plugin-from-git" aria-label="Link to this section">#</a></h2>
+
+<p>一个第三方插件只是一个在根目录带有 <code>manifest.json</code> 的 git 仓库。</p>
+
+<pre><code>omarchy plugin add https://github.com/acme/omarchy-weather.git --enable
+</code></pre>
+
+<p>在执行任何操作前，它会明确告诉你：插件是作为任意的、未沙箱化的代码运行在你长期运行的 shell 进程内部的，并展示该 URL，然后要求你确认。请认真对待这一点。插件不是配置文件——它是与你的会话一样长久运行的代码，能够触及你用户账户所能触及的一切。只添加你愿意运行的仓库，并在启用前先阅读它们。</p>
+
+<p>随后它会将该仓库克隆到一个暂存目录，校验 manifest，如果已有别的插件占用了该 id 则拒绝安装，最终将其移动到 <code>~/.config/omarchy/plugins/&lt;id&gt;/</code>。如果不带 <code>--enable</code>，它会询问你现在是否要启用它，你可以说不并先去阅读代码。它从不运行插件中的任何代码，从不执行安装钩子，也从不索取 sudo 权限——它只是克隆文件、检查 manifest，并通过 IPC 翻转一个开关。</p>
+
+<p>更新是对同一个签出副本执行一次快进式拉取：</p>
+
+<pre><code>omarchy plugin update acme.weather
+omarchy plugin update
+</code></pre>
+
+<p>不带 id 时，它会更新你所有由 git 管理的插件。它会在应用前展示差异，如果你有无法快进的本地改动则拒绝更新，并在新版本校验失败时回滚。</p>
+
+<pre><code>omarchy plugin remove acme.weather
+</code></pre>
+
+<p>移除会先禁用插件，然后如果是 git 签出则删除它（仓库仍留在上游），如果是符号链接则取消链接。一个没有 git 仓库、手工创建的插件目录不会被直接删除，而是被移动到插件目录内一个带时间戳的备份中。</p>
+
+<h2 id="cloning-a-built-in-to-modify-it">克隆内置插件以修改它 <a class="manual__heading-link" href="#cloning-a-built-in-to-modify-it" aria-label="Link to this section">#</a></h2>
+
+<p>这是我最喜欢的部分。如果你想改变某个内置小组件的行为，不要去编辑 <code>$OMARCHY_PATH</code> 下的文件——那些属于软件包，下一次更新就会覆盖它们。改为克隆它：</p>
+
+<pre><code>omarchy plugin clone omarchy.clock
+</code></pre>
+
+<p>该命令会把整个插件复制到 <code>~/.config/omarchy/plugins/dhh.clock</code>（使用的是你的用户名，不是我的），将其重命名为“My Clock”，启用它，并将 shell 从内置插件切换到你的副本——同时保留原有状态栏小组件的位置和设置。加上 <code>--edit</code> 可立即在 <code>$EDITOR</code> 中打开新目录，菜单里的 <em>Setup &gt; Plugins &gt; Clone Plugin</em> 就是这么做的。</p>
+
+<p>用户名前缀让你的克隆 id 属于你自己，所以分享它时不会和别人的冲突。对原始内置 id 的调用会被路由到你的克隆，因此任何引用 <code>omarchy.clock</code> 的地方都无需更新。而如果你把它搞乱了，<code>omarchy plugin remove dhh.clock</code> 会还原内置插件。</p>
+
+<p>在 <code>~/.config/omarchy/plugins/</code> 下任意位置保存文件都会自动重新加载插件代码，所以你可以让编辑器保持打开，看着你的改动生效。</p>
+
+<h2 id="writing-your-own">编写你自己的插件 <a class="manual__heading-link" href="#writing-your-own" aria-label="Link to this section">#</a></h2>
+
+<p>一个插件是一个带有 <code>manifest.json</code> 和一些 QML 的目录。manifest 声明 <code>schemaVersion: 1</code>、一个 <code>id</code>、<code>name</code>、<code>version</code>、一个或多个 <code>kinds</code>，以及一个 <code>entryPoints</code> 对象，指向每种 kind 对应的 QML 文件：</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Kind</th>
+      <th>含义</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>bar-widget</code></td>
+      <td>当前状态栏可放入某个区块的一个组件</td>
+    </tr>
+    <tr>
+      <td><code>panel</code></td>
+      <td>一个常驻或按需唤出的浮动窗口</td>
+    </tr>
+    <tr>
+      <td><code>overlay</code></td>
+      <td>一个全屏浮层</td>
+    </tr>
+    <tr>
+      <td><code>menu</code></td>
+      <td>一个按需唤出的菜单界面</td>
+    </tr>
+    <tr>
+      <td><code>service</code></td>
+      <td>一个没有界面的无头单例</td>
+    </tr>
+    <tr>
+      <td><code>bar</code></td>
+      <td>一个替换内置状态栏的完整状态栏</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>一个插件可以同时声明多种 kind——媒体插件既是 <code>service</code> 也是 <code>bar-widget</code>。状态栏小组件会额外带一个 <code>barWidget</code> 块，包含显示名、类别、可选的 <code>defaultSection</code>，以及 <code>allowMultiple</code>，用于表明在状态栏上放多个是否合理。大多数小组件将其设为 <code>false</code>；间隔件和指示器则设为 <code>true</code>。</p>
+
+<p>在你发布任何东西之前，先检查它：</p>
+
+<pre><code>omarchy plugin validate ./my-plugin
+</code></pre>
+
+<p>该命令会运行与 shell 在加载时所做的相同检查：schema 版本、必填字段、一个未被占用的 id、入口点是安全的相对路径且确实存在、你声明的每种 kind 都有对应入口点，以及文件夹内没有任何符号链接。</p>
+
+<p>要获得完整的图景，源码即文档：Omarchy 仓库中的 <code>shell/README.md</code> 介绍了 manifest 的 schema、shell 的 IPC 约定，以及 <code>shell.json</code> 的确切结构；而 <code>shell/plugins/README.md</code> 列出了每一个第一方插件及其 id、种类与入口点。</p>
+
+<h2 id="sharing-yours-with-the-world">与世界分享你的插件 <a class="manual__heading-link" href="#sharing-yours-with-the-world" aria-label="Link to this section">#</a></h2>
+
+<p>一旦你做出了自己喜欢的东西，把它放进一个公开的 git 仓库即可。这就是完整的分发机制——任何人都可以针对你的 URL 运行 <code>omarchy plugin add</code>，几秒钟内就能跑起来。</p>
+
+<p>为了帮助别人真正找到它，请在 <a href="https://omarchyplugins.com">omarchyplugins.com</a> 登记它。那是 Omarchy shell 插件的社区目录，当你想知道是否有人已经写出了你正打算写的那个小组件时，它是最该先看的地方。开始之前先逛逛吧！</p>
+
+      <nav class="manual__pagination">
+        <a class="manual__pagination-previous" href="../dotfiles/" rel="prev">← 点文件</a>
+        <a class="manual__pagination-contents" href="../toc/">目录</a>
+        <a class="manual__pagination-next" href="../monitors/" rel="next">显示器 →</a>
+      </nav>
+    </article>
+  </div>
+    </main>
+
+  </body>
+</html>

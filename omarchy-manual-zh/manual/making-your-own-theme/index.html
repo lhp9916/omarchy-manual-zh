@@ -1,0 +1,170 @@
+<!doctype html>
+
+<html lang="zh-CN">
+  <head>
+    <title>制作自己的主题 — The Omarchy Manual</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <meta name="description" content="你可以将自己的主题添加到 ~/.config/omarchy/themes。只需复制一个现有主题作为基础（查看 /usr/share/omarchy/themes），然后按需调整……">
+
+    <meta property="og:site_name" content="Omarchy">
+    <meta property="og:title" content="制作自己的主题">
+    <meta property="og:description" content="你可以将自己的主题添加到 ~/.config/omarchy/themes。只需复制一个现有主题作为基础（查看 /usr/share/omarchy/themes），然后按需调整……">
+    <meta property="og:image" content="https://omarchy.org/assets/images/opengraph.png">
+    <meta property="og:url" content="https://omarchy.org/manual/making-your-own-theme/">
+    <meta property="og:type" content="article">
+
+    <link rel="icon" href="../../assets/images/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="../../assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/root.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/elements.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/footer.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/header.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/pre.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/manual.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/search.css">
+
+    <script src="../../assets/js/manual.js" type="module"></script>
+    <script defer data-domain="omarchy.org" src="https://plausible.io/js/script.js"></script>
+  </head>
+
+  <body>
+    <div class="pre">
+      <a href="https://omarchy.org/">
+<pre>
+                 ▄▄▄
+ ▄█████▄    ▄███████████▄    ▄███████   ▄███████   ▄███████   ▄█   █▄    ▄█   █▄
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   █▀   ███   ███  ███   ███
+███   ███  ███   ███   ███ ▄███▄▄▄███ ▄███▄▄▄██▀  ███       ▄███▄▄▄███▄ ███▄▄▄███
+███   ███  ███   ███   ███ ▀███▀▀▀███ ▀███▀▀▀▀    ███      ▀▀███▀▀▀███  ▀▀▀▀▀▀███
+███   ███  ███   ███   ███  ███   ███ ██████████  ███   █▄   ███   ███  ▄██   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+ ▀█████▀    ▀█   ███   █▀   ███   █▀   ███   ███  ███████▀   ███   █▀    ▀█████▀
+                                       ███   █▀
+</pre>
+      </a>
+    </div>
+
+    <header class="header">
+      <h1>The Manual</h1>
+    </header>
+
+    <main class="main">
+  <div class="manual manual--chapter">
+    <div class="manual__sidebar">
+      <search class="search" hidden>
+        <div class="search__field">
+          <input class="search__input" id="search" type="search" role="combobox"
+                 placeholder="搜索" aria-label="Search the manual"
+                 aria-controls="search-results" aria-expanded="false" aria-autocomplete="list"
+                 autocomplete="off" autocapitalize="off" spellcheck="false">
+          <kbd class="search__shortcut">/</kbd>
+        </div>
+
+        <div class="search__results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </search>
+      <nav class="manual__toc" aria-label="Chapters">
+        <ol>
+          <li><a href="../">欢迎使用 Omarchy！</a></li>
+          <li><a href="../getting-started/">入门指南</a></li>
+          <li><a href="../coming-from-mac-or-windows/">从 Mac 或 Windows 迁移而来</a></li>
+          <li><a href="../navigation/">导航操作</a></li>
+          <li><a href="../the-top-bar/">顶部状态栏</a></li>
+          <li><a href="../themes/">主题</a></li>
+          <li><a href="../hotkeys/">快捷键</a></li>
+          <li><a href="../unified-clipboard-history/">统一剪贴板与历史</a></li>
+          <li><a href="../reminders/">提醒事项</a></li>
+          <li><a href="../notices/">通知</a></li>
+          <li><a href="../text-extraction-dictation/">文字提取与语音听写</a></li>
+          <li><a href="../screenshots-recording/">截图与录屏</a></li>
+          <li><a href="../toggles-idle-screensaver/">开关、闲置与屏保</a></li>
+          <li><a href="../omarchy-cli/">Omarchy 命令行工具</a></li>
+          <li><a href="../terminal/">终端</a></li>
+          <li><a href="../neovim/">Neovim</a></li>
+          <li><a href="../ai/">人工智能</a></li>
+          <li><a href="../development-tools/">开发工具</a></li>
+          <li><a href="../shell-tools/">Shell 工具</a></li>
+          <li><a href="../shell-functions/">Shell 函数</a></li>
+          <li><a href="../tuis/">终端界面程序</a></li>
+          <li><a href="../guis/">图形界面程序</a></li>
+          <li><a href="../browsers/">浏览器</a></li>
+          <li><a href="../commercial-apps-services/">商业应用与服务</a></li>
+          <li><a href="../web-apps/">网页应用</a></li>
+          <li><a href="../gaming/">游戏</a></li>
+          <li><a href="../filling-out-pdfs/">填写 PDF 表单</a></li>
+          <li><a href="../windows-vm/">Windows 虚拟机</a></li>
+          <li><a href="../other-packages/">其他软件包</a></li>
+          <li><a href="../updates/">更新</a></li>
+          <li><a href="../dotfiles/">点文件</a></li>
+          <li><a href="../shell-plugins/">Shell 插件</a></li>
+          <li><a href="../monitors/">显示器</a></li>
+          <li><a href="../keyboard-mouse-trackpad/">键盘、鼠标与触控板</a></li>
+          <li><a href="../networking/">网络</a></li>
+          <li><a href="../system-sleep/">系统休眠</a></li>
+          <li><a href="../hardware-authentication/">硬件身份验证</a></li>
+          <li><a href="../fonts/">字体</a></li>
+          <li><a href="../backgrounds/">壁纸背景</a></li>
+          <li><a href="../prompt/">命令行提示符</a></li>
+          <li><a href="../branding/">品牌定制</a></li>
+          <li><a href="../common-tweaks/">常见自定义调整</a></li>
+          <li><a href="../making-your-own-theme/" aria-current="page">制作自己的主题</a></li>
+          <li><a href="../mac-support/">Mac 支持</a></li>
+          <li><a href="../troubleshooting/">故障排查</a></li>
+          <li><a href="../faq/">常见问题</a></li>
+          <li><a href="../system-snapshots/">系统快照</a></li>
+          <li><a href="../security/">安全</a></li>
+          <li><a href="../omarchy-on/">Omarchy 适用的设备</a></li>
+          <li><a href="../dual-boot-install/">双系统安装</a></li>
+          <li><a href="../unattended-installs/">无人值守安装</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <article class="manual__content">
+      <h1>制作自己的主题</h1>
+<p>你可以将自己的主题添加到 <code>~/.config/omarchy/themes</code>。只需复制一个现有主题作为基础（查看 <code>/usr/share/omarchy/themes</code>），然后随心调整即可。只要你的主题位于该文件夹内，它就会出现在主题选择菜单中。</p>
+
+<p>你需要修改的主要文件是 <code>colors.toml</code>。它定义了一组颜色，随后用于为终端（Foot/Alacritty/Ghostty/Kitty）、btop、Chromium、Hyprland、Neovim、Helix、VSCode、Obsidian，以及整个 Omarchy shell（顶栏、菜单、通知、OSD 和锁屏）生成配置。</p>
+
+<p>你也可以使用自带的 Aether 应用程序，通过一个精美的图形界面来创建新主题，在其中调整颜色并搜索壁纸。只需通过应用菜单按 <code>Super + Alt + Space</code> 启动它即可。</p>
+
+<h3 id="light-mode">浅色模式 <a class="manual__heading-link" href="#light-mode" aria-label="Link to this section">#</a></h3>
+
+<p>如果你要制作浅色主题，请在 <code>colors.toml</code> 顶部设置 <code>mode = "light"</code>。这样它会自动搭配所有应用的浅色模式。（旧的做法——在你的主题根目录放一个空的 <code>light.mode</code> 文件——依然有效。）</p>
+
+<h3 id="icon-colors">图标颜色 <a class="manual__heading-link" href="#icon-colors" aria-label="Link to this section">#</a></h3>
+
+<p>如果你想让文件管理器的图标与你的主题配色一致，可以添加一个名为 <code>icons.theme</code> 的文件，内容为你要使用的图标集名称。默认选项有：<code>Yaru Yaru-blue Yaru-dark Yaru-magenta Yaru-olive Yaru-prussiangreen Yaru-purple Yaru-red Yaru-sage Yaru-wartybrown Yaru-yellow</code>。</p>
+
+<h3 id="unlock-image">解锁界面图片 <a class="manual__heading-link" href="#unlock-image" aria-label="Link to this section">#</a></h3>
+
+<p>带有 <code>unlock.png</code> 和 <code>preview-unlock.png</code> 图片的主题会列在 <em>Style &gt; Unlock</em> 下。你的 <code>unlock.png</code> 最好是透明背景的 png。你可以使用 <code>omarchy plymouth preview</code> 生成预览图片。</p>
+
+<h3 id="theming-apps-omarchy-doesnt-cover">为 Omarchy 未覆盖的应用设置主题 <a class="manual__heading-link" href="#theming-apps-omarchy-doesnt-cover" aria-label="Link to this section">#</a></h3>
+
+<p>如果你使用的某个应用不在上述列表中，可以自己通过模板教 Omarchy 为其设置主题。在 <code>~/.config/omarchy/themed/</code> 中放一个文件，文件名由它生成的配置名加上 <code>.tpl</code> 扩展名组成，然后用 <code>{{ background }}</code>、<code>{{ foreground }}</code>、<code>{{ accent }}</code>、<code>{{ red }}</code>、<code>{{ color0 }}</code> 到 <code>{{ color15 }}</code>，以及其余调色板作为占位符来编写配置。每次切换主题时，该文件都会用对应主题的颜色重新生成。</p>
+
+<p>该文件夹中有一个带完整注释的 <code>alacritty.toml.tpl.sample</code> 可供复制参考——它列出了你可以使用的每个变量，以及用于那些不需要 <code>#</code> 或以十进制 RGB 表示颜色的应用的 <code>_strip</code> 和 <code>_rgb</code> 修饰符。你的模板优先于 Omarchy 自带的模板，因此你也可以用它来覆盖某个内置应用的主题方式。</p>
+
+<h3 id="distributing-your-theme">分发你的主题 <a class="manual__heading-link" href="#distributing-your-theme" aria-label="Link to this section">#</a></h3>
+
+<p>如果你想分发自己的主题供他人使用，需要把它放到一个公开的 git 服务器上，例如 GitHub。然后人们就可以通过 Omarchy 菜单中的 <em>Install &gt; Style &gt; Theme</em> 使用那个 URL 来安装。建议你遵循 <code>omarchy-[themename]-theme</code> 的命名规范，因为安装后该主题在主题选择菜单中会正确显示为 <code>[themename]</code>。</p>
+
+<p>你可以向 <a href="https://github.com/omacom-io/omarchy-site">omarchy-site 仓库</a> 提交 pull request，将你的主题添加到 <a href="https://omarchy.org/themes/">额外主题页面</a>。</p>
+
+      <nav class="manual__pagination">
+        <a class="manual__pagination-previous" href="../common-tweaks/" rel="prev">← 常见自定义调整</a>
+        <a class="manual__pagination-contents" href="../toc/">目录</a>
+        <a class="manual__pagination-next" href="../mac-support/" rel="next">Mac 支持 →</a>
+      </nav>
+    </article>
+  </div>
+    </main>
+
+  </body>
+</html>

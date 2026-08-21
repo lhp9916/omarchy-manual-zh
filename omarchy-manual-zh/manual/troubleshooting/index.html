@@ -1,0 +1,187 @@
+<!doctype html>
+
+<html lang="zh-CN">
+  <head>
+    <title>故障排查 — The Omarchy Manual</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <meta name="description" content="首先尝试将系统回滚到最近一次更新之前的版本。如果无效，可以使用 omarchy-debug 在 #omarchy-help 频道分享你的问题……">
+
+    <meta property="og:site_name" content="Omarchy">
+    <meta property="og:title" content="故障排查">
+    <meta property="og:description" content="首先尝试将系统回滚到最近一次更新之前的版本。如果无效，可以使用 omarchy-debug 在 #omarchy-help 频道分享你的问题……">
+    <meta property="og:image" content="https://omarchy.org/assets/images/opengraph.png">
+    <meta property="og:url" content="https://omarchy.org/manual/troubleshooting/">
+    <meta property="og:type" content="article">
+
+    <link rel="icon" href="../../assets/images/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="../../assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/root.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/elements.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/footer.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/header.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/pre.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/manual.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/search.css">
+
+    <script src="../../assets/js/manual.js" type="module"></script>
+    <script defer data-domain="omarchy.org" src="https://plausible.io/js/script.js"></script>
+  </head>
+
+  <body>
+    <div class="pre">
+      <a href="https://omarchy.org/">
+<pre>
+                 ▄▄▄
+ ▄█████▄    ▄███████████▄    ▄███████   ▄███████   ▄███████   ▄█   █▄    ▄█   █▄
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   █▀   ███   ███  ███   ███
+███   ███  ███   ███   ███ ▄███▄▄▄███ ▄███▄▄▄██▀  ███       ▄███▄▄▄███▄ ███▄▄▄███
+███   ███  ███   ███   ███ ▀███▀▀▀███ ▀███▀▀▀▀    ███      ▀▀███▀▀▀███  ▀▀▀▀▀▀███
+███   ███  ███   ███   ███  ███   ███ ██████████  ███   █▄   ███   ███  ▄██   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+ ▀█████▀    ▀█   ███   █▀   ███   █▀   ███   ███  ███████▀   ███   █▀    ▀█████▀
+                                       ███   █▀
+</pre>
+      </a>
+    </div>
+
+    <header class="header">
+      <h1>The Manual</h1>
+    </header>
+
+    <main class="main">
+  <div class="manual manual--chapter">
+    <div class="manual__sidebar">
+      <search class="search" hidden>
+        <div class="search__field">
+          <input class="search__input" id="search" type="search" role="combobox"
+                 placeholder="搜索" aria-label="Search the manual"
+                 aria-controls="search-results" aria-expanded="false" aria-autocomplete="list"
+                 autocomplete="off" autocapitalize="off" spellcheck="false">
+          <kbd class="search__shortcut">/</kbd>
+        </div>
+
+        <div class="search__results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </search>
+      <nav class="manual__toc" aria-label="Chapters">
+        <ol>
+          <li><a href="../">Welcome to Omarchy!</a></li>
+          <li><a href="../getting-started/">Getting Started</a></li>
+          <li><a href="../coming-from-mac-or-windows/">Coming From Mac or Windows</a></li>
+          <li><a href="../navigation/">Navigation</a></li>
+          <li><a href="../the-top-bar/">The Top Bar</a></li>
+          <li><a href="../themes/">Themes</a></li>
+          <li><a href="../hotkeys/">Hotkeys</a></li>
+          <li><a href="../unified-clipboard-history/">Unified Clipboard &amp; History</a></li>
+          <li><a href="../reminders/">Reminders</a></li>
+          <li><a href="../notices/">Notices</a></li>
+          <li><a href="../text-extraction-dictation/">Text Extraction &amp; Dictation</a></li>
+          <li><a href="../screenshots-recording/">Screenshots &amp; Recording</a></li>
+          <li><a href="../toggles-idle-screensaver/">Toggles, Idle &amp; the Screensaver</a></li>
+          <li><a href="../omarchy-cli/">Omarchy CLI</a></li>
+          <li><a href="../terminal/">Terminal</a></li>
+          <li><a href="../neovim/">Neovim</a></li>
+          <li><a href="../ai/">AI</a></li>
+          <li><a href="../development-tools/">Development Tools</a></li>
+          <li><a href="../shell-tools/">Shell Tools</a></li>
+          <li><a href="../shell-functions/">Shell Functions</a></li>
+          <li><a href="../tuis/">TUIs</a></li>
+          <li><a href="../guis/">GUIs</a></li>
+          <li><a href="../browsers/">Browsers</a></li>
+          <li><a href="../commercial-apps-services/">Commercial apps/services</a></li>
+          <li><a href="../web-apps/">Web Apps</a></li>
+          <li><a href="../gaming/">Gaming</a></li>
+          <li><a href="../filling-out-pdfs/">Filling out PDFs</a></li>
+          <li><a href="../windows-vm/">Windows VM</a></li>
+          <li><a href="../other-packages/">Other Packages</a></li>
+          <li><a href="../updates/">Updates</a></li>
+          <li><a href="../dotfiles/">Dotfiles</a></li>
+          <li><a href="../shell-plugins/">Shell Plugins</a></li>
+          <li><a href="../monitors/">Monitors</a></li>
+          <li><a href="../keyboard-mouse-trackpad/">Keyboard, Mouse, Trackpad</a></li>
+          <li><a href="../networking/">Networking</a></li>
+          <li><a href="../system-sleep/">System sleep</a></li>
+          <li><a href="../hardware-authentication/">Hardware authentication</a></li>
+          <li><a href="../fonts/">Fonts</a></li>
+          <li><a href="../backgrounds/">Backgrounds</a></li>
+          <li><a href="../prompt/">Prompt</a></li>
+          <li><a href="../branding/">Branding</a></li>
+          <li><a href="../common-tweaks/">Common tweaks</a></li>
+          <li><a href="../making-your-own-theme/">Making your own theme</a></li>
+          <li><a href="../mac-support/">Mac support</a></li>
+          <li><a href="../troubleshooting/" aria-current="page">Troubleshooting</a></li>
+          <li><a href="../faq/">FAQ</a></li>
+          <li><a href="../system-snapshots/">System snapshots</a></li>
+          <li><a href="../security/">Security</a></li>
+          <li><a href="../omarchy-on/">Omarchy on...</a></li>
+          <li><a href="../dual-boot-install/">Dual Boot Install</a></li>
+          <li><a href="../unattended-installs/">Unattended Installs</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <article class="manual__content">
+      <h1>故障排查</h1>
+<h3 id="i-broke-my-system-with-an-update">我在一次更新后弄坏了系统！ <a class="manual__heading-link" href="#i-broke-my-system-with-an-update" aria-label="Link to this section">#</a></h3>
+
+<p>首先尝试<a href="../system-snapshots/">回滚你的系统</a>到最近一次更新之前的版本。如果这不起作用，使用 <code>omarchy-debug</code> 在 Discord 的 #omarchy-help 频道分享你的问题。如果所有这些都失败了，你可以使用 <code>omarchy-reinstall</code> 重新安装默认的配置和软件包。</p>
+
+<h3 id="why-are-some-apps-so-large-on-my-display">为什么有些应用在我的屏幕上显得很大？ <a class="manual__heading-link" href="#why-are-some-apps-so-large-on-my-display" aria-label="Link to this section">#</a></h3>
+
+<p>Omarchy 假定你使用的是 2x 高分屏，这需要在 <code>~/.config/hypr/monitors.lua</code> 中将 <code>GDK_SCALE</code> 设置为 2。但如果你使用的是 1x 屏幕，可以把 <code>local omarchy_gdk_scale = 2</code> 改为 1（然后重启任何过大的应用）。参见<a href="../monitors/">关于显示器的手册</a>。</p>
+
+<p>对于 Spotify，你可以使用 <code>Ctrl + Minus</code> 来缩小界面（用 <code>Ctrl + Plus</code> 来放大）。</p>
+
+<h3 id="why-isnt-caps-lock-working">为什么 Caps Lock 不工作？ <a class="manual__heading-link" href="#why-isnt-caps-lock-working" aria-label="Link to this section">#</a></h3>
+
+<p>在 Omarchy 中，Caps Lock 已被指定为 xcompose 键。这就是你能使用<a href="../hotkeys/#quick-emojis">快速输入表情符号</a>和<a href="../hotkeys/#quick-completions">其他自动补全</a>的原因。如果你真的很想念 Caps Lock，可以通过编辑 <code>~/.config/hypr/input.lua</code> 把 xcompose 键重新映射到其他按键，比如设置为右 Alt 键：</p>
+
+<pre><code>hl.config({
+  input = {
+    kb_options = "compose:ralt",
+  },
+})
+</code></pre>
+
+<h3 id="my-wi-fi-bluetooth-audio-or-trackpad-just-stopped-working">我的 Wi-Fi、蓝牙、音频或触控板突然不工作了 <a class="manual__heading-link" href="#my-wi-fi-bluetooth-audio-or-trackpad-just-stopped-working" aria-label="Link to this section">#</a></h3>
+
+<p>在重启之前，先尝试单独重启出问题的子系统。Omarchy 菜单中的 <em>Update &gt; Hardware</em> 有 Wi-Fi、蓝牙、音频和触控板，重新加载其中一项就能解决大多数“五分钟前还好好的”的情况——比如蓝牙耳机无法重新连接、挂起后触控板失灵、拔掉显示器后声音消失。</p>
+
+<h3 id="why-are-my-external-speakers-not-playing">为什么我的外接音箱没有声音？ <a class="manual__heading-link" href="#why-are-my-external-speakers-not-playing" aria-label="Link to this section">#</a></h3>
+
+<p>很可能是因为它们没有被设置为默认输出设备。点击状态栏右侧的扬声器图标，它会打开音量弹窗，你可以在其中选择输出设备（也可以单独调节每个应用的声音）。</p>
+
+<h3 id="my-laptop-speakers-sound-off">我的笔记本扬声器音效很奇怪 <a class="manual__heading-link" href="#my-laptop-speakers-sound-off" aria-label="Link to this section">#</a></h3>
+
+<p>在一些笔记本上，Omarchy 会自动应用一个扬声器调音，用来修正内置扬声器的频率响应。运行 <code>omarchy audio tuning status</code> 可以查看你的机器上是否启用了调音，如果你更想听到扬声器的原始声音，可以用 <code>omarchy audio tuning off</code> 将其关闭。</p>
+
+<h3 id="why-cant-i-login-or-sudo-with-my-password">为什么我无法用密码登录或执行 sudo？ <a class="manual__heading-link" href="#why-cant-i-login-or-sudo-with-my-password" aria-label="Link to this section">#</a></h3>
+
+<p>你可能输错太多次密码而被锁定了。如果这种情况发生在锁屏界面，你可以按 <code>CTRL + ALT + F2</code> 打开一个新的 TTY，以 root 身份登录，然后运行 <code>faillock --reset --user [your-username]</code>。这会重置锁定，之后你就可以正常使用了。</p>
+
+<h3 id="why-isnt-my-1password-authorization-prompts-for-1password-ssh-agent--cli-appearing">为什么没有出现 1Password 授权提示（用于 1Password SSH Agent / CLI）？ <a class="manual__heading-link" href="#why-isnt-my-1password-authorization-prompts-for-1password-ssh-agent--cli-appearing" aria-label="Link to this section">#</a></h3>
+
+<p>这可能是由 2 个原因导致的：</p>
+
+<p>要显示丰富的批准提示，必须打开 Settings &gt; Advanced &gt; Use Hardware Acceleration。 <em>注意：这需要重启才能生效。</em></p>
+
+<p><img src="../images/troubleshooting-1password.webp" alt="troubleshooting-1password" /></p>
+
+<p>或者，如果自开机以来你还没有启动过 1Password，提示也不会出现。</p>
+
+      <nav class="manual__pagination">
+        <a class="manual__pagination-previous" href="../mac-support/" rel="prev">← Mac 支持</a>
+        <a class="manual__pagination-contents" href="../toc/">目录</a>
+        <a class="manual__pagination-next" href="../faq/" rel="next">常见问题 →</a>
+      </nav>
+    </article>
+  </div>
+    </main>
+
+  </body>
+</html>

@@ -1,0 +1,190 @@
+<!doctype html>
+
+<html lang="zh-CN">
+  <head>
+    <title>终端界面程序 — The Omarchy Manual</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, width=device-width">
+    <meta name="description" content="You can run it directly, by going to any directory managed by git and running lazygit. Or you can run it inside Neovim where it can be started with Space G G.">
+
+    <meta property="og:site_name" content="Omarchy">
+    <meta property="og:title" content="终端界面程序">
+    <meta property="og:description" content="You can run it directly, by going to any directory managed by git and running lazygit. Or you can run it inside Neovim where it can be started with Space G G.">
+    <meta property="og:image" content="https://omarchy.org/assets/images/opengraph.png">
+    <meta property="og:url" content="https://omarchy.org/manual/tuis/">
+    <meta property="og:type" content="article">
+
+    <link rel="icon" href="../../assets/images/favicon.png">
+
+    <link rel="stylesheet" type="text/css" href="../../assets/css/reset.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/root.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/elements.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/footer.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/header.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/pre.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/manual.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/search.css">
+
+    <script src="../../assets/js/manual.js" type="module"></script>
+    <script defer data-domain="omarchy.org" src="https://plausible.io/js/script.js"></script>
+  </head>
+
+  <body>
+    <div class="pre">
+      <a href="https://omarchy.org/">
+<pre>
+                 ▄▄▄
+ ▄█████▄    ▄███████████▄    ▄███████   ▄███████   ▄███████   ▄█   █▄    ▄█   █▄
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   █▀   ███   ███  ███   ███
+███   ███  ███   ███   ███ ▄███▄▄▄███ ▄███▄▄▄██▀  ███       ▄███▄▄▄███▄ ███▄▄▄███
+███   ███  ███   ███   ███ ▀███▀▀▀███ ▀███▀▀▀▀    ███      ▀▀███▀▀▀███  ▀▀▀▀▀▀███
+███   ███  ███   ███   ███  ███   ███ ██████████  ███   █▄   ███   ███  ▄██   ███
+███   ███  ███   ███   ███  ███   ███  ███   ███  ███   ███  ███   ███  ███   ███
+ ▀█████▀    ▀█   ███   █▀   ███   █▀   ███   ███  ███████▀   ███   █▀    ▀█████▀
+                                       ███   █▀
+</pre>
+      </a>
+    </div>
+
+    <header class="header">
+      <h1>The Manual</h1>
+    </header>
+
+    <main class="main">
+  <div class="manual manual--chapter">
+    <div class="manual__sidebar">
+      <search class="search" hidden>
+        <div class="search__field">
+          <input class="search__input" id="search" type="search" role="combobox"
+                 placeholder="搜索" aria-label="Search the manual"
+                 aria-controls="search-results" aria-expanded="false" aria-autocomplete="list"
+                 autocomplete="off" autocapitalize="off" spellcheck="false">
+          <kbd class="search__shortcut">/</kbd>
+        </div>
+
+        <div class="search__results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </search>
+      <nav class="manual__toc" aria-label="Chapters">
+        <ol>
+          <li><a href="../">欢迎使用 Omarchy！</a></li>
+          <li><a href="../getting-started/">入门指南</a></li>
+          <li><a href="../coming-from-mac-or-windows/">从 Mac 或 Windows 迁移而来</a></li>
+          <li><a href="../navigation/">导航操作</a></li>
+          <li><a href="../the-top-bar/">顶部状态栏</a></li>
+          <li><a href="../themes/">主题</a></li>
+          <li><a href="../hotkeys/">快捷键</a></li>
+          <li><a href="../unified-clipboard-history/">统一剪贴板与历史</a></li>
+          <li><a href="../reminders/">提醒事项</a></li>
+          <li><a href="../notices/">通知</a></li>
+          <li><a href="../text-extraction-dictation/">文字提取与语音听写</a></li>
+          <li><a href="../screenshots-recording/">截图与录屏</a></li>
+          <li><a href="../toggles-idle-screensaver/">开关、闲置与屏保</a></li>
+          <li><a href="../omarchy-cli/">Omarchy 命令行工具</a></li>
+          <li><a href="../terminal/">终端</a></li>
+          <li><a href="../neovim/">Neovim</a></li>
+          <li><a href="../ai/">人工智能</a></li>
+          <li><a href="../development-tools/">开发工具</a></li>
+          <li><a href="../shell-tools/">Shell 工具</a></li>
+          <li><a href="../shell-functions/">Shell 函数</a></li>
+          <li><a href="../tuis/" aria-current="page">终端界面程序</a></li>
+          <li><a href="../guis/">图形界面程序</a></li>
+          <li><a href="../browsers/">浏览器</a></li>
+          <li><a href="../commercial-apps-services/">商业应用与服务</a></li>
+          <li><a href="../web-apps/">网页应用</a></li>
+          <li><a href="../gaming/">游戏</a></li>
+          <li><a href="../filling-out-pdfs/">填写 PDF 表单</a></li>
+          <li><a href="../windows-vm/">Windows 虚拟机</a></li>
+          <li><a href="../other-packages/">其他软件包</a></li>
+          <li><a href="../updates/">更新</a></li>
+          <li><a href="../dotfiles/">点文件</a></li>
+          <li><a href="../shell-plugins/">Shell 插件</a></li>
+          <li><a href="../monitors/">显示器</a></li>
+          <li><a href="../keyboard-mouse-trackpad/">键盘、鼠标与触控板</a></li>
+          <li><a href="../networking/">网络</a></li>
+          <li><a href="../system-sleep/">系统休眠</a></li>
+          <li><a href="../hardware-authentication/">硬件身份验证</a></li>
+          <li><a href="../fonts/">字体</a></li>
+          <li><a href="../backgrounds/">壁纸背景</a></li>
+          <li><a href="../prompt/">命令行提示符</a></li>
+          <li><a href="../branding/">品牌定制</a></li>
+          <li><a href="../common-tweaks/">常见自定义调整</a></li>
+          <li><a href="../making-your-own-theme/">制作自己的主题</a></li>
+          <li><a href="../mac-support/">Mac 支持</a></li>
+          <li><a href="../troubleshooting/">故障排查</a></li>
+          <li><a href="../faq/">常见问题</a></li>
+          <li><a href="../system-snapshots/">系统快照</a></li>
+          <li><a href="../security/">安全</a></li>
+          <li><a href="../omarchy-on/">Omarchy 适用的设备</a></li>
+          <li><a href="../dual-boot-install/">双系统安装</a></li>
+          <li><a href="../unattended-installs/">无人值守安装</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <article class="manual__content">
+      <h1>终端界面程序</h1>
+<h2 id="lazygit">Lazygit <a class="manual__heading-link" href="#lazygit" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://github.com/jesseduffield/lazygit">Lazygit</a> 是 GitHub Desktop 之类应用的一个令人愉悦的替代品，而且它在终端中运行。</p>
+
+<p>你可以直接运行它：进入任意由 git 管理的目录并运行 <code>lazygit</code>。或者你也可以在 Neovim 中运行它，用 <code>Space G G</code> 启动。</p>
+
+<p>你可以用 <code>Tab</code> 在不同的窗格之间切换。在 Files 窗格中，用 <code>Space</code> 选择要暂存的文件，然后可以用 <code>c</code> 创建新的提交。按 <code>?</code> 可以查看所有可用的命令。</p>
+
+<h2 id="lazydocker">Lazydocker <a class="manual__heading-link" href="#lazydocker" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://github.com/jesseduffield/lazydocker">Lazydocker</a> 与 Lazygit 一脉相承，同样为你提供了用于管理容器和镜像的终端界面。</p>
+
+<p>你可以用 <code>Super + Shift + D</code> 启动它。</p>
+
+<p>用 <code>s</code> 停止容器，或用 <code>r</code> 启动/重启容器。按 <code>?</code> 查看所有命令。</p>
+
+<h2 id="btop">Btop <a class="manual__heading-link" href="#btop" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://github.com/aristocratos/btop">Btop</a> 是一款精美的资源管理器，可以显示内存、CPU、磁盘和网络使用情况。它还会列出所有正在运行的进程，并允许你进行管理。</p>
+
+<p>Omarchy 称之为 <em>Activity</em>，按 <code>Super + Ctrl + T</code> 即可启动。它会以浮动窗口打开，你可以用 <code>Super + T</code> 将其平铺。</p>
+
+<h2 id="herdr">Herdr <a class="manual__heading-link" href="#herdr" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://github.com/omacom-io/herdr">Herdr</a> 是一个终端工作区管理器，为你提供工作区、标签页和窗格，并让它们全部在一个持久会话中运行，你可以随时分离并稍后返回。</p>
+
+<p>用 <code>Super + Ctrl + Return</code> 启动它（或重新连接到现有会话）。Omarchy 自带一份与其 Tmux 配置对应的 Herdr 配置，所以前缀键同样是 <code>Ctrl + Space</code>。你可以用 <code>Super + Ctrl + K</code> 浏览所有按键绑定。</p>
+
+<h2 id="fastfetch">Fastfetch <a class="manual__heading-link" href="#fastfetch" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://github.com/fastfetch-cli/fastfetch">Fastfetch</a> 显示系统信息，例如内核版本、运行时间、主题、CPU、内存等等。它是广受欢迎的 neofetch 工具的继任者。</p>
+
+<p>Omarchy 将其打包为 Omarchy 菜单（<code>Super + Space</code>）中的 <em>About</em>。</p>
+
+<h2 id="disk-usage">磁盘占用 <a class="manual__heading-link" href="#disk-usage" aria-label="Link to this section">#</a></h2>
+
+<p>当硬盘空间被占满而你不知道是什么在占用时，从应用启动器（<code>Super + Space</code>）启动 <em>Disk Usage</em>。它就是指向整个文件系统的交互模式下的 <a href="https://github.com/Byron/dua-cli">dua</a>，因此你可以一路深入找到罪魁祸首所在的目录——按大小从大到小排序——并直接在里面删除文件。</p>
+
+<h2 id="cliamp">Cliamp <a class="manual__heading-link" href="#cliamp" aria-label="Link to this section">#</a></h2>
+
+<p><a href="https://www.cliamp.stream/">Cliamp</a> 是一款受 Winamp 2.x 启发的复古终端音乐播放器，内置了用于 lo-fi 节拍的广播电台。用 <code>Super + Shift + Alt + M</code> 启动它，或从 Omarchy 菜单的 <em>Apps</em> 下启动。按 <code>?</code> 查看完整的按键绑定列表。</p>
+
+<h2 id="what-about-wi-fi-and-bluetooth">那 Wi-Fi 和蓝牙呢？ <a class="manual__heading-link" href="#what-about-wi-fi-and-bluetooth" aria-label="Link to this section">#</a></h2>
+
+<p>你找不到 Wi-Fi 和蓝牙的 TUI——这些工作属于 Omarchy 外壳。点击顶部状态栏中的 Wi-Fi 图标（或按 <code>Super + Ctrl + W</code>）查看网络并连接，点击蓝牙图标（或按 <code>Super + Ctrl + B</code>）配对和连接设备。完整内容请参阅<a href="../networking/">网络</a>。</p>
+
+<h2 id="adding-your-own">添加你自己的 <a class="manual__heading-link" href="#adding-your-own" aria-label="Link to this section">#</a></h2>
+
+<p>任何终端程序都可以获得完整的应用待遇。进入 Omarchy 菜单（<code>Super + Space</code>）中的 <em>Install &gt; TUI</em>，为它设置名称、启动命令、窗口样式和图标，它就会像其他任何应用一样出现在应用启动器中。你也可以在 <em>Remove &gt; TUI</em> 下再次将其移除。</p>
+
+      <nav class="manual__pagination">
+        <a class="manual__pagination-previous" href="../shell-functions/" rel="prev">← Shell 函数</a>
+        <a class="manual__pagination-contents" href="../toc/">目录</a>
+        <a class="manual__pagination-next" href="../guis/" rel="next">图形界面程序 →</a>
+      </nav>
+    </article>
+  </div>
+    </main>
+
+  </body>
+</html>
